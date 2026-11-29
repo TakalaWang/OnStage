@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:55:18 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:49:48 GMT</lastBuildDate>
     <item>
       <title>2027國標舞亞巡賽-臺北公開賽</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IGZBD7</link>
@@ -247,6 +247,14 @@
       <description>Date: 2026-12-18 · Venue: 樂君亭喜劇基地, 桃園市 · Source: Accupass 活動通</description>
     </item>
     <item>
+      <title>笑點酒測值 vol.8</title>
+      <link>https://www.accupass.com/event/2611221126472053858177</link>
+      <guid isPermaLink="false">accupass:2611221126472053858177</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-18 · Venue: 泰伯炸雞店旁, 臺中市 · Source: Accupass 活動通</description>
+    </item>
+    <item>
       <title>一人一故事劇場演出《你是在吠三小！？》</title>
       <link>https://www.accupass.com/event/2611041346281147328837</link>
       <guid isPermaLink="false">accupass:2611041346281147328837</guid>
@@ -391,6 +399,14 @@
       <description>Date: 2026-12-10 – 2026-12-24 · Venue: Basis Coffee 地下室 , 臺北市 · Source: Accupass 活動通</description>
     </item>
     <item>
+      <title>2026｜12月｜《二三嚴選》｜中文單口喜劇拼盤</title>
+      <link>https://www.accupass.com/event/2611291045363985786820</link>
+      <guid isPermaLink="false">accupass:2611291045363985786820</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <category>喜劇</category>
+      <description>Date: 2026-12-10 – 2026-12-31 · Source: Accupass 活動通</description>
+    </item>
+    <item>
       <title>聲紋喜劇Open Mic</title>
       <link>https://www.accupass.com/event/2611150244542543686890</link>
       <guid isPermaLink="false">accupass:2611150244542543686890</guid>
@@ -479,6 +495,14 @@
       <description>Date: 2026-12-05 · Venue: 原公館東南亞戲院第2廳, 臺北市 · Source: Accupass 活動通</description>
     </item>
     <item>
+      <title>《一村喜事：光陰的故事》沉浸式辦桌舞台劇</title>
+      <link>https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1EBDFK7</link>
+      <guid isPermaLink="false">udn:P1EBDFK7</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <category>舞台劇</category>
+      <description>Date: 2026-12-04 – 2026-12-20 · Venue: 空軍三重一村時藝廣場, 新北市 · Source: udn 售票網</description>
+    </item>
+    <item>
       <title>來福OPEN MIC 12月</title>
       <link>https://www.accupass.com/event/2611250854598407887770</link>
       <guid isPermaLink="false">accupass:2611250854598407887770</guid>
@@ -527,76 +551,20 @@
       <description>Date: 2026-11-30 · Venue: Basis Coffee 地下室, 臺北市 · Source: Accupass 活動通</description>
     </item>
     <item>
+      <title>馬戲交藝場｜新作發表暨國際交流媒合平台</title>
+      <link>https://www.opentix.life/event/2122202788246515712</link>
+      <guid isPermaLink="false">opentix:2122202788246515712</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-01-31 · Venue: 碧湖劇場, 臺北市 · On sale: 2026-11-29 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
       <title>【2/13 晚】今晚，把煩惱留給我們演--女子限定互動專場・台北場</title>
       <link>https://comedyclub.kktix.cc/events/20270213</link>
       <guid isPermaLink="false">kktix:comedyclub/20270213</guid>
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-02-13 · Venue: COMEDY PLUS 小廳, 臺北市 · On sale: 2026-11-29 · Source: KKTIX</description>
-    </item>
-    <item>
-      <title>《續這一季 夏天燦亮》2026年杵音文化藝術團 年度製作演出</title>
-      <link>https://www.opentix.life/event/2122179341701812224</link>
-      <guid isPermaLink="false">opentix:2122179341701812224</guid>
-      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-11-29 · Venue: 就藝會（臺東表演藝術創生基地）小劇場, 臺東縣 · On sale: 2026-11-28 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>《一村喜事：光陰的故事》沉浸式辦桌舞台劇</title>
-      <link>https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1EBDFK7</link>
-      <guid isPermaLink="false">udn:P1EBDFK7</guid>
-      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
-      <category>舞台劇</category>
-      <description>Date: 2026-11-29 – 2026-12-20 · Venue: 空軍三重一村時藝廣場, 新北市 · Source: udn 售票網</description>
-    </item>
-    <item>
-      <title>倫敦全本音樂劇《史瑞克》</title>
-      <link>https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1AEBJG5</link>
-      <guid isPermaLink="false">udn:P1AEBJG5</guid>
-      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
-      <category>音樂劇</category>
-      <description>Date: 2026-11-29 · Venue: 臺北表演藝術中心 大劇院, 臺北市 · Source: udn 售票網</description>
-    </item>
-    <item>
-      <title>影集式音樂劇《不親愛家人》</title>
-      <link>https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1EBDFKH</link>
-      <guid isPermaLink="false">udn:P1EBDFKH</guid>
-      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
-      <category>音樂劇</category>
-      <description>Date: 2026-11-29 · Venue: PLAYground 南村劇場, 臺北市 · Source: udn 售票網</description>
-    </item>
-    <item>
-      <title>2026年巧虎英語舞臺劇“Finding Rainbow Island 尋找彩虹島“</title>
-      <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1ET7M40</link>
-      <guid isPermaLink="false">era:P1ET7M40</guid>
-      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
-      <category>舞台劇</category>
-      <description>Date: 2026-11-29 · Venue: 臺北市兒童新樂園兒童劇場, 臺北市 · Source: 年代售票</description>
-    </item>
-    <item>
-      <title>《超人力霸王舞台劇  與光同行  60週年特別公演》</title>
-      <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1F33E6Z</link>
-      <guid isPermaLink="false">era:P1F33E6Z</guid>
-      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
-      <category>舞台劇</category>
-      <description>Date: 2026-11-29 · Venue: 嘉義市政府文化局音樂廳, 嘉義市 · Source: 年代售票</description>
-    </item>
-    <item>
-      <title>台北喜劇節 《落語：日本人的娛樂》11/29（日）20:00｜飛客俱樂部 ｜吉田真嗣 / 山姆 / BJ / 小南</title>
-      <link>https://www.accupass.com/event/2610031303311430797100</link>
-      <guid isPermaLink="false">accupass:2610031303311430797100</guid>
-      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2026-11-29 · Venue: Basis Coffee 地下室, 臺北市 · Source: Accupass 活動通</description>
-    </item>
-    <item>
-      <title>【2026台北喜劇節】笑點工作室《母親與她們的產物》</title>
-      <link>https://www.accupass.com/event/2610010434591229963047</link>
-      <guid isPermaLink="false">accupass:2610010434591229963047</guid>
-      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2026-11-28 – 2026-11-29 · Venue: Two Three Comedy Club 23喜劇俱樂部, 臺北市 · Source: Accupass 活動通</description>
     </item>
     <item>
       <title>臺灣豫劇團2027飆戲「熱血X戲魂」</title>
@@ -805,6 +773,38 @@
       <pubDate>Mon, 23 Nov 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-02 · Venue: 光啟社（光啟社攝影棚）, 臺北市 · On sale: 2026-11-23 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>【驫．馬的心事】名駒與牠們的英雄（上集）</title>
+      <link>https://www.opentix.life/event/2123316650408214529</link>
+      <guid isPermaLink="false">opentix:2123316650408214529</guid>
+      <pubDate>Fri, 20 Nov 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-12 – 2026-12-13 · Venue: 田和越．茶劇場, 高雄市 · On sale: 2026-11-20 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>【驫．馬的心事】名駒與牠們的英雄（下集）</title>
+      <link>https://www.opentix.life/event/2123323963466645505</link>
+      <guid isPermaLink="false">opentix:2123323963466645505</guid>
+      <pubDate>Fri, 20 Nov 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-19 – 2026-12-20 · Venue: 田和越．茶劇場, 高雄市 · On sale: 2026-11-20 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>【TCO】櫻蓮小姊妹—有阿姊的地方，就是家</title>
+      <link>https://www.opentix.life/event/2117511890340880385</link>
+      <guid isPermaLink="false">opentix:2117511890340880385</guid>
+      <pubDate>Fri, 20 Nov 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-04-10 – 2027-04-11 · Venue: 臺北市中山堂光復廳, 臺北市 · On sale: 2026-11-20 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>客家戲《月落凡塵》</title>
+      <link>https://www.opentix.life/event/2117519535835652097</link>
+      <guid isPermaLink="false">opentix:2117519535835652097</guid>
+      <pubDate>Fri, 20 Nov 2026 04:00:00 GMT</pubDate>
+      <category>戲曲</category>
+      <description>Date: 2027-05-29 · Venue: 臺北市中山堂中正廳, 臺北市 · On sale: 2026-11-20 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
