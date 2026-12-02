@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:49:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:56:20 GMT</lastBuildDate>
     <item>
       <title>2027國標舞亞巡賽-臺北公開賽</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IGZBD7</link>
@@ -29,6 +29,14 @@
       <pubDate>Thu, 28 Jan 2027 16:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-01-29 · Venue: 威秀影城獨家上映(上映場次請查詢各戲院公告) · Source: 年代售票</description>
+    </item>
+    <item>
+      <title>傻豆騎士系列-「遙遠的美好時光」</title>
+      <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IZW53R</link>
+      <guid isPermaLink="false">era:P1IZW53R</guid>
+      <pubDate>Fri, 22 Jan 2027 16:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-01-23 · Venue: 臺中市屯區藝文中心演藝廳, 臺中市 · Source: 年代售票</description>
     </item>
     <item>
       <title>木目聲劇團十週年雙戲聯演 in 台南</title>
@@ -301,6 +309,14 @@
       <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-02 · Venue: 衛武營國家藝術文化中心音樂廳, 高雄市 · Source: 年代售票</description>
+    </item>
+    <item>
+      <title>FOCASA馬戲團《馬戲派對》</title>
+      <link>https://www.opentix.life/event/2117818673497169921</link>
+      <guid isPermaLink="false">opentix:2117818673497169921</guid>
+      <pubDate>Tue, 01 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-02-06 – 2027-02-07 · Venue: 澎湖縣演藝廳, 澎湖縣 · On sale: 2026-12-01 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>馬戲交藝場｜新作發表暨國際交流媒合平台</title>
@@ -789,22 +805,6 @@
       <pubDate>Fri, 16 Oct 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-19 – 2026-12-20 · Venue: 衛武營國家藝術文化中心歌劇院, 高雄市 · On sale: 2026-10-16 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>00：00特殊行動：盜走巴別塔</title>
-      <link>https://www.opentix.life/event/2107364566848765953</link>
-      <guid isPermaLink="false">opentix:2107364566848765953</guid>
-      <pubDate>Fri, 16 Oct 2026 01:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-25 – 2026-12-27 · Venue: 臺北市客家音樂戲劇中心二樓劇場, 臺北市 · On sale: 2026-10-16 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>再一次，聽覺劇場高歌進擊!《抒情詩》</title>
-      <link>https://www.opentix.life/event/2107309051821379585</link>
-      <guid isPermaLink="false">opentix:2107309051821379585</guid>
-      <pubDate>Thu, 15 Oct 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-18 – 2026-12-20 · Venue: 五維聚所MotiFive, 臺北市 · On sale: 2026-10-15 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
