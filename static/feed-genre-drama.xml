@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:56:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:18:27 GMT</lastBuildDate>
     <item>
       <title>2027國標舞亞巡賽-臺北公開賽</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IGZBD7</link>
@@ -303,14 +303,6 @@
       <description>Date: 2026-12-04 – 2026-12-25 · Venue: 群島藝術園區 小劇院, 臺中市 · Source: Accupass 活動通</description>
     </item>
     <item>
-      <title>2026璀璨星光、讓愛起飛～35週年慶音樂會</title>
-      <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1FDODMR</link>
-      <guid isPermaLink="false">era:P1FDODMR</guid>
-      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-02 · Venue: 衛武營國家藝術文化中心音樂廳, 高雄市 · Source: 年代售票</description>
-    </item>
-    <item>
       <title>FOCASA馬戲團《馬戲派對》</title>
       <link>https://www.opentix.life/event/2117818673497169921</link>
       <guid isPermaLink="false">opentix:2117818673497169921</guid>
@@ -527,14 +519,6 @@
       <description>Date: 2027-03-13 – 2027-03-14 · Venue: 衛武營國家藝術文化中心音樂廳, 高雄市 · On sale: 2026-11-24 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
-      <title>面白放送</title>
-      <link>https://www.opentix.life/event/2118638424182243329</link>
-      <guid isPermaLink="false">opentix:2118638424182243329</guid>
-      <pubDate>Mon, 23 Nov 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-02 · Venue: 光啟社（光啟社攝影棚）, 臺北市 · On sale: 2026-11-23 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
       <title>【驫．馬的心事】名駒與牠們的英雄（上集）</title>
       <link>https://www.opentix.life/event/2123316650408214529</link>
       <guid isPermaLink="false">opentix:2123316650408214529</guid>
@@ -727,14 +711,6 @@
       <description>Date: 2026-12-05 – 2026-12-06 · Venue: 國家音樂廳排練室二, 臺北市 · On sale: 2026-11-02 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
-      <title>LIYI x 許筠杰 | 高壓職場的戲劇表達課</title>
-      <link>https://www.accupass.com/event/2609230528051085092430</link>
-      <guid isPermaLink="false">accupass:2609230528051085092430</guid>
-      <pubDate>Tue, 27 Oct 2026 16:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-10-28 – 2026-12-02 · Source: Accupass 活動通</description>
-    </item>
-    <item>
       <title>《N°E°W°S°》新意象特技劇場－大學班畢業製作</title>
       <link>https://www.opentix.life/event/2110287455468273664</link>
       <guid isPermaLink="false">opentix:2110287455468273664</guid>
@@ -805,6 +781,30 @@
       <pubDate>Fri, 16 Oct 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-19 – 2026-12-20 · Venue: 衛武營國家藝術文化中心歌劇院, 高雄市 · On sale: 2026-10-16 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>00：00特殊行動：盜走巴別塔</title>
+      <link>https://www.opentix.life/event/2107364566848765953</link>
+      <guid isPermaLink="false">opentix:2107364566848765953</guid>
+      <pubDate>Fri, 16 Oct 2026 01:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-25 – 2026-12-27 · Venue: 臺北市客家音樂戲劇中心二樓劇場, 臺北市 · On sale: 2026-10-16 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>再一次，聽覺劇場高歌進擊!《抒情詩》</title>
+      <link>https://www.opentix.life/event/2107309051821379585</link>
+      <guid isPermaLink="false">opentix:2107309051821379585</guid>
+      <pubDate>Thu, 15 Oct 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-18 – 2026-12-20 · Venue: 五維聚所MotiFive, 臺北市 · On sale: 2026-10-15 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>明華園戲劇總團《貓˙阿修羅》</title>
+      <link>https://www.opentix.life/event/2105147747516293121</link>
+      <guid isPermaLink="false">opentix:2105147747516293121</guid>
+      <pubDate>Mon, 12 Oct 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-11 – 2026-12-13 · Venue: 臺南文化中心演藝廳, 臺南市 · On sale: 2026-10-12 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
