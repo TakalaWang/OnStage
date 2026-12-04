@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 03 Dec 2026 14:18:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:21:27 GMT</lastBuildDate>
     <item>
       <title>2027國標舞亞巡賽-臺北公開賽</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IGZBD7</link>
@@ -293,6 +293,22 @@
       <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-05 · Venue: 北投中心新村, 臺北市 · Source: Accupass 活動通</description>
+    </item>
+    <item>
+      <title>【表演工作坊】《彈琴說愛》</title>
+      <link>https://www.opentix.life/event/2126169492416450561</link>
+      <guid isPermaLink="false">opentix:2126169492416450561</guid>
+      <pubDate>Fri, 04 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-01-23 · Venue: 基隆表演藝術中心演藝廳, 基隆市 · On sale: 2026-12-04 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>動見体Ｘ紀蔚然《走入那良夜》</title>
+      <link>https://www.opentix.life/event/2123336407426465793</link>
+      <guid isPermaLink="false">opentix:2123336407426465793</guid>
+      <pubDate>Fri, 04 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-04-16 – 2027-04-18 · Venue: 水源劇場, 臺北市 · On sale: 2026-12-04 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>來福OPEN MIC 12月</title>
@@ -789,22 +805,6 @@
       <pubDate>Fri, 16 Oct 2026 01:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-25 – 2026-12-27 · Venue: 臺北市客家音樂戲劇中心二樓劇場, 臺北市 · On sale: 2026-10-16 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>再一次，聽覺劇場高歌進擊!《抒情詩》</title>
-      <link>https://www.opentix.life/event/2107309051821379585</link>
-      <guid isPermaLink="false">opentix:2107309051821379585</guid>
-      <pubDate>Thu, 15 Oct 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-18 – 2026-12-20 · Venue: 五維聚所MotiFive, 臺北市 · On sale: 2026-10-15 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>明華園戲劇總團《貓˙阿修羅》</title>
-      <link>https://www.opentix.life/event/2105147747516293121</link>
-      <guid isPermaLink="false">opentix:2105147747516293121</guid>
-      <pubDate>Mon, 12 Oct 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-11 – 2026-12-13 · Venue: 臺南文化中心演藝廳, 臺南市 · On sale: 2026-10-12 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>

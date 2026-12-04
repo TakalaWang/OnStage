@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 03 Dec 2026 14:18:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:21:27 GMT</lastBuildDate>
     <item>
       <title>2027國標舞亞巡賽-臺北公開賽</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IGZBD7</link>
@@ -399,6 +399,14 @@
       <description>Date: 2026-12-12 · Venue: Basis Coffee 地下室 , 臺北市 · Source: Accupass 活動通</description>
     </item>
     <item>
+      <title>歡樂週末夜｜喜劇開港高雄拼盤秀 12/12</title>
+      <link>https://www.accupass.com/event/2611291654563826306790</link>
+      <guid isPermaLink="false">accupass:2611291654563826306790</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <category>喜劇</category>
+      <description>Date: 2026-12-12 · Venue: Cave Café 卡濰咖啡＿明誠店 2F, 高雄市 · Source: Accupass 活動通</description>
+    </item>
+    <item>
       <title>台北偶戲館特展年度公眾活動｜派對代號：金光大舞廳 Party Code：Bling Bling</title>
       <link>https://www.accupass.com/event/2610200931438914426630</link>
       <guid isPermaLink="false">accupass:2610200931438914426630</guid>
@@ -479,12 +487,12 @@
       <description>Date: 2026-12-06 · Source: Accupass 活動通</description>
     </item>
     <item>
-      <title>在感受與表達之間｜即興表演 × 溝通實驗：探索關係裡的另一種可能</title>
-      <link>https://www.accupass.com/event/2610041236076029649280</link>
-      <guid isPermaLink="false">accupass:2610041236076029649280</guid>
-      <pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2026-12-06 · Venue: 可能存在的遊樂園 CollaPlay, 臺北市 · Source: Accupass 活動通</description>
+      <title>《一村喜事：光陰的故事》沉浸式辦桌舞台劇</title>
+      <link>https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1EBDFK7</link>
+      <guid isPermaLink="false">udn:P1EBDFK7</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <category>舞台劇</category>
+      <description>Date: 2026-12-05 – 2026-12-20 · Venue: 空軍三重一村時藝廣場, 新北市 · Source: udn 售票網</description>
     </item>
     <item>
       <title>【沈浸式戲劇：愛之語】｜台北場 2026/12/05 (六)</title>
@@ -535,14 +543,6 @@
       <description>Date: 2026-12-05 · Venue: 北投中心新村, 臺北市 · Source: Accupass 活動通</description>
     </item>
     <item>
-      <title>歡樂週末夜｜喜劇開港高雄拼盤秀 12/12</title>
-      <link>https://www.accupass.com/event/2611291654563826306790</link>
-      <guid isPermaLink="false">accupass:2611291654563826306790</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2026-12-05 – 2026-12-12 · Venue: Cave Café 卡濰咖啡＿明誠店 2F, 高雄市 · Source: Accupass 活動通</description>
-    </item>
-    <item>
       <title>【讀字戲院 X 甜耳朵讀劇社】台配來了！美式情境喜劇讀劇Live Show</title>
       <link>https://www.accupass.com/event/2611120858351618989002</link>
       <guid isPermaLink="false">accupass:2611120858351618989002</guid>
@@ -551,12 +551,20 @@
       <description>Date: 2026-12-05 · Venue: 原公館東南亞戲院第2廳, 臺北市 · Source: Accupass 活動通</description>
     </item>
     <item>
-      <title>《一村喜事：光陰的故事》沉浸式辦桌舞台劇</title>
-      <link>https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1EBDFK7</link>
-      <guid isPermaLink="false">udn:P1EBDFK7</guid>
-      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
-      <category>舞台劇</category>
-      <description>Date: 2026-12-04 – 2026-12-20 · Venue: 空軍三重一村時藝廣場, 新北市 · Source: udn 售票網</description>
+      <title>【表演工作坊】《彈琴說愛》</title>
+      <link>https://www.opentix.life/event/2126169492416450561</link>
+      <guid isPermaLink="false">opentix:2126169492416450561</guid>
+      <pubDate>Fri, 04 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-01-23 · Venue: 基隆表演藝術中心演藝廳, 基隆市 · On sale: 2026-12-04 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>動見体Ｘ紀蔚然《走入那良夜》</title>
+      <link>https://www.opentix.life/event/2123336407426465793</link>
+      <guid isPermaLink="false">opentix:2123336407426465793</guid>
+      <pubDate>Fri, 04 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-04-16 – 2027-04-18 · Venue: 水源劇場, 臺北市 · On sale: 2026-12-04 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>來福OPEN MIC 12月</title>
@@ -797,14 +805,6 @@
       <pubDate>Tue, 24 Nov 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-05-14 – 2027-05-16 · Venue: 臺中國家歌劇院中劇院, 臺中市 · On sale: 2026-11-24 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>2027 NTT Arts NOVA 新藝計畫 晃晃跨幅町《皺褶的虛數》</title>
-      <link>https://www.opentix.life/event/2118596951134978049</link>
-      <guid isPermaLink="false">opentix:2118596951134978049</guid>
-      <pubDate>Tue, 24 Nov 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-05-28 – 2027-05-30 · Venue: 臺中國家歌劇院小劇場, 臺中市 · On sale: 2026-11-24 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
