@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Sat, 05 Dec 2026 19:47:57 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:08:07 GMT</lastBuildDate>
     <item>
       <title>2027國標舞亞巡賽-臺北公開賽</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IGZBD7</link>
@@ -239,20 +239,28 @@
       <description>Date: 2026-12-11 – 2026-12-13 · Venue: 寶元紀之丘, 苗栗縣 · Source: Accupass 活動通</description>
     </item>
     <item>
+      <title>《西遊記—陷空山》恆春場</title>
+      <link>https://www.opentix.life/event/2127976958694891521</link>
+      <guid isPermaLink="false">opentix:2127976958694891521</guid>
+      <pubDate>Sun, 06 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-01-16 · Venue: 恆春文化中心劇場館表演廳, 屏東縣 · On sale: 2026-12-06 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>武俠新篇章《俠虎征途》</title>
+      <link>https://www.opentix.life/event/2127365738163011585</link>
+      <guid isPermaLink="false">opentix:2127365738163011585</guid>
+      <pubDate>Sun, 06 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-01-23 · Venue: 恆春文化中心劇場館表演廳, 屏東縣 · On sale: 2026-12-06 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
       <title>星亞寶貝公益音樂會暨IVY English 檢定頒獎典禮</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IEMZGO</link>
       <guid isPermaLink="false">era:P1IEMZGO</guid>
       <pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-06 · Venue: 台北市議會B1禮堂, 臺北市 · Source: 年代售票</description>
-    </item>
-    <item>
-      <title>朴子好書室 x 看嘸舞蹈劇場《彩色的我們》社群藝術計畫</title>
-      <link>https://www.accupass.com/event/2611270938041724529910</link>
-      <guid isPermaLink="false">accupass:2611270938041724529910</guid>
-      <pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-06 · Venue: 朴子好書室, 嘉義市 · Source: Accupass 活動通</description>
     </item>
     <item>
       <title>【2026文山藝術季：另類重力星球—演出】《故事不見了》</title>
@@ -613,14 +621,6 @@
       <pubDate>Thu, 12 Nov 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-26 · Venue: Legacy TERA, 臺北市 · On sale: 2026-11-12 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>邱舒《正來尞》2026 巡迴終場－高雄站</title>
-      <link>https://kafka.kktix.cc/events/chiushukafka</link>
-      <guid isPermaLink="false">kktix:kafka/chiushukafka</guid>
-      <pubDate>Wed, 11 Nov 2026 10:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-05 · Venue: 海邊的卡夫卡-高流店, 高雄市 · On sale: 2026-11-11 · Source: KKTIX</description>
     </item>
     <item>
       <title>職男人生3-達成激笑</title>
