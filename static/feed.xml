@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Sun, 06 Dec 2026 19:47:48 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:32:47 GMT</lastBuildDate>
     <item>
       <title>2027國標舞亞巡賽-臺北公開賽</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IGZBD7</link>
@@ -463,6 +463,14 @@
       <description>Date: 2026-12-08 – 2026-12-29 · Venue: basis coffee 地下室 , 臺北市 · Source: Accupass 活動通</description>
     </item>
     <item>
+      <title>面白放送</title>
+      <link>https://www.opentix.life/event/2118641415731224576</link>
+      <guid isPermaLink="false">opentix:2118641415731224576</guid>
+      <pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-16 · Venue: 光啟社（光啟社攝影棚）, 臺北市 · On sale: 2026-12-07 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
       <title>聲紋喜劇Open Mic</title>
       <link>https://www.accupass.com/event/2611150244542543686890</link>
       <guid isPermaLink="false">accupass:2611150244542543686890</guid>
@@ -797,14 +805,6 @@
       <pubDate>Fri, 20 Nov 2026 04:00:00 GMT</pubDate>
       <category>戲曲</category>
       <description>Date: 2027-05-29 · Venue: 臺北市中山堂中正廳, 臺北市 · On sale: 2026-11-20 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>乾淨的這群人</title>
-      <link>https://www.opentix.life/event/2119975121441427456</link>
-      <guid isPermaLink="false">opentix:2119975121441427456</guid>
-      <pubDate>Thu, 19 Nov 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-01-09 – 2027-01-10 · Venue: 濕地Venue-5F, 臺北市 · On sale: 2026-11-19 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
