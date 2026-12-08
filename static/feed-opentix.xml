@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:32:47 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:06:21 GMT</lastBuildDate>
     <item>
       <title>面白放送</title>
       <link>https://www.opentix.life/event/2118641415731224576</link>
@@ -13,6 +13,14 @@
       <pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-16 · Venue: 光啟社（光啟社攝影棚）, 臺北市 · On sale: 2026-12-07 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>國立臺南大學戲劇創作與應用學系116級畢業製作展演組《單身租隊友》</title>
+      <link>https://www.opentix.life/event/2126123074125385729</link>
+      <guid isPermaLink="false">opentix:2126123074125385729</guid>
+      <pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-03-19 – 2027-03-28 · Venue: 國立臺南大學榮譽校區D203多功能實驗劇場, 臺南市 · On sale: 2026-12-07 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>上西園掌中劇團《古城會》</title>
@@ -589,14 +597,6 @@
       <pubDate>Thu, 15 Oct 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-18 – 2026-12-20 · Venue: 五維聚所MotiFive, 臺北市 · On sale: 2026-10-15 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>【讀劇匯】原創音樂劇《On Air》</title>
-      <link>https://www.opentix.life/event/2107010598838661121</link>
-      <guid isPermaLink="false">opentix:2107010598838661121</guid>
-      <pubDate>Mon, 12 Oct 2026 04:00:00 GMT</pubDate>
-      <category>音樂劇</category>
-      <description>Date: 2026-12-07 · Venue: PLAY HUB 玩・劇 創意基地, 臺北市 · On sale: 2026-10-12 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>【讀劇匯】四喜坊劇集 音樂劇《暗戀對象加入了邪教該怎麼辦》</title>
