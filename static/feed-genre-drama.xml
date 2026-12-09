@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Tue, 08 Dec 2026 22:56:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:53:00 GMT</lastBuildDate>
     <item>
       <title>2027國標舞亞巡賽-臺北公開賽</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IGZBD7</link>
@@ -45,6 +45,14 @@
       <pubDate>Fri, 22 Jan 2027 16:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-01-23 · Venue: 臺中市屯區藝文中心演藝廳, 臺中市 · Source: 年代售票</description>
+    </item>
+    <item>
+      <title>《舞‧國界》</title>
+      <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGR9XE</link>
+      <guid isPermaLink="false">era:P1JGR9XE</guid>
+      <pubDate>Sat, 16 Jan 2027 16:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-01-17 · Venue: 岡山文化中心演藝廳, 高雄市 · Source: 年代售票</description>
     </item>
     <item>
       <title>木目聲劇團十週年雙戲聯演 in 台南</title>
@@ -261,6 +269,22 @@
       <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-11 – 2026-12-13 · Venue: 寶元紀之丘, 苗栗縣 · Source: Accupass 活動通</description>
+    </item>
+    <item>
+      <title>【高雄 1/24午】《閨蜜該該叫》六週年特別活動  Live Podcast </title>
+      <link>https://comedyclub.kktix.cc/events/livepodcast20270124</link>
+      <guid isPermaLink="false">kktix:comedyclub/livepodcast20270124</guid>
+      <pubDate>Thu, 10 Dec 2026 11:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-01-24 · Venue: 高雄洛克音樂藝文展演空間, 高雄市 · On sale: 2026-12-10 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【台北1/30午】《閨蜜該該叫》六週年特別活動  Live Podcast </title>
+      <link>https://comedyclub.kktix.cc/events/livepodcast20270130</link>
+      <guid isPermaLink="false">kktix:comedyclub/livepodcast20270130</guid>
+      <pubDate>Thu, 10 Dec 2026 11:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-01-30 · Venue: 西門紅樓, 臺北市 · On sale: 2026-12-10 · Source: KKTIX</description>
     </item>
     <item>
       <title>面白放送</title>
@@ -781,30 +805,6 @@
       <pubDate>Thu, 15 Oct 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-18 – 2026-12-20 · Venue: 五維聚所MotiFive, 臺北市 · On sale: 2026-10-15 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>明華園戲劇總團《貓˙阿修羅》</title>
-      <link>https://www.opentix.life/event/2105147747516293121</link>
-      <guid isPermaLink="false">opentix:2105147747516293121</guid>
-      <pubDate>Mon, 12 Oct 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-11 – 2026-12-13 · Venue: 臺南文化中心演藝廳, 臺南市 · On sale: 2026-10-12 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>我看了什麼</title>
-      <link>https://www.opentix.life/event/2104823478196736001</link>
-      <guid isPermaLink="false">opentix:2104823478196736001</guid>
-      <pubDate>Mon, 12 Oct 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-01-22 – 2027-01-24 · Venue: 臺中市中山堂, 臺中市 · On sale: 2026-10-12 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>娛人時代《放鳥未來人》EnKram手機殼冠名製作</title>
-      <link>https://www.opentix.life/event/2105134764212035585</link>
-      <guid isPermaLink="false">opentix:2105134764212035585</guid>
-      <pubDate>Mon, 12 Oct 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-03-05 – 2027-03-20 · Venue: 國立臺中教育大學寶成演藝廳, 臺中市 · On sale: 2026-10-12 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>

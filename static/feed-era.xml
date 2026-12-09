@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Tue, 08 Dec 2026 22:56:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:53:00 GMT</lastBuildDate>
     <item>
       <title>2027國標舞亞巡賽-臺北公開賽</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IGZBD7</link>
@@ -29,6 +29,14 @@
       <pubDate>Fri, 22 Jan 2027 16:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-01-23 · Venue: 臺中市屯區藝文中心演藝廳, 臺中市 · Source: 年代售票</description>
+    </item>
+    <item>
+      <title>《舞‧國界》</title>
+      <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGR9XE</link>
+      <guid isPermaLink="false">era:P1JGR9XE</guid>
+      <pubDate>Sat, 16 Jan 2027 16:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-01-17 · Venue: 岡山文化中心演藝廳, 高雄市 · Source: 年代售票</description>
     </item>
     <item>
       <title>2027年春季巧虎大型舞臺劇「尋找蒙娜麗莎的微笑」</title>

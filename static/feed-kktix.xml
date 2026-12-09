@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Tue, 08 Dec 2026 22:56:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:53:00 GMT</lastBuildDate>
     <item>
       <title>【1/23台北場】2026 佳諭單口喜劇專場《Get 婚》</title>
       <link>https://comedyclub.kktix.cc/events/get20261024</link>
@@ -15,12 +15,20 @@
       <description>Date: 2027-01-23 · Venue: COMEDY PLUS 卡米地+, 臺北市 · Source: KKTIX</description>
     </item>
     <item>
-      <title>【01/22 台北場】2026 佳諭單口喜劇專場《Get 婚》</title>
-      <link>https://comedyclub.kktix.cc/events/get20261023</link>
-      <guid isPermaLink="false">kktix:comedyclub/get20261023</guid>
-      <pubDate>Thu, 21 Jan 2027 16:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2027-01-22 · Venue: COMEDY PLUS 卡米地+, 臺北市 · Source: KKTIX</description>
+      <title>【高雄 1/24午】《閨蜜該該叫》六週年特別活動  Live Podcast </title>
+      <link>https://comedyclub.kktix.cc/events/livepodcast20270124</link>
+      <guid isPermaLink="false">kktix:comedyclub/livepodcast20270124</guid>
+      <pubDate>Thu, 10 Dec 2026 11:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-01-24 · Venue: 高雄洛克音樂藝文展演空間, 高雄市 · On sale: 2026-12-10 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【台北1/30午】《閨蜜該該叫》六週年特別活動  Live Podcast </title>
+      <link>https://comedyclub.kktix.cc/events/livepodcast20270130</link>
+      <guid isPermaLink="false">kktix:comedyclub/livepodcast20270130</guid>
+      <pubDate>Thu, 10 Dec 2026 11:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-01-30 · Venue: 西門紅樓, 臺北市 · On sale: 2026-12-10 · Source: KKTIX</description>
     </item>
     <item>
       <title>【台中 2/13 晚】相聲失控《原聲變態》加演場</title>
@@ -181,14 +189,6 @@
       <pubDate>Sat, 31 Oct 2026 16:00:00 GMT</pubDate>
       <category>相聲</category>
       <description>Date: 2027-02-20 · Venue: Comedy Plus + 大廳, 臺北市 · On sale: 2026-10-31 · Source: KKTIX</description>
-    </item>
-    <item>
-      <title>【01/22 新竹】壯壯毒舌脫口秀 7 :《不好意思，請問你什麼意思 ?》三度開嗆巡迴場</title>
-      <link>https://comedyclub.kktix.cc/events/sstrong740122</link>
-      <guid isPermaLink="false">kktix:comedyclub/sstrong740122</guid>
-      <pubDate>Sun, 18 Oct 2026 16:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2027-01-22 · Venue: 新竹影像博物館  放映大廳, 新竹市 · On sale: 2026-10-18 · Source: KKTIX</description>
     </item>
     <item>
       <title>【01/23 新竹】壯壯毒舌脫口秀 7 :《不好意思，請問你什麼意思 ?》三度開嗆巡迴場</title>
