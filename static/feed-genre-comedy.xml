@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 09 Dec 2026 08:53:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:05:56 GMT</lastBuildDate>
     <item>
       <title>【1/23台北場】2026 佳諭單口喜劇專場《Get 婚》</title>
       <link>https://comedyclub.kktix.cc/events/get20261024</link>
@@ -13,6 +13,14 @@
       <pubDate>Fri, 22 Jan 2027 16:00:00 GMT</pubDate>
       <category>喜劇</category>
       <description>Date: 2027-01-23 · Venue: COMEDY PLUS 卡米地+, 臺北市 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【01/22 台北場】2026 佳諭單口喜劇專場《Get 婚》</title>
+      <link>https://comedyclub.kktix.cc/events/get20261023</link>
+      <guid isPermaLink="false">kktix:comedyclub/get20261023</guid>
+      <pubDate>Thu, 21 Jan 2027 16:00:00 GMT</pubDate>
+      <category>喜劇</category>
+      <description>Date: 2027-01-22 · Venue: COMEDY PLUS 卡米地+, 臺北市 · Source: KKTIX</description>
     </item>
     <item>
       <title>打架俱樂部｜即興裡的反派練習 &lt;12月場&gt;</title>
@@ -151,6 +159,14 @@
       <description>Date: 2027-01-10 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-11-01 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
+      <title>【01/22 新竹】壯壯毒舌脫口秀 7 :《不好意思，請問你什麼意思 ?》三度開嗆巡迴場</title>
+      <link>https://comedyclub.kktix.cc/events/sstrong740122</link>
+      <guid isPermaLink="false">kktix:comedyclub/sstrong740122</guid>
+      <pubDate>Sun, 18 Oct 2026 16:00:00 GMT</pubDate>
+      <category>喜劇</category>
+      <description>Date: 2027-01-22 · Venue: 新竹影像博物館  放映大廳, 新竹市 · On sale: 2026-10-18 · Source: KKTIX</description>
+    </item>
+    <item>
       <title>【01/23 新竹】壯壯毒舌脫口秀 7 :《不好意思，請問你什麼意思 ?》三度開嗆巡迴場</title>
       <link>https://comedyclub.kktix.cc/events/sstrong740123</link>
       <guid isPermaLink="false">kktix:comedyclub/sstrong740123</guid>
@@ -173,14 +189,6 @@
       <pubDate>Thu, 24 Sep 2026 04:00:00 GMT</pubDate>
       <category>喜劇</category>
       <description>Date: 2026-12-12 – 2026-12-13 · Venue: 駁二正港小劇場, 高雄市 · On sale: 2026-09-24 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>2026 北部綜藝能工作室《週三即興子》</title>
-      <link>https://www.accupass.com/event/2512200753264285413260</link>
-      <guid isPermaLink="false">accupass:2512200753264285413260</guid>
-      <pubDate>Tue, 13 Jan 2026 16:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2026-01-14 – 2026-12-09 · Source: Accupass 活動通</description>
     </item>
   </channel>
 </rss>
