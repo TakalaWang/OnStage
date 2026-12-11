@@ -3,6 +3,7 @@ import type { Show, Source } from '../types';
 import { SOURCE_LABELS } from '../types';
 import { GENRE_SLUG } from '../genres';
 import { eventSlug } from '../slug';
+import { buildHubs, hubPath } from '../hubs';
 
 const OUT_DIR = process.env.ONSTAGE_OUT_DIR ?? 'static';
 const SITE_URL = (process.env.ONSTAGE_SITE_URL ?? 'https://onstage.takalawang.dev').replace(
@@ -76,6 +77,11 @@ function renderSitemap(active: Show[], today: string): string {
 		{ loc: `${SITE_URL}/`, priority: '1.0', changefreq: 'daily' },
 		{ loc: `${SITE_URL}/calendar`, priority: '0.7', changefreq: 'daily' },
 		{ loc: `${SITE_URL}/about`, priority: '0.3', changefreq: 'monthly' },
+		...buildHubs(active).map((h) => ({
+			loc: `${SITE_URL}${hubPath(h.kind, h.slug)}`,
+			priority: '0.8',
+			changefreq: 'daily',
+		})),
 		...active.map((s) => ({
 			loc: `${SITE_URL}/event/${eventSlug(s.id)}`,
 			priority: '0.6',

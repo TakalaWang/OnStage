@@ -12,6 +12,7 @@
 	import { favorites } from '$lib/favorites.svelte';
 	import { GENRE_SLUG } from '$lib/genres';
 	import { eventPath } from '$lib/slug';
+	import { buildHubs, hubPath, hubTitle } from '$lib/hubs';
 	import { REGION_ORDER, REGIONS } from '$lib/regions';
 	import { findVenue } from '$lib/venues';
 	import { initialDark, applyDark } from '$lib/theme';
@@ -23,6 +24,7 @@
 	let { data }: { data: PageData } = $props();
 
 	const REPO = 'https://github.com/TakalaWang/onstage-tw';
+	const hubLinks = $derived(buildHubs(data.shows));
 	const allSources = Object.keys(SOURCE_LABELS) as Source[];
 
 	let query = $state('');
@@ -615,6 +617,21 @@
 <footer
 	class="border-t border-curtain-100 py-8 text-center text-xs text-gray-400 dark:border-white/10"
 >
+	{#if hubLinks.length}
+		<nav
+			aria-label="依類型與縣市瀏覽"
+			class="mx-auto mb-6 flex max-w-3xl flex-wrap justify-center gap-x-3 gap-y-1.5 px-5"
+		>
+			{#each hubLinks as h (h.kind + h.slug)}
+				<a
+					href={hubPath(h.kind, h.slug)}
+					class="text-gray-500 hover:text-curtain-600 dark:text-gray-300"
+				>
+					{hubTitle(h)}
+				</a>
+			{/each}
+		</nav>
+	{/if}
 	<p>
 		<a
 			href={REPO}
