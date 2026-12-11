@@ -292,13 +292,27 @@
 						<li>
 							<a
 								href={eventPath(r.id)}
-								class="block rounded-2xl border border-curtain-100 bg-white p-3 transition hover:border-curtain-400 dark:border-white/10 dark:bg-[#1e1716]"
+								class="flex gap-3 rounded-2xl border border-curtain-100 bg-white p-3 transition hover:border-curtain-400 dark:border-white/10 dark:bg-[#1e1716]"
 							>
-								<span class="line-clamp-2 text-sm font-medium text-gray-800 dark:text-gray-100"
-									>{r.title}</span
-								>
-								<span class="mt-1 block text-xs text-gray-500">
-									{fmtDateRange(r)}{r.venue ? ` · ${r.venue}` : ''}
+								{#if r.imageUrl}
+									<img
+										src={thumb(r.imageUrl, 192)}
+										alt=""
+										width="96"
+										height="64"
+										loading="lazy"
+										decoding="async"
+										referrerpolicy="no-referrer"
+										class="h-16 w-24 shrink-0 rounded-lg bg-curtain-950 object-cover"
+									/>
+								{/if}
+								<span class="min-w-0">
+									<span class="line-clamp-2 text-sm font-medium text-gray-800 dark:text-gray-100"
+										>{r.title}</span
+									>
+									<span class="mt-1 block text-xs text-gray-500">
+										{fmtDateRange(r)}{r.venue ? ` · ${r.venue}` : ''}
+									</span>
 								</span>
 							</a>
 						</li>
