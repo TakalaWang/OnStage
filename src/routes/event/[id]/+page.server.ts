@@ -3,6 +3,7 @@ import { error } from '@sveltejs/kit';
 import type { PageServerLoad, EntryGenerator } from './$types';
 import type { Show } from '$lib/types';
 import { eventSlug } from '$lib/slug';
+import { buildHubs, relatedShows } from '$lib/hubs';
 
 export const prerender = true;
 
@@ -24,7 +25,8 @@ function loadShows(): Show[] {
 export const entries: EntryGenerator = () => loadShows().map((s) => ({ id: eventSlug(s.id) }));
 
 export const load: PageServerLoad = async ({ params }) => {
-	const show = loadShows().find((s) => eventSlug(s.id) === params.id);
+	const all = loadShows();
+	const show = all.find((s) => eventSlug(s.id) === params.id);
 	if (!show) throw error(404, '找不到這個演出');
 
 	let description = show.description;
@@ -35,5 +37,15 @@ export const load: PageServerLoad = async ({ params }) => {
 		} catch {}
 	}
 
-	return { show: { ...show, description }, siteUrl: SITE_URL };
+	const hubs = buildHubs(all).filter(
+		(h) =>
+			(h.kind === 'genre' && h.label === show.category) ||
+			(h.kind === 'city' && h.label === show.city),
+	);
+	return {
+		show: { ...show, description },
+		siteUrl: SITE_URL,
+		related: relatedShows(show, all),
+		hubs: hubs.map(({ kind, slug, label }) => ({ kind, slug, label })),
+	};
 };

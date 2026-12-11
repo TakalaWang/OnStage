@@ -3,6 +3,7 @@
 	import { fmtDateRange, fmtPrice, fmtOnSale, SOURCE_COLOR } from '$lib/format';
 	import { downloadShowIcs } from '$lib/ics';
 	import { eventPath } from '$lib/slug';
+	import { hubPath, hubTitle } from '$lib/hubs';
 	import { initialDark, applyDark } from '$lib/theme';
 	import { thumb } from '$lib/img';
 	import { findVenue } from '$lib/venues';
@@ -281,4 +282,55 @@
 			</p>
 		</div>
 	</article>
+
+	{#if data.related.length || data.hubs.length}
+		<nav aria-label="相關演出" class="mt-8 space-y-4">
+			{#if data.related.length}
+				<h2 class="text-base font-semibold text-gray-800 dark:text-gray-100">相關演出</h2>
+				<ul class="grid gap-2 sm:grid-cols-2">
+					{#each data.related as r (r.id)}
+						<li>
+							<a
+								href={eventPath(r.id)}
+								class="flex gap-3 rounded-2xl border border-curtain-100 bg-white p-3 transition hover:border-curtain-400 dark:border-white/10 dark:bg-[#1e1716]"
+							>
+								{#if r.imageUrl}
+									<img
+										src={thumb(r.imageUrl, 192)}
+										alt=""
+										width="96"
+										height="64"
+										loading="lazy"
+										decoding="async"
+										referrerpolicy="no-referrer"
+										class="h-16 w-24 shrink-0 rounded-lg bg-curtain-950 object-cover"
+									/>
+								{/if}
+								<span class="min-w-0">
+									<span class="line-clamp-2 text-sm font-medium text-gray-800 dark:text-gray-100"
+										>{r.title}</span
+									>
+									<span class="mt-1 block text-xs text-gray-500">
+										{fmtDateRange(r)}{r.venue ? ` · ${r.venue}` : ''}
+									</span>
+								</span>
+							</a>
+						</li>
+					{/each}
+				</ul>
+			{/if}
+			{#if data.hubs.length}
+				<p class="flex flex-wrap gap-2 text-sm">
+					{#each data.hubs as h (h.kind)}
+						<a
+							href={hubPath(h.kind, h.slug)}
+							class="rounded-full border border-gray-300 px-3.5 py-1.5 text-gray-600 transition hover:border-curtain-400 hover:text-curtain-600 dark:border-white/15 dark:text-gray-300"
+						>
+							更多{hubTitle(h)} →
+						</a>
+					{/each}
+				</p>
+			{/if}
+		</nav>
+	{/if}
 </main>
