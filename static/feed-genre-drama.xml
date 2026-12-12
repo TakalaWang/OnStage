@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 11 Dec 2026 05:06:42 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:57:38 GMT</lastBuildDate>
     <item>
       <title>2027國標舞亞巡賽-臺北公開賽</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IGZBD7</link>
@@ -285,14 +285,6 @@
       <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-11 – 2026-12-13 · Venue: 寶元紀之丘, 苗栗縣 · Source: Accupass 活動通</description>
-    </item>
-    <item>
-      <title>【高雄 1/24午】《閨蜜該該叫》六週年特別活動  Live Podcast </title>
-      <link>https://comedyclub.kktix.cc/events/livepodcast20270124</link>
-      <guid isPermaLink="false">kktix:comedyclub/livepodcast20270124</guid>
-      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-01-24 · Venue: 高雄洛克音樂藝文展演空間, 高雄市 · On sale: 2026-12-10 · Source: KKTIX</description>
     </item>
     <item>
       <title>【台北1/30午】《閨蜜該該叫》六週年特別活動  Live Podcast </title>
@@ -740,7 +732,7 @@
       <guid isPermaLink="false">opentix:2114964102637150209</guid>
       <pubDate>Mon, 02 Nov 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
-      <description>Date: 2026-12-11 – 2026-12-13 · Venue: 國立臺北藝術大學戲劇廳, 臺北市 · On sale: 2026-11-02 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2026-12-12 – 2026-12-13 · Venue: 國立臺北藝術大學戲劇廳, 臺北市 · On sale: 2026-11-02 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>【2026駐館藝術家開放工作室】當我們走進一道裂縫｜現形以前</title>
@@ -780,7 +772,7 @@
       <guid isPermaLink="false">opentix:2110249783535681537</guid>
       <pubDate>Tue, 20 Oct 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
-      <description>Date: 2026-12-11 – 2026-12-13 · Venue: 台北偶戲館黑箱劇場, 臺北市 · On sale: 2026-10-20 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2026-12-12 – 2026-12-13 · Venue: 台北偶戲館黑箱劇場, 臺北市 · On sale: 2026-10-20 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>塵埃雨劇場Ｘ童偉格《地下神》讀劇演出</title>
@@ -805,6 +797,14 @@
       <pubDate>Fri, 16 Oct 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-19 – 2026-12-20 · Venue: 衛武營國家藝術文化中心歌劇院, 高雄市 · On sale: 2026-10-16 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>00：00特殊行動：盜走巴別塔</title>
+      <link>https://www.opentix.life/event/2107364566848765953</link>
+      <guid isPermaLink="false">opentix:2107364566848765953</guid>
+      <pubDate>Fri, 16 Oct 2026 01:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-25 – 2026-12-27 · Venue: 臺北市客家音樂戲劇中心二樓劇場, 臺北市 · On sale: 2026-10-16 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
