@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Sat, 12 Dec 2026 04:57:38 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 03:42:35 GMT</lastBuildDate>
     <item>
       <title>聖誕喜劇夜：「盲盒交換禮物活動 」12/25 (五) 20:00｜飛客劇樂部｜俊彥 / Lucy / 外場 Allen / LiLi講 / 郭茜 / 柏妍 / 阿檀叔叔</title>
       <link>https://www.accupass.com/event/2612111421001349458556</link>
@@ -79,22 +79,6 @@
       <description>Date: 2026-12-13 – 2026-12-27 · Source: Accupass 活動通</description>
     </item>
     <item>
-      <title>第一超棒台北脫口秀| 台北場 12/12（六）20:00|飛客俱樂部 |品喬 / Ether Chen / 品賢 / 皓宇 / 光頭哥</title>
-      <link>https://www.accupass.com/event/2611261018231375709851</link>
-      <guid isPermaLink="false">accupass:2611261018231375709851</guid>
-      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2026-12-12 · Venue: Basis Coffee 地下室 , 臺北市 · Source: Accupass 活動通</description>
-    </item>
-    <item>
-      <title>歡樂週末夜｜喜劇開港高雄拼盤秀 12/12</title>
-      <link>https://www.accupass.com/event/2611291654563826306790</link>
-      <guid isPermaLink="false">accupass:2611291654563826306790</guid>
-      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2026-12-12 · Venue: Cave Café 卡濰咖啡＿明誠店 2F, 高雄市 · Source: Accupass 活動通</description>
-    </item>
-    <item>
       <title>&lt;英文喜劇&gt;English Open mic：Fakers Comedy Club：Every Thursday 21:30~23:00|雙語秀 |Host:Evan D. </title>
       <link>https://www.accupass.com/event/2611262344578105529790</link>
       <guid isPermaLink="false">accupass:2611262344578105529790</guid>
@@ -135,14 +119,6 @@
       <description>Date: 2026-12-04 – 2026-12-25 · Venue: 鸚鵡螺餐酒館－五福店, 高雄市 · Source: Accupass 活動通</description>
     </item>
     <item>
-      <title>Manzai In Taiwan 2026 - 漫才特別寄席</title>
-      <link>https://www.opentix.life/event/2122611743645437953</link>
-      <guid isPermaLink="false">opentix:2122611743645437953</guid>
-      <pubDate>Wed, 18 Nov 2026 04:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2026-12-12 · Venue: 中影八德大樓演講廳, 臺北市 · On sale: 2026-11-18 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
       <title>加演【01/24 午 新竹】壯壯毒舌脫口秀 7 :《不好意思，請問你什麼意思 ?》三度開嗆巡迴場</title>
       <link>https://comedyclub.kktix.cc/events/sstrong740124</link>
       <guid isPermaLink="false">kktix:comedyclub/sstrong740124</guid>
@@ -180,7 +156,7 @@
       <guid isPermaLink="false">opentix:2100901655904559105</guid>
       <pubDate>Thu, 24 Sep 2026 04:00:00 GMT</pubDate>
       <category>喜劇</category>
-      <description>Date: 2026-12-12 – 2026-12-13 · Venue: 駁二正港小劇場, 高雄市 · On sale: 2026-09-24 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2026-12-13 · Venue: 駁二正港小劇場, 高雄市 · On sale: 2026-09-24 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
