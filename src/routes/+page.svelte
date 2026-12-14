@@ -23,7 +23,7 @@
 
 	let { data }: { data: PageData } = $props();
 
-	const REPO = 'https://github.com/TakalaWang/onstage-tw';
+	const REPO = 'https://github.com/TakalaWang/OnStage';
 	const hubLinks = $derived(buildHubs(data.shows));
 	const allSources = Object.keys(SOURCE_LABELS) as Source[];
 

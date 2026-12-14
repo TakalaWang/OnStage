@@ -3,7 +3,7 @@ import { parse } from 'node-html-parser';
 import { findVenue } from '../../venues';
 
 const UA =
-	'onstage-tw-aggregator/0.1 (+https://github.com/TakalaWang/onstage-tw; theatre listing aggregator, links back, does not resell)';
+	'onstage-tw-aggregator/0.1 (+https://github.com/TakalaWang/OnStage; theatre listing aggregator, links back, does not resell)';
 
 export async function politeFetch(url: string, init?: RequestInit): Promise<Response> {
 	const res = await fetch(url, {
