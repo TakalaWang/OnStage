@@ -50,6 +50,9 @@ describe('cityFromText', () => {
 		['衛武營 alias → 高雄市 via findVenue', '衛武營', '高雄市'],
 		['venue match ignores case', 'basis coffee 地下室', '臺北市'],
 		['台北小巨蛋 → 臺北市', '台北小巨蛋', '臺北市'],
+		["other cities' 實驗劇場 is not 兩廳院", '國立臺灣藝術大學實驗劇場（八角廳）', '新北市'],
+		["other cities' 中山堂 is not Taipei", '高雄中山堂劇場', null],
+		['D.D.Box alias', 'D.D.Box 劇場（Date Day Box）', '臺北市'],
 		// no match
 		['no match', 'somewhere unrelated', null],
 	])('%s', (_label, input, expected) => {

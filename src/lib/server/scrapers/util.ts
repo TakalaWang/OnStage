@@ -224,7 +224,7 @@ const TW_CITIES = [
 
 const VENUE_CITY: [RegExp, string][] = [
 	[
-		/國家戲劇院|國家音樂廳|兩廳院|實驗劇場|演奏廳|臺灣戲曲中心|臺北表演藝術中心|北藝中心|水源劇場|城市舞台|臺北流行音樂中心|台北流行音樂中心|國父紀念館|中山堂|西門紅樓|紅樓劇場|牯嶺街|松山文創|松菸|大稻埕|Legacy Taipei|Zepp New Taipei|Clapper|Comedy|卡米地|Legacy TERA/i,
+		/國家戲劇院|國家音樂廳|兩廳院|演奏廳|臺灣戲曲中心|臺北表演藝術中心|北藝中心|水源劇場|城市舞台|臺北流行音樂中心|台北流行音樂中心|國父紀念館|西門紅樓|紅樓劇場|牯嶺街|松山文創|松菸|大稻埕|Legacy Taipei|Zepp New Taipei|Clapper|Comedy|卡米地|Legacy TERA/i,
 		'臺北市',
 	],
 	[/新莊文化藝術中心|新北市藝文中心|蘆洲|淡水/i, '新北市'],
