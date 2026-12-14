@@ -632,7 +632,7 @@
 			{/each}
 		</nav>
 	{/if}
-	<p>
+	<p class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
 		<a
 			href={REPO}
 			target="_blank"
@@ -640,6 +640,14 @@
 			class="inline-flex items-center gap-1 font-medium text-gray-500 hover:text-curtain-600 dark:text-gray-300"
 		>
 			<Icon name="star" size={12} /> 喜歡的話，在 GitHub 給顆 Star
+		</a>
+		<a
+			href="https://portaly.cc/TakalaWang"
+			target="_blank"
+			rel="noopener noreferrer"
+			class="inline-flex items-center gap-1 font-medium text-gray-500 hover:text-curtain-600 dark:text-gray-300"
+		>
+			<Icon name="heart" size={12} /> 請作者喝杯咖啡
 		</a>
 	</p>
 	<p class="mx-auto mt-2 max-w-xl px-5">
