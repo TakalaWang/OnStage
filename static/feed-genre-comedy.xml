@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:42:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 03:03:54 GMT</lastBuildDate>
     <item>
       <title>聖誕喜劇夜：「盲盒交換禮物活動 」12/25 (五) 20:00｜飛客劇樂部｜俊彥 / Lucy / 外場 Allen / LiLi講 / 郭茜 / 柏妍 / 阿檀叔叔</title>
       <link>https://www.accupass.com/event/2612111421001349458556</link>
@@ -79,6 +79,14 @@
       <description>Date: 2026-12-13 – 2026-12-27 · Source: Accupass 活動通</description>
     </item>
     <item>
+      <title>2026｜12月｜《二三嚴選》｜中文單口喜劇拼盤</title>
+      <link>https://www.accupass.com/event/2611291045363985786820</link>
+      <guid isPermaLink="false">accupass:2611291045363985786820</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <category>喜劇</category>
+      <description>Date: 2026-12-10 – 2026-12-31 · Source: Accupass 活動通</description>
+    </item>
+    <item>
       <title>&lt;英文喜劇&gt;English Open mic：Fakers Comedy Club：Every Thursday 21:30~23:00|雙語秀 |Host:Evan D. </title>
       <link>https://www.accupass.com/event/2611262344578105529790</link>
       <guid isPermaLink="false">accupass:2611262344578105529790</guid>
@@ -93,14 +101,6 @@
       <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
       <category>喜劇</category>
       <description>Date: 2026-12-10 – 2026-12-24 · Venue: basis coffee 地下室 , 臺北市 · Source: Accupass 活動通</description>
-    </item>
-    <item>
-      <title>2026｜12月｜《二三嚴選》｜中文單口喜劇拼盤</title>
-      <link>https://www.accupass.com/event/2611291045363985786820</link>
-      <guid isPermaLink="false">accupass:2611291045363985786820</guid>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2026-12-10 – 2026-12-31 · Source: Accupass 活動通</description>
     </item>
     <item>
       <title>現場喜劇: 12月份/飛客劇樂部《週二歐噴麥》open mic｜主持：向前 / 柏妍 / 威弟</title>
@@ -149,14 +149,6 @@
       <pubDate>Sat, 26 Sep 2026 16:00:00 GMT</pubDate>
       <category>喜劇</category>
       <description>Date: 2026-09-27 – 2026-12-20 · Venue: 舞工廠舞團, 臺北市 · Source: Accupass 活動通</description>
-    </item>
-    <item>
-      <title>笑點工作室《停下來！漫才笑響曲》</title>
-      <link>https://www.opentix.life/event/2100901655904559105</link>
-      <guid isPermaLink="false">opentix:2100901655904559105</guid>
-      <pubDate>Thu, 24 Sep 2026 04:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2026-12-13 · Venue: 駁二正港小劇場, 高雄市 · On sale: 2026-09-24 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>

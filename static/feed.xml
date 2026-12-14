@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:42:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 03:03:54 GMT</lastBuildDate>
     <item>
       <title>台新銀行 百老匯音樂劇－芝加哥</title>
       <link>https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JABKFH</link>
@@ -263,20 +263,20 @@
       <description>Date: 2026-12-20 · Venue: 勝利星村創意生活園區・得勝區遺構公園, 屏東縣 · Source: Accupass 活動通</description>
     </item>
     <item>
+      <title>12月高雄市電影館｜長短腳電影院－蘿拉的魔法鋼琴</title>
+      <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IL6U83</link>
+      <guid isPermaLink="false">era:P1IL6U83</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-19 · Venue: 高雄市電影館3樓, 高雄市 · Source: 年代售票</description>
+    </item>
+    <item>
       <title>舞笛室內樂團聖誕親子音樂劇 《聖誕快樂！快來打開胡桃鉗音樂故事書》</title>
       <link>https://www.accupass.com/event/2609171548301323848746</link>
       <guid isPermaLink="false">accupass:2609171548301323848746</guid>
       <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
       <category>音樂劇</category>
       <description>Date: 2026-12-19 · Venue: 漢宇 見築館, 臺中市 · Source: Accupass 活動通</description>
-    </item>
-    <item>
-      <title>夏凱納-青年聖誕歡慶派對🎉</title>
-      <link>https://www.accupass.com/event/2611200814571630100733</link>
-      <guid isPermaLink="false">accupass:2611200814571630100733</guid>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-19 – 2026-12-26 · Venue: 大直美麗華旁；捷運劍南路站, 臺北市 · Source: Accupass 活動通</description>
     </item>
     <item>
       <title>漫才Open Mic : 覺對智淨 12/19 (六）/ 飛客劇樂部</title>
@@ -287,12 +287,28 @@
       <description>Date: 2026-12-19 · Venue: Basis Coffee 地下室 , 臺北市 · Source: Accupass 活動通</description>
     </item>
     <item>
+      <title>夏凱納-青年聖誕歡慶派對🎉</title>
+      <link>https://www.accupass.com/event/2611200814571630100733</link>
+      <guid isPermaLink="false">accupass:2611200814571630100733</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-19 – 2026-12-26 · Venue: 大直美麗華旁；捷運劍南路站, 臺北市 · Source: Accupass 活動通</description>
+    </item>
+    <item>
       <title>喜芭樂！台語喜劇 OPEN MIC｜12/19</title>
       <link>https://www.accupass.com/event/2612060607561594710575</link>
       <guid isPermaLink="false">accupass:2612060607561594710575</guid>
       <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
       <category>喜劇</category>
       <description>Date: 2026-12-19 · Venue: Cave Café 卡濰咖啡明誠店, 高雄市 · Source: Accupass 活動通</description>
+    </item>
+    <item>
+      <title>《一村喜事：光陰的故事》沉浸式辦桌舞台劇</title>
+      <link>https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1EBDFK7</link>
+      <guid isPermaLink="false">udn:P1EBDFK7</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <category>舞台劇</category>
+      <description>Date: 2026-12-18 – 2026-12-20 · Venue: 空軍三重一村時藝廣場, 新北市 · Source: udn 售票網</description>
     </item>
     <item>
       <title>Live Show Session 💥【 AVA Trio｜ 古老的聲音，未知的路 】</title>
@@ -351,6 +367,14 @@
       <description>Date: 2026-12-14 – 2026-12-15 · Venue: 國立中正大學文學院子衿劇場, 嘉義縣 · Source: Accupass 活動通</description>
     </item>
     <item>
+      <title>音樂劇《臣妾做不到》讀劇演出</title>
+      <link>https://www.opentix.life/event/2128679150571884545</link>
+      <guid isPermaLink="false">opentix:2128679150571884545</guid>
+      <pubDate>Sun, 13 Dec 2026 08:40:00 GMT</pubDate>
+      <category>音樂劇</category>
+      <description>Date: 2027-02-20 – 2027-02-21 · Venue: 禾禾文化空間, 臺北市 · On sale: 2026-12-13 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
       <title>【1/30(六) 午】《春雨の喜劇力開發研究部》</title>
       <link>https://comedyclub.kktix.cc/events/harusame20270130</link>
       <guid isPermaLink="false">kktix:comedyclub/harusame20270130</guid>
@@ -367,52 +391,12 @@
       <description>Date: 2027-02-13 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-13 · Source: KKTIX</description>
     </item>
     <item>
-      <title>《一村喜事：光陰的故事》沉浸式辦桌舞台劇</title>
-      <link>https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1EBDFK7</link>
-      <guid isPermaLink="false">udn:P1EBDFK7</guid>
-      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
-      <category>舞台劇</category>
-      <description>Date: 2026-12-13 – 2026-12-20 · Venue: 空軍三重一村時藝廣場, 新北市 · Source: udn 售票網</description>
-    </item>
-    <item>
-      <title>12月高雄市電影館｜長短腳電影院－蘿拉的魔法鋼琴</title>
-      <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IL6U83</link>
-      <guid isPermaLink="false">era:P1IL6U83</guid>
-      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-13 – 2026-12-19 · Venue: 內惟藝術中心 Reel two 2廳, 高雄市 · Source: 年代售票</description>
-    </item>
-    <item>
-      <title>麥高芬劇團 2026冬季公演《收信快樂》12/13 週日午場</title>
-      <link>https://www.accupass.com/event/2611020556214121837230</link>
-      <guid isPermaLink="false">accupass:2611020556214121837230</guid>
-      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-13 · Venue: 政大傳院劇場, 臺北市 · Source: Accupass 活動通</description>
-    </item>
-    <item>
       <title>NERF情境式創意劇場《王子・公主・噴火龍》</title>
       <link>https://www.accupass.com/event/2609130601379416390410</link>
       <guid isPermaLink="false">accupass:2609130601379416390410</guid>
       <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-13 – 2026-12-27 · Venue: 亞東藝文中心一九一劇場, 桃園市 · Source: Accupass 活動通</description>
-    </item>
-    <item>
-      <title>府中大戲院．戲劇快閃</title>
-      <link>https://www.accupass.com/event/2611170729581420838642</link>
-      <guid isPermaLink="false">accupass:2611170729581420838642</guid>
-      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-13 · Venue: 府中15, 新北市 · Source: Accupass 活動通</description>
-    </item>
-    <item>
-      <title>兒童劇場：小孩筆記</title>
-      <link>https://www.accupass.com/event/2611181629396901277600</link>
-      <guid isPermaLink="false">accupass:2611181629396901277600</guid>
-      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
-      <category>兒童親子</category>
-      <description>Date: 2026-12-13 · Venue: 右半側, 高雄市 · Source: Accupass 活動通</description>
     </item>
     <item>
       <title>✦中壢OPEN小力玩✦【ㄅㄧㄤˋ演出】電子花車音樂派對．Loop 中壢、布袋戲《中壢小英雄》</title>
@@ -429,14 +413,6 @@
       <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
       <category>喜劇</category>
       <description>Date: 2026-12-13 – 2026-12-27 · Source: Accupass 活動通</description>
-    </item>
-    <item>
-      <title>【2026-2027 NTT+音樂劇人才培育工程】第一階段入選作品讀劇呈現</title>
-      <link>https://www.accupass.com/event/2609180907411314951659</link>
-      <guid isPermaLink="false">accupass:2609180907411314951659</guid>
-      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <category>音樂劇</category>
-      <description>Date: 2026-12-12 – 2026-12-13 · Venue: 角落沙龍, 臺中市 · Source: Accupass 活動通</description>
     </item>
     <item>
       <title>【島嶼開門：揭開劇場神秘學】冬季學苑</title>
@@ -463,14 +439,6 @@
       <description>Date: 2027-03-20 – 2028-01-02 · Venue: 臺北表演藝術中心 球劇場, 臺北市 · On sale: 2026-12-11 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
-      <title>【第二屆 萬茶盛典｜臺灣文學音樂 XR 劇場─東方美人】</title>
-      <link>https://www.accupass.com/event/2610191136526219020360</link>
-      <guid isPermaLink="false">accupass:2610191136526219020360</guid>
-      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-11 – 2026-12-13 · Venue: 寶元紀之丘, 苗栗縣 · Source: Accupass 活動通</description>
-    </item>
-    <item>
       <title>【台北1/30午】《閨蜜該該叫》六週年特別活動  Live Podcast </title>
       <link>https://comedyclub.kktix.cc/events/livepodcast20270130</link>
       <guid isPermaLink="false">kktix:comedyclub/livepodcast20270130</guid>
@@ -487,6 +455,14 @@
       <description>Date: 2027-02-20 – 2027-02-21 · Venue: PLAY HUB 玩・劇 創意基地, 臺北市 · On sale: 2026-12-10 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
+      <title>2026｜12月｜《二三嚴選》｜中文單口喜劇拼盤</title>
+      <link>https://www.accupass.com/event/2611291045363985786820</link>
+      <guid isPermaLink="false">accupass:2611291045363985786820</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <category>喜劇</category>
+      <description>Date: 2026-12-10 – 2026-12-31 · Source: Accupass 活動通</description>
+    </item>
+    <item>
       <title>&lt;英文喜劇&gt;English Open mic：Fakers Comedy Club：Every Thursday 21:30~23:00|雙語秀 |Host:Evan D. </title>
       <link>https://www.accupass.com/event/2611262344578105529790</link>
       <guid isPermaLink="false">accupass:2611262344578105529790</guid>
@@ -501,14 +477,6 @@
       <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
       <category>喜劇</category>
       <description>Date: 2026-12-10 – 2026-12-24 · Venue: basis coffee 地下室 , 臺北市 · Source: Accupass 活動通</description>
-    </item>
-    <item>
-      <title>2026｜12月｜《二三嚴選》｜中文單口喜劇拼盤</title>
-      <link>https://www.accupass.com/event/2611291045363985786820</link>
-      <guid isPermaLink="false">accupass:2611291045363985786820</guid>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2026-12-10 – 2026-12-31 · Source: Accupass 活動通</description>
     </item>
     <item>
       <title>現場喜劇: 12月份/飛客劇樂部《週二歐噴麥》open mic｜主持：向前 / 柏妍 / 威弟</title>
@@ -695,14 +663,6 @@
       <description>Date: 2027-05-08 – 2027-05-09 · Venue: 國家戲劇院, 臺北市 · On sale: 2026-11-26 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
-      <title>說．唱老 young子</title>
-      <link>https://www.opentix.life/event/2124696633971167232</link>
-      <guid isPermaLink="false">opentix:2124696633971167232</guid>
-      <pubDate>Wed, 25 Nov 2026 05:40:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-13 · Venue: 桃園市土地公文化館 203視聽空間, 桃園市 · On sale: 2026-11-25 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
       <title>元泰劇坊《濁世金蓮》</title>
       <link>https://www.opentix.life/event/2119643475143950337</link>
       <guid isPermaLink="false">opentix:2119643475143950337</guid>
@@ -805,6 +765,46 @@
       <pubDate>Tue, 24 Nov 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-27 · Venue: 嘉義文化創意產業園區 新嘉義座, 嘉義市 · On sale: 2026-11-24 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>2027 NTT Arts NOVA 愛爾蘭跨界藝術家路克．墨菲《焦土之下》</title>
+      <link>https://www.opentix.life/event/2119987265943801857</link>
+      <guid isPermaLink="false">opentix:2119987265943801857</guid>
+      <pubDate>Tue, 24 Nov 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-04-16 – 2027-04-18 · Venue: 臺中國家歌劇院中劇院, 臺中市 · On sale: 2026-11-24 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>2027 NTT Arts NOVA 亞維儂藝術節╳提亞戈．羅提吉斯《心際效應》</title>
+      <link>https://www.opentix.life/event/2120801974132592640</link>
+      <guid isPermaLink="false">opentix:2120801974132592640</guid>
+      <pubDate>Tue, 24 Nov 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-05-14 – 2027-05-16 · Venue: 臺中國家歌劇院中劇院, 臺中市 · On sale: 2026-11-24 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>2027 NTT Arts NOVA 新藝計畫 晃晃跨幅町《皺褶的虛數》</title>
+      <link>https://www.opentix.life/event/2118596951134978049</link>
+      <guid isPermaLink="false">opentix:2118596951134978049</guid>
+      <pubDate>Tue, 24 Nov 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-05-28 – 2027-05-30 · Venue: 臺中國家歌劇院小劇場, 臺中市 · On sale: 2026-11-24 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>奇巧劇團Reload：十年迴聲《鞍馬天狗》特別演出</title>
+      <link>https://www.opentix.life/event/2123221098614030337</link>
+      <guid isPermaLink="false">opentix:2123221098614030337</guid>
+      <pubDate>Tue, 24 Nov 2026 03:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-03-13 – 2027-03-14 · Venue: 衛武營國家藝術文化中心音樂廳, 高雄市 · On sale: 2026-11-24 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>【驫．馬的心事】名駒與牠們的英雄（下集）</title>
+      <link>https://www.opentix.life/event/2123323963466645505</link>
+      <guid isPermaLink="false">opentix:2123323963466645505</guid>
+      <pubDate>Fri, 20 Nov 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-19 – 2026-12-20 · Venue: 田和越．茶劇場, 高雄市 · On sale: 2026-11-20 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
