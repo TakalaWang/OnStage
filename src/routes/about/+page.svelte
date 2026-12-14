@@ -199,6 +199,25 @@
 				</a>
 			</div>
 		</section>
+
+		<section
+			class="rounded-2xl border border-curtain-100 bg-white p-5 sm:p-6 dark:border-white/10 dark:bg-[#1e1716]"
+		>
+			<h3 class="flex items-center gap-2 text-lg font-semibold text-gray-900 dark:text-gray-100">
+				<Icon name="heart" size={18} class="text-curtain-600" /> 支持幕間
+			</h3>
+			<div class="mt-3 space-y-3 text-sm leading-relaxed text-gray-600 dark:text-gray-300">
+				<p>幕間是個人維護的免費開源專案，沒有廣告。如果它幫你找到想看的戲，歡迎請作者喝杯咖啡：</p>
+				<a
+					href="https://portaly.cc/TakalaWang"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="inline-flex items-center gap-1.5 rounded-full bg-curtain-600 px-4 py-2 text-sm font-medium text-white transition hover:bg-curtain-700"
+				>
+					<Icon name="heart" size={15} /> 請作者喝杯咖啡 <Icon name="arrow-up-right" size={13} />
+				</a>
+			</div>
+		</section>
 	</div>
 
 	<div class="mt-8 text-center">
