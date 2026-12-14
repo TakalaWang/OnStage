@@ -1,2 +1,6 @@
 # ponytail: blank issues stay on — the site's 意見回饋 button opens a prefilled blank issue.
 blank_issues_enabled: true
+contact_links:
+  - name: 資安問題
+    url: https://github.com/TakalaWang/OnStage/security/advisories/new
+    about: 請私下通報漏洞，不要公開敏感資訊。
