@@ -1,6 +1,10 @@
 # OnStage（幕間）
 
-> See every theatre performance in Taiwan in one place.
+[![CI](https://github.com/TakalaWang/OnStage/actions/workflows/ci.yml/badge.svg)](https://github.com/TakalaWang/OnStage/actions/workflows/ci.yml)
+[![Data refresh](https://github.com/TakalaWang/OnStage/actions/workflows/scrape.yml/badge.svg)](https://github.com/TakalaWang/OnStage/actions/workflows/scrape.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+
+> See every theatre performance in Taiwan in one place. **[onstage.takalawang.dev](https://onstage.takalawang.dev/)**
 
 Taiwan's theatre ticketing is fragmented across OPENTIX, udn, KHAM, ERA, KKTIX and Accupass. **OnStage TW** scrapes all of them into one searchable page, so you can find what's on — and when it goes on sale — without checking each site.
 
@@ -78,6 +82,12 @@ See `.env.example` for the optional `ONSTAGE_*` overrides (all have defaults).
 ## Tech stack
 
 SvelteKit (Svelte 5 runes) · TypeScript · Tailwind CSS v4 · `adapter-static` · Leaflet (map) · `node-html-parser` · `html-to-text` · `tsx` · pnpm · ESLint + Prettier.
+
+## Contributing
+
+Contributions are welcome: data fixes, new venues, new ticketing sources, UI improvements. See [CONTRIBUTING.md](./CONTRIBUTING.md) for setup and guidelines, and look for issues labelled [`good first issue`](https://github.com/TakalaWang/OnStage/labels/good%20first%20issue). Please follow the [Code of Conduct](./CODE_OF_CONDUCT.md).
+
+Found wrong or missing show data? [Open a data issue](https://github.com/TakalaWang/OnStage/issues/new?template=data.yml).
 
 ## Data & license
 

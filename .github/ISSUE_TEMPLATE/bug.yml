@@ -1,0 +1,20 @@
+name: 回報問題
+description: 網站壞掉、顯示異常或功能不如預期
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 發生了什麼事
+      description: 你做了什麼、預期看到什麼、實際看到什麼
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 發生的頁面網址
+  - type: input
+    id: env
+    attributes:
+      label: 裝置與瀏覽器
+      placeholder: iPhone 15 / Safari、macOS / Chrome 131…
