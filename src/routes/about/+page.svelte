@@ -18,6 +18,7 @@
 		name="description"
 		content="關於幕間 OnStage TW：免責聲明、著作權、隱私權政策與使用條款。"
 	/>
+	<link rel="canonical" href="https://onstage.takalawang.dev/about" />
 </svelte:head>
 
 <header class="mx-auto flex max-w-3xl items-center justify-between gap-3 px-4 py-3.5 sm:px-5">

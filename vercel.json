@@ -3,5 +3,6 @@
 	"buildCommand": "pnpm run build",
 	"outputDirectory": "build",
 	"framework": null,
-	"cleanUrls": true
+	"cleanUrls": true,
+	"trailingSlash": false
 }
