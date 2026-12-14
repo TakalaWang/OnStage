@@ -48,6 +48,8 @@ describe('cityFromText', () => {
 		['駁二 → 高雄市', '駁二藝術特區', '高雄市'],
 		// findVenue (venues.ts) alias resolution
 		['衛武營 alias → 高雄市 via findVenue', '衛武營', '高雄市'],
+		['venue match ignores case', 'basis coffee 地下室', '臺北市'],
+		['台北小巨蛋 → 臺北市', '台北小巨蛋', '臺北市'],
 		// no match
 		['no match', 'somewhere unrelated', null],
 	])('%s', (_label, input, expected) => {

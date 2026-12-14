@@ -732,7 +732,7 @@ export const VENUES: Venue[] = [
 
 	{
 		name: '基隆文化中心演藝廳',
-		aliases: ['基隆演藝廳', '基隆文化中心', '基隆市文化局演藝廳'],
+		aliases: ['基隆演藝廳', '基隆文化中心', '基隆市文化局演藝廳', '基隆表演藝術中心'],
 		city: '基隆市',
 		lat: 25.1289,
 		lng: 121.7416,
@@ -1034,7 +1034,7 @@ export const VENUES: Venue[] = [
 	{ name: '劉戀藝文空間', aliases: ['劉戀藝文空間'], city: '新北市', lat: 25.03903, lng: 121.4619 },
 	{
 		name: '群島藝術園區 小劇院',
-		aliases: ['群島藝術園區'],
+		aliases: ['群島藝術園區', '群島藝術園'],
 		city: '臺中市',
 		lat: 24.18314,
 		lng: 120.6482,
@@ -1128,17 +1128,36 @@ export const VENUES: Venue[] = [
 		city: '新竹市',
 		lat: 24.7983,
 		lng: 121.0238,
+	}, // Coordinates below verified against OpenStreetMap (2026-12).
+	{
+		name: '臺北小巨蛋',
+		aliases: ['台北小巨蛋', '小巨蛋'],
+		city: '臺北市',
+		lat: 25.05069,
+		lng: 121.55012,
 	},
+	{ name: '光啟社', aliases: ['光啟社'], city: '臺北市', lat: 25.04025, lng: 121.55013 },
+	{ name: '板橋放送所', aliases: ['板橋放送所'], city: '新北市', lat: 25.007, lng: 121.46559 },
+	{
+		name: '空軍三重一村',
+		aliases: ['空軍三重一村'],
+		city: '新北市',
+		lat: 25.05791,
+		lng: 121.4996,
+	},
+	{ name: '桃園火車站', aliases: ['桃園車站'], city: '桃園市', lat: 24.98934, lng: 121.31356 },
+	{ name: '富岡火車站', aliases: ['富岡車站'], city: '桃園市', lat: 24.93443, lng: 121.08317 },
 ];
 
 const MATCHERS: { needle: string; venue: Venue }[] = VENUES.flatMap((venue) =>
-	[venue.name, ...venue.aliases].map((needle) => ({ needle, venue })),
+	[venue.name, ...venue.aliases].map((needle) => ({ needle: needle.toLowerCase(), venue })),
 ).sort((a, b) => b.needle.length - a.needle.length);
 
 export function findVenue(text: string | null | undefined): Venue | null {
 	if (!text) return null;
+	const haystack = text.toLowerCase(); // sources vary in case, e.g. "basis coffee" vs "Basis Coffee"
 	for (const { needle, venue } of MATCHERS) {
-		if (text.includes(needle)) return venue;
+		if (haystack.includes(needle)) return venue;
 	}
 	return null;
 }
