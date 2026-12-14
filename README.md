@@ -92,3 +92,9 @@ Found wrong or missing show data? [Open a data issue](https://github.com/TakalaW
 ## Data & license
 
 Only factual fields are stored (title, dates, venue, on-sale, link); poster images are hot-linked, and ticket links go back to the official platform, which holds the copyright. Scraping is low-frequency and attributed. Code is [MIT](./LICENSE).
+
+## Maintenance
+
+[Changelog](./CHANGELOG.md) · [Security](./SECURITY.md) · [Data refresh workflow](./.github/workflows/scrape.yml)
+
+Renovate is configured to propose routine dependency updates on Mondays before 08:00 Taipei time. Review the lockfile and CI results before merging. The twice-daily data refresh writes directly to main so new listings can reach the site independently of a release.
