@@ -1,0 +1,30 @@
+name: 資料有誤 / 缺少演出
+description: 演出資訊錯誤、重複、分類錯，或某檔戲沒有被收錄
+labels: [data]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: 演出網址
+      description: 本站活動頁，或原售票平台的網址
+      placeholder: https://onstage.takalawang.dev/event/...
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 問題類型
+      options:
+        - 資訊錯誤（日期、場館、票價…）
+        - 沒有被收錄
+        - 不是戲劇，不該出現
+        - 重複出現
+        - 分類或縣市錯誤
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 說明
+      description: 哪裡不對？正確的應該是什麼？
