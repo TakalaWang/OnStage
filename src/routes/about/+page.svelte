@@ -2,7 +2,7 @@
 	import Icon from '$lib/components/Icon.svelte';
 	import { initialDark, applyDark } from '$lib/theme';
 
-	const REPO = 'https://github.com/TakalaWang/onstage-tw';
+	const REPO = 'https://github.com/TakalaWang/OnStage';
 
 	let dark = $state(initialDark());
 
