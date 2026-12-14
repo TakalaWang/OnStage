@@ -89,10 +89,6 @@ Contributions are welcome: data fixes, new venues, new ticketing sources, UI imp
 
 Found wrong or missing show data? [Open a data issue](https://github.com/TakalaWang/OnStage/issues/new?template=data.yml).
 
-## Support
-
-If OnStage helps you find shows, you can [buy me a coffee on Portaly](https://portaly.cc/TakalaWang) ☕. A star on GitHub helps too.
-
 ## Data & license
 
 Only factual fields are stored (title, dates, venue, on-sale, link); poster images are hot-linked, and ticket links go back to the official platform, which holds the copyright. Scraping is low-frequency and attributed. Code is [MIT](./LICENSE).
