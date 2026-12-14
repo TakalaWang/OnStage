@@ -1290,6 +1290,22 @@ export const VENUES: Venue[] = [
 		lat: 22.99948,
 		lng: 120.21273,
 	},
+	// 傳藝中心's 中山堂劇場 (formerly 左營海軍中山堂); address/pin from Google Maps, district per ncfta.gov.tw.
+	{
+		name: '中山堂劇場（左營）',
+		aliases: ['高雄中山堂', '左營中山堂'],
+		city: '高雄市',
+		lat: 22.68986,
+		lng: 120.29195,
+	},
+	// Address/pin from map.culture.tw/locations/403.
+	{
+		name: '國立臺南大學榮譽校區',
+		aliases: ['臺南大學榮譽校區', '台南大學榮譽校區'],
+		city: '臺南市',
+		lat: 22.9758,
+		lng: 120.21682,
+	},
 	{ name: '高雄文學館', aliases: ['高雄文學館'], city: '高雄市', lat: 22.62556, lng: 120.29801 },
 	{ name: 'Loi了咖啡', aliases: ['Loi了咖啡'], city: '高雄市', lat: 22.63327, lng: 120.29994 },
 	{
