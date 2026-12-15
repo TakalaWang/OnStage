@@ -97,4 +97,4 @@ Only factual fields are stored (title, dates, venue, on-sale, link); poster imag
 
 [Changelog](./CHANGELOG.md) · [Security](./SECURITY.md) · [Data refresh workflow](./.github/workflows/scrape.yml)
 
-Renovate is configured to propose routine dependency updates on Mondays before 08:00 Taipei time. Review the lockfile and CI results before merging. The twice-daily data refresh writes directly to main so new listings can reach the site independently of a release.
+Renovate is configured to propose routine dependency updates on Mondays before 08:00 Taipei time. Minor and patch upgrades can merge after CI. Major upgrades require review. Twice-daily listing updates also pass CI before merging. After a successful Vercel deployment, repeated health check failures trigger a checked restore PR from the last verified revision.
