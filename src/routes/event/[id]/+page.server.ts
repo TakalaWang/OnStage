@@ -1,9 +1,9 @@
 import { readFileSync } from 'node:fs';
 import { error } from '@sveltejs/kit';
 import type { PageServerLoad, EntryGenerator } from './$types';
-import type { Show } from '$lib/types';
-import { eventSlug } from '$lib/slug';
-import { buildHubs, relatedShows } from '$lib/hubs';
+import type { Show } from '#lib/types.ts';
+import { eventSlug } from '#lib/slug.ts';
+import { buildHubs, relatedShows } from '#lib/hubs.ts';
 
 export const prerender = true;
 

@@ -1,9 +1,11 @@
+import { trackServer } from '../src/lib/runtime-errors.ts';
 import { writeFileSync } from 'node:fs';
 import { scrapeAll } from '../src/lib/server/scrapers/index';
 import { writeOutputs } from '../src/lib/server/output';
 import { cityFromText } from '../src/lib/server/scrapers/util';
 import { evaluateSourceHealth } from '../src/lib/server/scrapers/health';
 
+process.on('uncaughtExceptionMonitor', (error) => trackServer(error, 'scrape'));
 const start = Date.now();
 const { shows, report } = await scrapeAll();
 

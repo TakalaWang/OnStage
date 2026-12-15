@@ -1,9 +1,8 @@
-import { browser } from '$app/environment';
-import { env } from '$env/dynamic/public';
+import { browser } from '$app/env';
 
 // GA4 測量 ID（格式 G-XXXXXXXXXX）。沒設定時所有函式都會自動 no-op，
 // 本機開發 / 預覽不會送出任何資料。
-export const GA_ID = env.PUBLIC_GA_ID ?? '';
+export const GA_ID = import.meta.env.PUBLIC_GA_ID ?? '';
 
 let loaded = false;
 

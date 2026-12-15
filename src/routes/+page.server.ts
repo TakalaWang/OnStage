@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import type { PageServerLoad } from './$types';
-import type { Show } from '$lib/types';
+import type { Show } from '#lib/types.ts';
 
 export const prerender = true;
 

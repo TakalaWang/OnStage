@@ -31,7 +31,7 @@
 		onclick={() => (open = !open)}
 		aria-expanded={open}
 		aria-label="排序"
-		class="flex items-center gap-1.5 rounded-full border border-gray-300 bg-white px-3.5 py-2 text-sm text-gray-700 transition hover:border-curtain-400 dark:border-white/15 dark:bg-white/5 dark:text-gray-200"
+		class="hover:border-curtain-400 flex items-center gap-1.5 rounded-full border border-gray-300 bg-white px-3.5 py-2 text-sm text-gray-700 transition dark:border-white/15 dark:bg-white/5 dark:text-gray-200"
 	>
 		<span class="text-gray-400 dark:text-gray-500">排序</span>
 		{current}
@@ -47,8 +47,8 @@
 					onclick={() => pick(o.value)}
 					class="block w-full rounded-lg px-2.5 py-1.5 text-left text-sm transition {value ===
 					o.value
-						? 'bg-curtain-50 font-medium text-curtain-700 dark:bg-white/10 dark:text-curtain-300'
-						: 'text-gray-700 hover:bg-curtain-50 dark:text-gray-200 dark:hover:bg-white/5'}"
+						? 'bg-curtain-50 text-curtain-700 dark:text-curtain-300 font-medium dark:bg-white/10'
+						: 'hover:bg-curtain-50 text-gray-700 dark:text-gray-200 dark:hover:bg-white/5'}"
 				>
 					{o.label}
 				</button>

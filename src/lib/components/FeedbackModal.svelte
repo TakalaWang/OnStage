@@ -29,7 +29,7 @@
 <svelte:window onkeydown={onKey} />
 
 <div
-	class="animate-overlay-in fixed inset-0 z-50 flex items-center justify-center bg-curtain-950/70 p-4 backdrop-blur-md"
+	class="animate-overlay-in bg-curtain-950/70 fixed inset-0 z-50 flex items-center justify-center p-4 backdrop-blur-md"
 	role="presentation"
 	onclick={(e) => {
 		if (e.target === e.currentTarget) onclose();
@@ -63,7 +63,7 @@
 						onclick={() => (type = t)}
 						class="rounded-full border px-3 py-1 text-sm transition {type === t
 							? 'border-curtain-600 bg-curtain-600 text-white'
-							: 'border-gray-300 text-gray-600 hover:border-curtain-400 dark:border-white/15 dark:text-gray-300'}"
+							: 'hover:border-curtain-400 border-gray-300 text-gray-600 dark:border-white/15 dark:text-gray-300'}"
 					>
 						{t}
 					</button>
@@ -75,12 +75,12 @@
 				required
 				rows="4"
 				placeholder="想補充的演出、發現的錯誤、想要的功能…"
-				class="w-full resize-none rounded-xl border border-gray-300 bg-white px-3 py-2 text-sm outline-none focus:border-curtain-500 focus:ring-2 focus:ring-curtain-500/20 dark:border-white/15 dark:bg-white/5 dark:text-gray-100"
+				class="focus:border-curtain-500 focus:ring-curtain-500/20 w-full resize-none rounded-xl border border-gray-300 bg-white px-3 py-2 text-sm outline-none focus:ring-2 dark:border-white/15 dark:bg-white/5 dark:text-gray-100"
 			></textarea>
 
 			<button
 				type="submit"
-				class="flex w-full items-center justify-center gap-2 rounded-xl bg-curtain-600 py-3 font-medium text-white transition hover:bg-curtain-700 active:scale-[0.99]"
+				class="bg-curtain-600 hover:bg-curtain-700 flex w-full items-center justify-center gap-2 rounded-xl py-3 font-medium text-white transition active:scale-[0.99]"
 			>
 				送出回饋
 			</button>
