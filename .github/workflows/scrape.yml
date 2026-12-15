@@ -6,6 +6,8 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: write
+  pull-requests: write
   contents: write
   issues: write
 
@@ -15,6 +17,7 @@ concurrency:
 
 jobs:
   scrape:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -26,23 +29,12 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - name: Scrape and regenerate data
         run: pnpm run scrape
-      - name: Commit refreshed data
+      - name: Check and merge refreshed data
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add static/shows.json static/descriptions.json static/feed*.xml static/sitemap.xml
-          if git diff --cached --quiet; then
-            echo "No data changes."
-          else
-            git commit -m "chore: refresh show data [skip ci]"
-            pushed=0
-            for i in 1 2 3 4 5; do
-              if git pull --rebase --autostash origin main && git push; then pushed=1; break; fi
-              echo "push attempt $i failed; retrying in 5s..."
-              sleep 5
-            done
-            [ "$pushed" = 1 ] || { echo "push failed after retries"; exit 1; }
-          fi
+          bash .github/propose.sh data "chore: refresh show data"
       - name: Alert on scraper failure
         if: always()
         env:
