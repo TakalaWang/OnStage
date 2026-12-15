@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { receive, trackServer, trackClient } from '../src/lib/runtime-errors.ts';
+import { POST as receive } from '../api/errors.js';
+import { trackServer, trackClient } from '../src/lib/runtime-errors.ts';
 
 test('reports omit request data, reject cross-site requests and suppress duplicates', async (t) => {
 	const logs = [];
