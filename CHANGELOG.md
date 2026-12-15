@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.1.0](https://github.com/TakalaWang/OnStage/compare/v1.0.0...v1.1.0) (2026-12-15)
+
+
+### Features
+
+* automate releases, report runtime errors and audit pages with Lighthouse CI ([#25](https://github.com/TakalaWang/OnStage/issues/25)) ([581e651](https://github.com/TakalaWang/OnStage/commit/581e6512a9da6ed0c526522bbb13a95604cf7146))
+
+
+### Bug Fixes
+
+* **venues:** add 左營中山堂劇場 and 臺南大學榮譽校區 ([#22](https://github.com/TakalaWang/OnStage/issues/22)) ([be9a0b3](https://github.com/TakalaWang/OnStage/commit/be9a0b31c8036dedff7c76226329a1adab69a6da))
+* **venues:** map 27 more venues, stop broad aliases mis-placing shows ([#21](https://github.com/TakalaWang/OnStage/issues/21)) ([1129afe](https://github.com/TakalaWang/OnStage/commit/1129afe84f2f55c39b6b95752a831f08000f58cb))
+
 ## [1.0.0](https://github.com/TakalaWang/OnStage/releases/tag/v1.0.0) · 2026-12-15
 
 First stable release of OnStage (幕間), a directory of theatre performances in Taiwan.
