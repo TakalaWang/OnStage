@@ -1,14 +1,14 @@
 <script lang="ts">
-	import { SOURCE_LABELS } from '$lib/types';
-	import { fmtDateRange, fmtPrice, fmtOnSale, SOURCE_COLOR } from '$lib/format';
-	import { downloadShowIcs } from '$lib/ics';
-	import { eventPath } from '$lib/slug';
-	import { hubPath, hubTitle } from '$lib/hubs';
-	import { initialDark, applyDark } from '$lib/theme';
-	import { thumb } from '$lib/img';
-	import { findVenue } from '$lib/venues';
-	import { googleMapsSearchUrl } from '$lib/maps';
-	import Icon from '$lib/components/Icon.svelte';
+	import { SOURCE_LABELS } from '#lib/types.ts';
+	import { fmtDateRange, fmtPrice, fmtOnSale, SOURCE_COLOR } from '#lib/format.ts';
+	import { downloadShowIcs } from '#lib/ics.ts';
+	import { eventPath } from '#lib/slug.ts';
+	import { hubPath, hubTitle } from '#lib/hubs.ts';
+	import { initialDark, applyDark } from '#lib/theme.ts';
+	import { thumb } from '#lib/img.ts';
+	import { findVenue } from '#lib/venues.ts';
+	import { googleMapsSearchUrl } from '#lib/maps.ts';
+	import Icon from '#lib/components/Icon.svelte';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
@@ -118,19 +118,19 @@
 
 <header class="mx-auto flex max-w-3xl items-center justify-between gap-3 px-4 py-3.5 sm:px-5">
 	<a href="/" class="flex items-center gap-2 text-lg font-bold">
-		幕間 <span class="font-display text-base font-normal italic text-gray-400">OnStage TW</span>
+		幕間 <span class="font-display text-base font-normal text-gray-400 italic">OnStage TW</span>
 	</a>
 	<div class="flex items-center gap-2">
 		<a
 			href="/"
-			class="rounded-full border border-gray-200 px-3 py-1.5 text-sm text-gray-600 transition hover:border-curtain-400 hover:text-curtain-600 dark:border-white/15 dark:text-gray-300"
+			class="hover:border-curtain-400 hover:text-curtain-600 rounded-full border border-gray-200 px-3 py-1.5 text-sm text-gray-600 transition dark:border-white/15 dark:text-gray-300"
 		>
 			← 所有演出
 		</a>
 		<button
 			onclick={toggleTheme}
 			aria-label="切換深色 / 淺色模式"
-			class="flex h-9 w-9 items-center justify-center rounded-full border border-gray-200 bg-white text-gray-600 transition hover:border-curtain-400 dark:border-white/15 dark:bg-white/5 dark:text-gray-300"
+			class="hover:border-curtain-400 flex h-9 w-9 items-center justify-center rounded-full border border-gray-200 bg-white text-gray-600 transition dark:border-white/15 dark:bg-white/5 dark:text-gray-300"
 		>
 			<Icon name={dark ? 'sun' : 'moon'} size={16} />
 		</button>
@@ -139,7 +139,7 @@
 
 <main class="mx-auto max-w-3xl px-4 pb-16 sm:px-5">
 	<article
-		class="overflow-hidden rounded-3xl border border-curtain-100 bg-white shadow-sm dark:border-white/10 dark:bg-[#1e1716]"
+		class="border-curtain-100 overflow-hidden rounded-3xl border bg-white shadow-sm dark:border-white/10 dark:bg-[#1e1716]"
 	>
 		{#if show.imageUrl}
 			<img
@@ -147,7 +147,7 @@
 				alt={show.title}
 				decoding="async"
 				referrerpolicy="no-referrer"
-				class="max-h-96 w-full bg-curtain-950 object-contain"
+				class="bg-curtain-950 max-h-96 w-full object-contain"
 			/>
 		{/if}
 
@@ -163,14 +163,14 @@
 					href={show.url}
 					target="_blank"
 					rel="noopener noreferrer"
-					class="flex shrink-0 items-center gap-1.5 rounded-full bg-curtain-600 px-4 py-2 text-sm font-medium text-white transition hover:bg-curtain-700 active:scale-95"
+					class="bg-curtain-600 hover:bg-curtain-700 flex shrink-0 items-center gap-1.5 rounded-full px-4 py-2 text-sm font-medium text-white transition active:scale-95"
 				>
 					前往購票 <Icon name="arrow-up-right" size={15} />
 				</a>
 			</div>
 
 			<h1
-				class="font-display text-2xl font-semibold leading-snug text-gray-900 sm:text-3xl dark:text-gray-100"
+				class="font-display text-2xl leading-snug font-semibold text-gray-900 sm:text-3xl dark:text-gray-100"
 			>
 				{show.title}
 			</h1>
@@ -188,16 +188,17 @@
 								href={googleMapsSearchUrl(show.venue, show.city)}
 								target="_blank"
 								rel="noopener noreferrer"
-								class="underline decoration-gray-300 underline-offset-2 hover:text-curtain-600"
-								>{show.venue}</a
+								class="hover:text-curtain-600 underline decoration-gray-300 underline-offset-2"
 							>
+								{show.venue}
+							</a>
 						{:else}{show.venue ?? ''}{/if}{show.city ? ` · ${show.city}` : ''}
 					</dd>
 				{/if}
 				{#if fmtOnSale(show.onSaleAt, true)}
 					<Icon name="ticket" size={16} class="text-curtain-500" />
 					<dt class="text-gray-400">開賣時間</dt>
-					<dd class="font-medium text-curtain-600">{fmtOnSale(show.onSaleAt, true)}</dd>
+					<dd class="text-curtain-600 font-medium">{fmtOnSale(show.onSaleAt, true)}</dd>
 				{/if}
 				{#if fmtPrice(show)}
 					<Icon name="tag" size={16} class="text-curtain-500" />
@@ -220,14 +221,14 @@
 				<button
 					type="button"
 					onclick={() => downloadShowIcs(show)}
-					class="flex items-center gap-1.5 rounded-full border border-gray-300 px-3.5 py-1.5 text-sm text-gray-600 transition hover:border-curtain-400 hover:text-curtain-600 dark:border-white/15 dark:text-gray-300"
+					class="hover:border-curtain-400 hover:text-curtain-600 flex items-center gap-1.5 rounded-full border border-gray-300 px-3.5 py-1.5 text-sm text-gray-600 transition dark:border-white/15 dark:text-gray-300"
 				>
 					<Icon name="calendar-plus" size={15} /> 加入行事曆{show.onSaleAt ? '（含開賣提醒）' : ''}
 				</button>
 				<button
 					type="button"
 					onclick={share}
-					class="flex items-center gap-1.5 rounded-full border border-gray-300 px-3.5 py-1.5 text-sm text-gray-600 transition hover:border-curtain-400 hover:text-curtain-600 dark:border-white/15 dark:text-gray-300"
+					class="hover:border-curtain-400 hover:text-curtain-600 flex items-center gap-1.5 rounded-full border border-gray-300 px-3.5 py-1.5 text-sm text-gray-600 transition dark:border-white/15 dark:text-gray-300"
 				>
 					<Icon name="share" size={15} />
 					{shared ? '已複製連結' : '分享'}
@@ -235,16 +236,17 @@
 			</div>
 
 			{#if show.sessions.length > 1}
-				<div class="rounded-2xl bg-curtain-50 p-4 dark:bg-white/5">
+				<div class="bg-curtain-50 rounded-2xl p-4 dark:bg-white/5">
 					<p class="mb-2 text-sm font-medium text-gray-700 dark:text-gray-200">各場次</p>
 					<ul class="space-y-1.5 text-sm text-gray-600 dark:text-gray-300">
 						{#each show.sessions as session, i (i)}
 							<li class="flex flex-wrap items-center gap-x-2">
-								<span class="tabular-nums"
-									>{session.date ? session.date.replaceAll('-', '/') : '—'}</span
-								>
-								{#if session.venue}<span class="text-gray-300">·</span><span>{session.venue}</span
-									>{/if}
+								<span class="tabular-nums">
+									{session.date ? session.date.replaceAll('-', '/') : '—'}
+								</span>
+								{#if session.venue}<span class="text-gray-300">·</span><span>
+										{session.venue}
+									</span>{/if}
 								{#if fmtOnSale(session.onSaleAt)}
 									<span class="text-curtain-600">（{fmtOnSale(session.onSaleAt)} 開賣）</span>
 								{/if}
@@ -256,7 +258,7 @@
 
 			{#if show.description}
 				<div
-					class="prose prose-sm max-w-none whitespace-pre-line text-gray-700 dark:prose-invert dark:text-gray-300"
+					class="prose prose-sm dark:prose-invert max-w-none whitespace-pre-line text-gray-700 dark:text-gray-300"
 				>
 					{show.description}
 				</div>
@@ -292,7 +294,7 @@
 						<li>
 							<a
 								href={eventPath(r.id)}
-								class="flex gap-3 rounded-2xl border border-curtain-100 bg-white p-3 transition hover:border-curtain-400 dark:border-white/10 dark:bg-[#1e1716]"
+								class="border-curtain-100 hover:border-curtain-400 flex gap-3 rounded-2xl border bg-white p-3 transition dark:border-white/10 dark:bg-[#1e1716]"
 							>
 								{#if r.imageUrl}
 									<img
@@ -303,13 +305,13 @@
 										loading="lazy"
 										decoding="async"
 										referrerpolicy="no-referrer"
-										class="h-16 w-24 shrink-0 rounded-lg bg-curtain-950 object-cover"
+										class="bg-curtain-950 h-16 w-24 shrink-0 rounded-lg object-cover"
 									/>
 								{/if}
 								<span class="min-w-0">
-									<span class="line-clamp-2 text-sm font-medium text-gray-800 dark:text-gray-100"
-										>{r.title}</span
-									>
+									<span class="line-clamp-2 text-sm font-medium text-gray-800 dark:text-gray-100">
+										{r.title}
+									</span>
 									<span class="mt-1 block text-xs text-gray-500">
 										{fmtDateRange(r)}{r.venue ? ` · ${r.venue}` : ''}
 									</span>
@@ -324,7 +326,7 @@
 					{#each data.hubs as h (h.kind)}
 						<a
 							href={hubPath(h.kind, h.slug)}
-							class="rounded-full border border-gray-300 px-3.5 py-1.5 text-gray-600 transition hover:border-curtain-400 hover:text-curtain-600 dark:border-white/15 dark:text-gray-300"
+							class="hover:border-curtain-400 hover:text-curtain-600 rounded-full border border-gray-300 px-3.5 py-1.5 text-gray-600 transition dark:border-white/15 dark:text-gray-300"
 						>
 							更多{hubTitle(h)} →
 						</a>

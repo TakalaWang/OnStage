@@ -96,7 +96,7 @@
 		aria-label="演出日期區間"
 		class="flex items-center gap-1.5 rounded-full border bg-white px-3.5 py-2 text-sm transition dark:bg-white/5 {hasValue
 			? 'border-curtain-500 text-curtain-600 dark:text-curtain-300'
-			: 'border-gray-300 text-gray-700 hover:border-curtain-400 dark:border-white/15 dark:text-gray-200'}"
+			: 'hover:border-curtain-400 border-gray-300 text-gray-700 dark:border-white/15 dark:text-gray-200'}"
 	>
 		<Icon name="calendar" size={14} class={hasValue ? '' : 'text-gray-400'} />
 		{triggerLabel}
@@ -111,7 +111,7 @@
 					type="button"
 					onclick={() => changeMonth(-1)}
 					aria-label="上一月"
-					class="flex h-7 w-7 items-center justify-center rounded-full text-lg text-gray-500 transition hover:bg-curtain-50 hover:text-curtain-600 dark:text-gray-300 dark:hover:bg-white/5"
+					class="hover:bg-curtain-50 hover:text-curtain-600 flex h-7 w-7 items-center justify-center rounded-full text-lg text-gray-500 transition dark:text-gray-300 dark:hover:bg-white/5"
 				>
 					‹
 				</button>
@@ -120,7 +120,7 @@
 					type="button"
 					onclick={() => changeMonth(1)}
 					aria-label="下一月"
-					class="flex h-7 w-7 items-center justify-center rounded-full text-lg text-gray-500 transition hover:bg-curtain-50 hover:text-curtain-600 dark:text-gray-300 dark:hover:bg-white/5"
+					class="hover:bg-curtain-50 hover:text-curtain-600 flex h-7 w-7 items-center justify-center rounded-full text-lg text-gray-500 transition dark:text-gray-300 dark:hover:bg-white/5"
 				>
 					›
 				</button>
@@ -141,9 +141,9 @@
 								? 'bg-curtain-600 font-semibold text-white'
 								: inRange(cell.key)
 									? 'bg-curtain-100 text-curtain-700 dark:bg-curtain-500/20 dark:text-curtain-200'
-									: 'text-gray-700 hover:bg-curtain-50 dark:text-gray-200 dark:hover:bg-white/5'} {cell.key ===
+									: 'hover:bg-curtain-50 text-gray-700 dark:text-gray-200 dark:hover:bg-white/5'} {cell.key ===
 								todayKey && !isEnd
-								? 'ring-1 ring-curtain-300 dark:ring-curtain-500/50'
+								? 'ring-curtain-300 dark:ring-curtain-500/50 ring-1'
 								: ''}"
 						>
 							{cell.day}
@@ -157,14 +157,14 @@
 				<button
 					type="button"
 					onclick={clear}
-					class="text-xs text-gray-400 transition hover:text-curtain-600"
+					class="hover:text-curtain-600 text-xs text-gray-400 transition"
 				>
 					清除
 				</button>
 				<button
 					type="button"
 					onclick={() => (open = false)}
-					class="rounded-full bg-curtain-600 px-3 py-1 text-xs font-medium text-white transition hover:bg-curtain-700"
+					class="bg-curtain-600 hover:bg-curtain-700 rounded-full px-3 py-1 text-xs font-medium text-white transition"
 				>
 					完成
 				</button>

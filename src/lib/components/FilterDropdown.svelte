@@ -53,7 +53,7 @@
 		aria-expanded={open}
 		class="flex items-center gap-1.5 rounded-full border bg-white px-3.5 py-2 text-sm transition dark:bg-white/5 {active
 			? 'border-curtain-500 text-curtain-600'
-			: 'border-gray-300 text-gray-700 hover:border-curtain-400 dark:border-white/15 dark:text-gray-200'}"
+			: 'hover:border-curtain-400 border-gray-300 text-gray-700 dark:border-white/15 dark:text-gray-200'}"
 	>
 		{label}
 		<Icon name="chevron-down" size={14} class="transition-transform {open ? 'rotate-180' : ''}" />
@@ -66,7 +66,7 @@
 				{@const vals = g.children.map((c) => c.value)}
 				{@const on = vals.filter((v) => selected.includes(v)).length}
 				<label
-					class="flex cursor-pointer items-center gap-2 rounded-lg px-2 py-1.5 text-sm font-semibold text-gray-800 hover:bg-curtain-50 dark:text-gray-100 dark:hover:bg-white/5"
+					class="hover:bg-curtain-50 flex cursor-pointer items-center gap-2 rounded-lg px-2 py-1.5 text-sm font-semibold text-gray-800 dark:text-gray-100 dark:hover:bg-white/5"
 				>
 					<input
 						type="checkbox"
@@ -79,7 +79,7 @@
 				</label>
 				{#each g.children as c (c.value)}
 					<label
-						class="flex cursor-pointer items-center gap-2 rounded-lg py-1 pr-2 pl-7 text-sm text-gray-700 hover:bg-curtain-50 dark:text-gray-200 dark:hover:bg-white/5"
+						class="hover:bg-curtain-50 flex cursor-pointer items-center gap-2 rounded-lg py-1 pr-2 pl-7 text-sm text-gray-700 dark:text-gray-200 dark:hover:bg-white/5"
 					>
 						<input
 							type="checkbox"
@@ -93,7 +93,7 @@
 			{/each}
 			{#each options as o (o.value)}
 				<label
-					class="flex cursor-pointer items-center gap-2 rounded-lg px-2 py-1.5 text-sm text-gray-700 hover:bg-curtain-50 dark:text-gray-200 dark:hover:bg-white/5"
+					class="hover:bg-curtain-50 flex cursor-pointer items-center gap-2 rounded-lg px-2 py-1.5 text-sm text-gray-700 dark:text-gray-200 dark:hover:bg-white/5"
 				>
 					<input
 						type="checkbox"
@@ -108,7 +108,7 @@
 				<button
 					type="button"
 					onclick={() => (selected = [])}
-					class="mt-1 w-full rounded-lg px-2 py-1.5 text-left text-xs text-gray-400 hover:text-curtain-600"
+					class="hover:text-curtain-600 mt-1 w-full rounded-lg px-2 py-1.5 text-left text-xs text-gray-400"
 				>
 					清除
 				</button>

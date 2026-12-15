@@ -3,22 +3,22 @@
 </script>
 
 <script lang="ts">
-	import { SOURCE_LABELS, type Source, type Show } from '$lib/types';
-	import ShowCard from '$lib/components/ShowCard.svelte';
-	import ShowModal from '$lib/components/ShowModal.svelte';
-	import FeedbackModal from '$lib/components/FeedbackModal.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import favicon from '$lib/assets/favicon.svg';
-	import { favorites } from '$lib/favorites.svelte';
-	import { GENRE_SLUG } from '$lib/genres';
-	import { eventPath } from '$lib/slug';
-	import { buildHubs, hubPath, hubTitle } from '$lib/hubs';
-	import { REGION_ORDER, REGIONS } from '$lib/regions';
-	import { findVenue } from '$lib/venues';
-	import { initialDark, applyDark } from '$lib/theme';
-	import FilterDropdown from '$lib/components/FilterDropdown.svelte';
-	import SortMenu from '$lib/components/SortMenu.svelte';
-	import DateRangePicker from '$lib/components/DateRangePicker.svelte';
+	import { SOURCE_LABELS, type Source, type Show } from '#lib/types.ts';
+	import ShowCard from '#lib/components/ShowCard.svelte';
+	import ShowModal from '#lib/components/ShowModal.svelte';
+	import FeedbackModal from '#lib/components/FeedbackModal.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import favicon from '#lib/assets/favicon.svg';
+	import { favorites } from '#lib/favorites.svelte.ts';
+	import { GENRE_SLUG } from '#lib/genres.ts';
+	import { eventPath } from '#lib/slug.ts';
+	import { buildHubs, hubPath, hubTitle } from '#lib/hubs.ts';
+	import { REGION_ORDER, REGIONS } from '#lib/regions.ts';
+	import { findVenue } from '#lib/venues.ts';
+	import { initialDark, applyDark } from '#lib/theme.ts';
+	import FilterDropdown from '#lib/components/FilterDropdown.svelte';
+	import SortMenu from '#lib/components/SortMenu.svelte';
+	import DateRangePicker from '#lib/components/DateRangePicker.svelte';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
@@ -334,7 +334,7 @@
 				<span class="curtain-eyelet absolute -top-2 left-1/2 -translate-x-1/2"></span>
 				<img src={favicon} alt="" class="h-14 w-14 rounded-2xl shadow-lg" />
 				<div class="mt-3 text-4xl font-bold tracking-tight text-amber-50">幕間</div>
-				<div class="mt-1 font-display text-lg italic text-gold-400">OnStage TW</div>
+				<div class="font-display text-gold-400 mt-1 text-lg italic">OnStage TW</div>
 				<div class="mt-3 text-xs tracking-[0.25em] text-amber-100/70">台灣戲劇演出整合平台</div>
 			</div>
 		</div>
@@ -342,14 +342,14 @@
 {/if}
 
 <div
-	class="sticky top-0 z-30 border-b border-curtain-100 bg-curtain-50/90 backdrop-blur-xl dark:border-white/10 dark:bg-[#16100f]/90"
+	class="border-curtain-100 bg-curtain-50/90 sticky top-0 z-30 border-b backdrop-blur-xl dark:border-white/10 dark:bg-[#16100f]/90"
 >
 	<header class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 pt-3 pb-1 sm:px-5">
 		<div class="flex min-w-0 items-center gap-2.5">
 			<img src={favicon} alt="" class="h-9 w-9 shrink-0 rounded-lg shadow-sm" />
 			<div class="flex items-baseline gap-2">
-				<h1 class="whitespace-nowrap text-2xl font-bold tracking-tight">幕間</h1>
-				<span class="hidden font-display text-lg italic text-gray-400 sm:inline dark:text-gray-500">
+				<h1 class="text-2xl font-bold tracking-tight whitespace-nowrap">幕間</h1>
+				<span class="font-display hidden text-lg text-gray-400 italic sm:inline dark:text-gray-500">
 					OnStage TW
 				</span>
 			</div>
@@ -362,14 +362,14 @@
 		<div class="flex shrink-0 items-center gap-1.5 sm:gap-2">
 			<a
 				href="/about"
-				class="rounded-full px-2 py-2 text-sm text-gray-500 transition hover:text-curtain-600 dark:text-gray-400 dark:hover:text-curtain-400"
+				class="hover:text-curtain-600 dark:hover:text-curtain-400 rounded-full px-2 py-2 text-sm text-gray-500 transition dark:text-gray-400"
 			>
 				關於
 			</a>
 			<button
 				onclick={toggleTheme}
 				aria-label="切換深色 / 淺色模式"
-				class="flex h-9 w-9 items-center justify-center rounded-full border border-gray-200 bg-white text-gray-600 transition hover:border-curtain-400 hover:text-curtain-600 dark:border-white/15 dark:bg-white/5 dark:text-gray-300"
+				class="hover:border-curtain-400 hover:text-curtain-600 flex h-9 w-9 items-center justify-center rounded-full border border-gray-200 bg-white text-gray-600 transition dark:border-white/15 dark:bg-white/5 dark:text-gray-300"
 			>
 				<Icon name={dark ? 'sun' : 'moon'} size={16} />
 			</button>
@@ -378,14 +378,14 @@
 				target="_blank"
 				rel="noopener noreferrer"
 				aria-label="GitHub（給顆 Star）"
-				class="flex h-9 w-9 items-center justify-center rounded-full border border-gray-200 bg-white text-gray-600 transition hover:border-curtain-400 hover:text-curtain-600 dark:border-white/15 dark:bg-white/5 dark:text-gray-300"
+				class="hover:border-curtain-400 hover:text-curtain-600 flex h-9 w-9 items-center justify-center rounded-full border border-gray-200 bg-white text-gray-600 transition dark:border-white/15 dark:bg-white/5 dark:text-gray-300"
 			>
 				<Icon name="github" size={16} />
 			</a>
 			<button
 				onclick={() => (showFeedback = true)}
 				aria-label="意見回饋"
-				class="flex h-9 w-9 items-center justify-center rounded-full border border-gray-200 bg-white text-gray-600 transition hover:border-curtain-400 hover:text-curtain-600 dark:border-white/15 dark:bg-white/5 dark:text-gray-300"
+				class="hover:border-curtain-400 hover:text-curtain-600 flex h-9 w-9 items-center justify-center rounded-full border border-gray-200 bg-white text-gray-600 transition dark:border-white/15 dark:bg-white/5 dark:text-gray-300"
 			>
 				<Icon name="message" size={16} />
 			</button>
@@ -395,7 +395,7 @@
 				aria-label="只看收藏"
 				class="flex items-center gap-1.5 rounded-full border px-2.5 py-2 text-sm font-medium transition active:scale-[0.98] sm:px-3 {onlyFavorites
 					? 'border-curtain-600 bg-curtain-600 text-white'
-					: 'border-gray-200 bg-white text-gray-600 hover:border-curtain-400 dark:border-white/15 dark:bg-white/5 dark:text-gray-300'}"
+					: 'hover:border-curtain-400 border-gray-200 bg-white text-gray-600 dark:border-white/15 dark:bg-white/5 dark:text-gray-300'}"
 			>
 				<Icon name="heart" size={15} filled={onlyFavorites} />
 				<span class="hidden sm:inline">收藏</span>
@@ -403,7 +403,9 @@
 			</button>
 			<button
 				onclick={() => (showSubscribe = !showSubscribe)}
-				class="flex items-center gap-1.5 rounded-full bg-curtain-600 px-3.5 py-2 text-sm font-medium text-white transition hover:bg-curtain-700 active:scale-[0.98]"
+				aria-label="RSS 訂閱"
+				aria-expanded={showSubscribe}
+				class="bg-curtain-600 hover:bg-curtain-700 flex items-center gap-1.5 rounded-full px-3.5 py-2 text-sm font-medium text-white transition active:scale-[0.98]"
 			>
 				<Icon name="rss" size={15} />
 				<span class="hidden sm:inline">RSS 訂閱</span>
@@ -412,14 +414,14 @@
 	</header>
 	<div class="mx-auto max-w-6xl px-4 pb-2 sm:px-5">
 		<div class="relative">
-			<span class="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400">
+			<span class="pointer-events-none absolute top-1/2 left-3.5 -translate-y-1/2 text-gray-400">
 				<Icon name="search" size={16} />
 			</span>
 			<input
 				type="search"
 				bind:value={query}
 				placeholder="搜尋劇名、場館、主辦、分類…"
-				class="w-full rounded-full border border-gray-300 bg-white py-2.5 pl-10 pr-4 text-sm outline-none transition focus:border-curtain-500 focus:ring-2 focus:ring-curtain-500/20 dark:border-white/15 dark:bg-white/5 dark:text-gray-100"
+				class="focus:border-curtain-500 focus:ring-curtain-500/20 w-full rounded-full border border-gray-300 bg-white py-2.5 pr-4 pl-10 text-sm transition outline-none focus:ring-2 dark:border-white/15 dark:bg-white/5 dark:text-gray-100"
 			/>
 		</div>
 		<button
@@ -428,7 +430,7 @@
 			aria-controls="advanced-filters"
 			class="mx-auto mt-1 flex items-center gap-1 px-3 py-1 text-xs font-medium transition {activeFilterCount
 				? 'text-curtain-600 dark:text-curtain-400'
-				: 'text-gray-400 hover:text-curtain-600 dark:hover:text-curtain-400'}"
+				: 'hover:text-curtain-600 dark:hover:text-curtain-400 text-gray-400'}"
 		>
 			{showFilters ? '收合篩選' : '進階篩選'}{!showFilters && activeFilterCount
 				? `（已套用 ${activeFilterCount}）`
@@ -443,7 +445,7 @@
 	{#if showFilters}
 		<div
 			id="advanced-filters"
-			class="border-b border-curtain-100 bg-curtain-50/70 dark:border-white/10 dark:bg-[#16100f]/70"
+			class="border-curtain-100 bg-curtain-50/70 border-b dark:border-white/10 dark:bg-[#16100f]/70"
 		>
 			<div class="mx-auto max-w-6xl space-y-3 px-5 py-3">
 				<div class="flex flex-wrap items-center gap-2">
@@ -462,7 +464,7 @@
 					<DateRangePicker bind:from={fromDate} bind:to={toDate} />
 
 					<span
-						class="flex items-center gap-1 rounded-full border border-gray-300 bg-white py-1 pl-3 pr-2 text-sm text-gray-500 dark:border-white/15 dark:bg-white/5 dark:text-gray-400"
+						class="flex items-center gap-1 rounded-full border border-gray-300 bg-white py-1 pr-2 pl-3 text-sm text-gray-500 dark:border-white/15 dark:bg-white/5 dark:text-gray-400"
 					>
 						<Icon name="tag" size={14} class="text-gray-400" />
 						<span class="text-xs">NT$</span>
@@ -488,7 +490,7 @@
 					<label
 						class="flex cursor-pointer items-center gap-1.5 rounded-full border px-3 py-2 text-sm transition {youthOnly
 							? 'border-curtain-600 bg-curtain-600 text-white'
-							: 'border-gray-300 bg-white text-gray-600 hover:border-curtain-400 dark:border-white/15 dark:bg-white/5 dark:text-gray-300'}"
+							: 'hover:border-curtain-400 border-gray-300 bg-white text-gray-600 dark:border-white/15 dark:bg-white/5 dark:text-gray-300'}"
 					>
 						<input type="checkbox" bind:checked={youthOnly} class="sr-only" />
 						<Icon name="ticket" size={14} /> 青年席
@@ -501,7 +503,7 @@
 					<div class="flex">
 						<button
 							onclick={resetFilters}
-							class="ml-auto flex items-center gap-1 text-sm text-gray-400 underline hover:text-curtain-600"
+							class="hover:text-curtain-600 ml-auto flex items-center gap-1 text-sm text-gray-400 underline"
 						>
 							<Icon name="x" size={13} /> 清除篩選
 						</button>
@@ -513,7 +515,7 @@
 </div>
 
 {#if showSubscribe}
-	<div class="border-b border-curtain-100 bg-white dark:border-white/10 dark:bg-[#1e1716]">
+	<div class="border-curtain-100 border-b bg-white dark:border-white/10 dark:bg-[#1e1716]">
 		<div class="mx-auto max-w-6xl space-y-3 px-5 py-5 text-sm text-gray-600 dark:text-gray-300">
 			<p class="flex items-center gap-2 font-medium text-gray-800 dark:text-gray-100">
 				<Icon name="rss" size={16} class="text-curtain-600" /> 用 RSS 訂閱開賣資訊
@@ -524,12 +526,13 @@
 			</p>
 			<div class="flex flex-wrap items-center gap-2">
 				<code
-					class="rounded-lg bg-curtain-50 px-3 py-2 text-xs text-curtain-800 dark:bg-white/10 dark:text-gray-200"
-					>{data.siteUrl}/feed.xml</code
+					class="bg-curtain-50 text-curtain-800 rounded-lg px-3 py-2 text-xs dark:bg-white/10 dark:text-gray-200"
 				>
+					{data.siteUrl}/feed.xml
+				</code>
 				<a
 					href="/feed.xml"
-					class="flex items-center gap-1.5 rounded-full bg-curtain-600 px-4 py-2 text-xs font-medium text-white transition hover:bg-curtain-700"
+					class="bg-curtain-600 hover:bg-curtain-700 flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-medium text-white transition"
 				>
 					開啟 feed.xml <Icon name="arrow-up-right" size={13} />
 				</a>
@@ -539,7 +542,7 @@
 				{#each presentSources as s (s)}
 					<a
 						href={`/feed-${s}.xml`}
-						class="rounded-full border border-gray-300 px-2.5 py-1 text-xs text-gray-500 transition hover:border-curtain-400 hover:text-curtain-600 dark:border-white/15 dark:text-gray-400"
+						class="hover:border-curtain-400 hover:text-curtain-600 rounded-full border border-gray-300 px-2.5 py-1 text-xs text-gray-500 transition dark:border-white/15 dark:text-gray-400"
 					>
 						{SOURCE_LABELS[s]}
 					</a>
@@ -550,7 +553,7 @@
 				{#each categories.filter((c) => GENRE_SLUG[c]) as c (c)}
 					<a
 						href={`/feed-genre-${GENRE_SLUG[c]}.xml`}
-						class="rounded-full border border-gray-300 px-2.5 py-1 text-xs text-gray-500 transition hover:border-curtain-400 hover:text-curtain-600 dark:border-white/15 dark:text-gray-400"
+						class="hover:border-curtain-400 hover:text-curtain-600 rounded-full border border-gray-300 px-2.5 py-1 text-xs text-gray-500 transition dark:border-white/15 dark:text-gray-400"
 					>
 						{c}
 					</a>
@@ -570,19 +573,19 @@
 	>
 		<p>
 			共 {filtered.length} 檔{#if updatedLabel}<span class="text-gray-400">
-					· 資料更新於 {updatedLabel}</span
-				>{/if}
+					· 資料更新於 {updatedLabel}
+				</span>{/if}
 		</p>
 		<div class="flex shrink-0 items-center gap-2">
 			<a
 				href="/calendar"
-				class="flex items-center gap-1.5 rounded-full border border-gray-300 px-3 py-1.5 font-medium transition hover:border-curtain-400 hover:text-curtain-600 dark:border-white/15"
+				class="hover:border-curtain-400 hover:text-curtain-600 flex items-center gap-1.5 rounded-full border border-gray-300 px-3 py-1.5 font-medium transition dark:border-white/15"
 			>
 				<Icon name="calendar" size={15} /> 月曆
 			</a>
 			<a
 				href="/map"
-				class="flex items-center gap-1.5 rounded-full border border-gray-300 px-3 py-1.5 font-medium transition hover:border-curtain-400 hover:text-curtain-600 dark:border-white/15"
+				class="hover:border-curtain-400 hover:text-curtain-600 flex items-center gap-1.5 rounded-full border border-gray-300 px-3 py-1.5 font-medium transition dark:border-white/15"
 			>
 				<Icon name="map-pin" size={15} /> 地圖
 			</a>
@@ -615,17 +618,17 @@
 {/if}
 
 <footer
-	class="border-t border-curtain-100 py-8 text-center text-xs text-gray-400 dark:border-white/10"
+	class="border-curtain-100 border-t py-8 text-center text-xs text-gray-400 dark:border-white/10"
 >
 	{#if hubLinks.length}
 		<nav
 			aria-label="依類型與縣市瀏覽"
-			class="mx-auto mb-6 flex max-w-3xl flex-wrap justify-center gap-x-3 gap-y-1.5 px-5"
+			class="mx-auto mb-6 flex max-w-3xl flex-wrap justify-center gap-x-3 gap-y-3 px-5"
 		>
 			{#each hubLinks as h (h.kind + h.slug)}
 				<a
 					href={hubPath(h.kind, h.slug)}
-					class="text-gray-500 hover:text-curtain-600 dark:text-gray-300"
+					class="hover:text-curtain-600 text-gray-500 dark:text-gray-300"
 				>
 					{hubTitle(h)}
 				</a>
@@ -637,7 +640,7 @@
 			href={REPO}
 			target="_blank"
 			rel="noopener noreferrer"
-			class="inline-flex items-center gap-1 font-medium text-gray-500 hover:text-curtain-600 dark:text-gray-300"
+			class="hover:text-curtain-600 inline-flex items-center gap-1 font-medium text-gray-500 dark:text-gray-300"
 		>
 			<Icon name="star" size={12} /> 喜歡的話，在 GitHub 給顆 Star
 		</a>
@@ -645,7 +648,7 @@
 			href="https://portaly.cc/TakalaWang"
 			target="_blank"
 			rel="noopener noreferrer"
-			class="inline-flex items-center gap-1 font-medium text-gray-500 hover:text-curtain-600 dark:text-gray-300"
+			class="hover:text-curtain-600 inline-flex items-center gap-1 font-medium text-gray-500 dark:text-gray-300"
 		>
 			<Icon name="heart" size={12} /> 請作者喝杯咖啡
 		</a>
@@ -655,7 +658,7 @@
 		本站不販售門票
 	</p>
 	<p class="mt-2">
-		<a href="/about" class="text-gray-500 underline hover:text-curtain-600 dark:text-gray-300">
+		<a href="/about" class="hover:text-curtain-600 text-gray-500 underline dark:text-gray-300">
 			關於・免責聲明・隱私權政策
 		</a>
 	</p>

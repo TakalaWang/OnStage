@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { SOURCE_LABELS, type Show } from '$lib/types';
-	import { fmtDateRange, SOURCE_COLOR } from '$lib/format';
-	import { initialDark, applyDark } from '$lib/theme';
-	import ShowModal from '$lib/components/ShowModal.svelte';
-	import Icon from '$lib/components/Icon.svelte';
+	import { SOURCE_LABELS, type Show } from '#lib/types.ts';
+	import { fmtDateRange, SOURCE_COLOR } from '#lib/format.ts';
+	import { initialDark, applyDark } from '#lib/theme.ts';
+	import ShowModal from '#lib/components/ShowModal.svelte';
+	import Icon from '#lib/components/Icon.svelte';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
@@ -165,12 +165,12 @@
 <header class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3.5 sm:px-5">
 	<div class="flex min-w-0 items-center gap-2.5">
 		<h1 class="text-2xl font-bold tracking-tight">幕間</h1>
-		<span class="hidden font-display text-lg italic text-gray-400 sm:inline dark:text-gray-500">
+		<span class="font-display hidden text-lg text-gray-400 italic sm:inline dark:text-gray-500">
 			OnStage TW
 		</span>
 		<a
 			href="/"
-			class="ml-1 border-l border-gray-200 pl-3 text-sm text-gray-500 transition hover:text-curtain-600 dark:border-white/15 dark:text-gray-400"
+			class="hover:text-curtain-600 ml-1 border-l border-gray-200 pl-3 text-sm text-gray-500 transition dark:border-white/15 dark:text-gray-400"
 		>
 			← 清單檢視
 		</a>
@@ -181,18 +181,18 @@
 		>
 			<a
 				href="/"
-				class="rounded-full px-3 py-1.5 text-gray-600 transition hover:text-curtain-600 dark:text-gray-300"
+				class="hover:text-curtain-600 rounded-full px-3 py-1.5 text-gray-600 transition dark:text-gray-300"
 			>
 				清單
 			</a>
 			<span
-				class="flex items-center gap-1 rounded-full bg-curtain-600 px-3 py-1.5 font-medium text-white"
+				class="bg-curtain-600 flex items-center gap-1 rounded-full px-3 py-1.5 font-medium text-white"
 			>
 				<Icon name="calendar" size={14} /> 月曆
 			</span>
 			<a
 				href="/map"
-				class="rounded-full px-3 py-1.5 text-gray-600 transition hover:text-curtain-600 dark:text-gray-300"
+				class="hover:text-curtain-600 rounded-full px-3 py-1.5 text-gray-600 transition dark:text-gray-300"
 			>
 				地圖
 			</a>
@@ -200,7 +200,7 @@
 		<button
 			onclick={toggleTheme}
 			aria-label="切換深色 / 淺色模式"
-			class="flex h-9 w-9 items-center justify-center rounded-full border border-gray-200 bg-white text-gray-600 transition hover:border-curtain-400 hover:text-curtain-600 dark:border-white/15 dark:bg-white/5 dark:text-gray-300"
+			class="hover:border-curtain-400 hover:text-curtain-600 flex h-9 w-9 items-center justify-center rounded-full border border-gray-200 bg-white text-gray-600 transition dark:border-white/15 dark:bg-white/5 dark:text-gray-300"
 		>
 			<Icon name={dark ? 'sun' : 'moon'} size={16} />
 		</button>
@@ -213,7 +213,7 @@
 			<button
 				onclick={() => changeMonth(-1)}
 				aria-label="上一月"
-				class="flex h-9 w-9 items-center justify-center rounded-full border border-gray-200 bg-white text-lg text-gray-600 transition hover:border-curtain-400 hover:text-curtain-600 dark:border-white/15 dark:bg-white/5 dark:text-gray-300"
+				class="hover:border-curtain-400 hover:text-curtain-600 flex h-9 w-9 items-center justify-center rounded-full border border-gray-200 bg-white text-lg text-gray-600 transition dark:border-white/15 dark:bg-white/5 dark:text-gray-300"
 			>
 				‹
 			</button>
@@ -225,20 +225,20 @@
 			<button
 				onclick={() => changeMonth(1)}
 				aria-label="下一月"
-				class="flex h-9 w-9 items-center justify-center rounded-full border border-gray-200 bg-white text-lg text-gray-600 transition hover:border-curtain-400 hover:text-curtain-600 dark:border-white/15 dark:bg-white/5 dark:text-gray-300"
+				class="hover:border-curtain-400 hover:text-curtain-600 flex h-9 w-9 items-center justify-center rounded-full border border-gray-200 bg-white text-lg text-gray-600 transition dark:border-white/15 dark:bg-white/5 dark:text-gray-300"
 			>
 				›
 			</button>
 			<button
 				onclick={goToday}
-				class="ml-1 rounded-full border border-gray-200 bg-white px-3 py-1.5 text-sm text-gray-600 transition hover:border-curtain-400 hover:text-curtain-600 dark:border-white/15 dark:bg-white/5 dark:text-gray-300"
+				class="hover:border-curtain-400 hover:text-curtain-600 ml-1 rounded-full border border-gray-200 bg-white px-3 py-1.5 text-sm text-gray-600 transition dark:border-white/15 dark:bg-white/5 dark:text-gray-300"
 			>
 				今天
 			</button>
 		</div>
 		<div class="flex items-center gap-2 text-sm">
 			<span
-				class="inline-flex items-center gap-1 rounded-full bg-curtain-50 px-2.5 py-1 font-medium text-curtain-700 dark:bg-white/10 dark:text-curtain-300"
+				class="bg-curtain-50 text-curtain-700 dark:text-curtain-300 inline-flex items-center gap-1 rounded-full px-2.5 py-1 font-medium dark:bg-white/10"
 			>
 				本月 {monthCount} 場
 			</span>
@@ -274,10 +274,10 @@
 									: `${view.month + 1} 月 ${cell.day} 日`}
 								class="group relative flex aspect-square flex-col items-center justify-start rounded-xl border p-1 transition motion-safe:duration-150 sm:aspect-[4/3] sm:p-2
 									{has
-									? 'cursor-pointer border-curtain-100 bg-white hover:-translate-y-0.5 hover:border-curtain-300 hover:shadow-md dark:border-white/10 dark:bg-[#1e1716] dark:hover:border-white/25'
+									? 'border-curtain-100 hover:border-curtain-300 cursor-pointer bg-white hover:-translate-y-0.5 hover:shadow-md dark:border-white/10 dark:bg-[#1e1716] dark:hover:border-white/25'
 									: 'cursor-default border-transparent bg-gray-50/60 dark:bg-white/[0.03]'}
 									{isActive
-									? 'ring-2 ring-curtain-500 ring-offset-1 ring-offset-white dark:ring-offset-[#16100f]'
+									? 'ring-curtain-500 ring-2 ring-offset-1 ring-offset-white dark:ring-offset-[#16100f]'
 									: ''}"
 							>
 								<span
@@ -296,9 +296,9 @@
 								</span>
 
 								{#if has}
-									<span class="mt-1 h-1.5 w-1.5 rounded-full bg-curtain-500 sm:hidden"></span>
+									<span class="bg-curtain-500 mt-1 h-1.5 w-1.5 rounded-full sm:hidden"></span>
 									<span
-										class="mt-auto hidden rounded-full bg-curtain-50 px-1.5 py-0.5 text-[10px] font-semibold leading-none text-curtain-700 sm:inline-block dark:bg-white/10 dark:text-curtain-300"
+										class="bg-curtain-50 text-curtain-700 dark:text-curtain-300 mt-auto hidden rounded-full px-1.5 py-0.5 text-[10px] leading-none font-semibold sm:inline-block dark:bg-white/10"
 									>
 										{cell.shows.length} 場
 									</span>
@@ -313,7 +313,7 @@
 		</div>
 
 		<aside
-			class="rounded-2xl border border-curtain-100 bg-white p-4 lg:sticky lg:top-4 lg:max-h-[80vh] lg:self-start lg:overflow-y-auto dark:border-white/10 dark:bg-[#1e1716]"
+			class="border-curtain-100 rounded-2xl border bg-white p-4 lg:sticky lg:top-4 lg:max-h-[80vh] lg:self-start lg:overflow-y-auto dark:border-white/10 dark:bg-[#1e1716]"
 		>
 			{#if resolvedKey}
 				<div class="mb-3">
@@ -326,7 +326,7 @@
 							<button
 								type="button"
 								onclick={() => (selected = show)}
-								class="flex w-full items-start gap-2.5 rounded-xl px-2.5 py-2 text-left transition hover:bg-curtain-50 dark:hover:bg-white/5"
+								class="hover:bg-curtain-50 flex w-full items-start gap-2.5 rounded-xl px-2.5 py-2 text-left transition dark:hover:bg-white/5"
 							>
 								{#if show.imageUrl}
 									<img
@@ -340,12 +340,12 @@
 										class="h-14 w-11 shrink-0 rounded-md object-cover ring-1 ring-black/5 dark:ring-white/10"
 									/>
 								{:else}
-									<span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-curtain-400"></span>
+									<span class="bg-curtain-400 mt-1.5 h-2 w-2 shrink-0 rounded-full"></span>
 								{/if}
 								<span class="min-w-0 flex-1">
-									<span class="line-clamp-2 text-sm font-medium text-gray-800 dark:text-gray-100"
-										>{show.title}</span
-									>
+									<span class="line-clamp-2 text-sm font-medium text-gray-800 dark:text-gray-100">
+										{show.title}
+									</span>
 									<span class="mt-0.5 block truncate text-xs text-gray-400">
 										{#if show.venue}{show.venue}{#if show.city}
 												· {show.city}{/if}{:else if show.city}{show.city}{:else}{fmtDateRange(

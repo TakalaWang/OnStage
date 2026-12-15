@@ -31,3 +31,6 @@ vite.config.ts.timestamp-*
 # Scrape artifacts
 scrape-report.json
 issue-body.md
+
+.lighthouseci/
+lighthouse-report/

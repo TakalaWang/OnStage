@@ -3,7 +3,6 @@ import svelte from 'eslint-plugin-svelte';
 import globals from 'globals';
 import ts from 'typescript-eslint';
 import prettier from 'eslint-config-prettier';
-import svelteConfig from './svelte.config.js';
 
 export default ts.config(
 	{ ignores: ['build/', '.svelte-kit/', 'static/', 'node_modules/'] },
@@ -28,7 +27,6 @@ export default ts.config(
 				projectService: true,
 				extraFileExtensions: ['.svelte'],
 				parser: ts.parser,
-				svelteConfig,
 			},
 		},
 	},

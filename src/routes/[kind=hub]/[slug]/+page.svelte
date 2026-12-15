@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { SOURCE_LABELS } from '$lib/types';
-	import { fmtDateRange, fmtPrice } from '$lib/format';
-	import { eventPath } from '$lib/slug';
-	import { hubPath, hubTitle } from '$lib/hubs';
+	import { SOURCE_LABELS } from '#lib/types.ts';
+	import { fmtDateRange, fmtPrice } from '#lib/format.ts';
+	import { eventPath } from '#lib/slug.ts';
+	import { hubPath, hubTitle } from '#lib/hubs.ts';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
@@ -61,11 +61,11 @@
 
 <header class="mx-auto flex max-w-3xl items-center justify-between gap-3 px-4 py-3.5 sm:px-5">
 	<a href="/" class="flex items-center gap-2 text-lg font-bold">
-		幕間 <span class="font-display text-base font-normal italic text-gray-400">OnStage TW</span>
+		幕間 <span class="font-display text-base font-normal text-gray-400 italic">OnStage TW</span>
 	</a>
 	<a
 		href="/"
-		class="rounded-full border border-gray-200 px-3 py-1.5 text-sm text-gray-600 transition hover:border-curtain-400 hover:text-curtain-600 dark:border-white/15 dark:text-gray-300"
+		class="hover:border-curtain-400 hover:text-curtain-600 rounded-full border border-gray-200 px-3 py-1.5 text-sm text-gray-600 transition dark:border-white/15 dark:text-gray-300"
 	>
 		← 所有演出
 	</a>
@@ -82,7 +82,7 @@
 			<li>
 				<a
 					href={eventPath(s.id)}
-					class="block rounded-2xl border border-curtain-100 bg-white p-4 transition hover:border-curtain-400 dark:border-white/10 dark:bg-[#1e1716]"
+					class="border-curtain-100 hover:border-curtain-400 block rounded-2xl border bg-white p-4 transition dark:border-white/10 dark:bg-[#1e1716]"
 				>
 					<span class="font-medium text-gray-900 dark:text-gray-100">{s.title}</span>
 					<span class="mt-1 block text-xs text-gray-500">
@@ -105,7 +105,7 @@
 				{#each data.others as o (o.kind + o.slug)}
 					<a
 						href={hubPath(o.kind, o.slug)}
-						class="rounded-full border border-gray-300 px-3 py-1 text-gray-600 transition hover:border-curtain-400 hover:text-curtain-600 dark:border-white/15 dark:text-gray-300"
+						class="hover:border-curtain-400 hover:text-curtain-600 rounded-full border border-gray-300 px-3 py-1 text-gray-600 transition dark:border-white/15 dark:text-gray-300"
 					>
 						{hubTitle(o)}
 					</a>
