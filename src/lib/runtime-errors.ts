@@ -1,14 +1,6 @@
-// Never serialize a raw Error, URL, request or component state.
-const kinds = [
-	'Error',
-	'TypeError',
-	'ReferenceError',
-	'RangeError',
-	'SyntaxError',
-	'DOMException',
-	'AggregateError',
-];
+import { kinds } from './error-kinds.js';
 
+// Never serialize a raw Error, URL, request or component state.
 function describe(error: unknown) {
 	const kind = error instanceof Error && kinds.includes(error.name) ? error.name : 'Error';
 	const frame =
@@ -45,30 +37,4 @@ export function trackClient(error: unknown) {
 export function listen() {
 	window.addEventListener('error', (e) => trackClient(e.error));
 	window.addEventListener('unhandledrejection', (e) => trackClient(e.reason));
-}
-
-export async function receive(request: Request) {
-	const size = Number(request.headers.get('content-length'));
-	if (
-		request.headers.get('origin') !== new URL(request.url).origin ||
-		request.headers.get('content-type') !== 'application/json' ||
-		!(size > 0 && size <= 160)
-	)
-		return new Response(null, { status: 403 });
-	const data = await request.json().catch(() => null);
-	if (
-		!kinds.includes(data?.kind) ||
-		typeof data.position !== 'string' ||
-		!/^(unknown|\d{1,8}:\d{1,8})$/.test(data.position)
-	)
-		return new Response(null, { status: 400 });
-	console.error(
-		JSON.stringify({
-			event: 'runtime_error',
-			side: 'client',
-			kind: data.kind,
-			position: data.position,
-		}),
-	);
-	return new Response(null, { status: 204 });
 }
