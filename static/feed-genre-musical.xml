@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Mon, 14 Dec 2026 03:03:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:17:57 GMT</lastBuildDate>
     <item>
       <title>台新銀行 百老匯音樂劇－芝加哥</title>
       <link>https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JABKFH</link>
@@ -29,6 +29,22 @@
       <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
       <category>音樂劇</category>
       <description>Date: 2026-12-19 · Venue: 漢宇 見築館, 臺中市 · Source: Accupass 活動通</description>
+    </item>
+    <item>
+      <title>《春雪》音樂劇</title>
+      <link>https://www.opentix.life/event/2128392380097630209</link>
+      <guid isPermaLink="false">opentix:2128392380097630209</guid>
+      <pubDate>Tue, 15 Dec 2026 04:00:00 GMT</pubDate>
+      <category>音樂劇</category>
+      <description>Date: 2027-03-13 · Venue: 屏東藝術館, 屏東縣 · On sale: 2026-12-15 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>音樂劇《阿媽的比基尼》SHOWCASE</title>
+      <link>https://www.opentix.life/event/2127310693560922113</link>
+      <guid isPermaLink="false">opentix:2127310693560922113</guid>
+      <pubDate>Mon, 14 Dec 2026 04:00:00 GMT</pubDate>
+      <category>音樂劇</category>
+      <description>Date: 2027-02-14 · Venue: 臺北市藝文推廣處城市舞台, 臺北市 · On sale: 2026-12-14 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>音樂劇《臣妾做不到》讀劇演出</title>
