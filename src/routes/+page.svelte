@@ -362,7 +362,7 @@
 		<div class="flex shrink-0 items-center gap-1.5 sm:gap-2">
 			<a
 				href="/about"
-				class="hover:text-curtain-600 dark:hover:text-curtain-400 rounded-full px-2 py-2 text-sm text-gray-500 transition dark:text-gray-400"
+				class="hover:text-curtain-600 dark:hover:text-curtain-400 rounded-full px-2 py-2 text-sm text-gray-600 transition dark:text-gray-400"
 			>
 				關於
 			</a>
@@ -430,7 +430,7 @@
 			aria-controls="advanced-filters"
 			class="mx-auto mt-1 flex items-center gap-1 px-3 py-1 text-xs font-medium transition {activeFilterCount
 				? 'text-curtain-600 dark:text-curtain-400'
-				: 'hover:text-curtain-600 dark:hover:text-curtain-400 text-gray-400'}"
+				: 'hover:text-curtain-600 dark:hover:text-curtain-400 text-gray-600 dark:text-gray-400'}"
 		>
 			{showFilters ? '收合篩選' : '進階篩選'}{!showFilters && activeFilterCount
 				? `（已套用 ${activeFilterCount}）`
@@ -569,10 +569,10 @@
 
 <main class="mx-auto max-w-6xl px-5 py-6">
 	<div
-		class="mb-4 flex items-center justify-between gap-3 text-sm text-gray-500 dark:text-gray-400"
+		class="mb-4 flex items-center justify-between gap-3 text-sm text-gray-600 dark:text-gray-400"
 	>
 		<p>
-			共 {filtered.length} 檔{#if updatedLabel}<span class="text-gray-400">
+			共 {filtered.length} 檔{#if updatedLabel}<span class="text-gray-600 dark:text-gray-400">
 					· 資料更新於 {updatedLabel}
 				</span>{/if}
 		</p>
@@ -592,7 +592,9 @@
 		</div>
 	</div>
 	{#if filtered.length === 0}
-		<p class="py-20 text-center text-gray-400">沒有符合條件的演出，試試調整篩選。</p>
+		<p class="py-20 text-center text-gray-600 dark:text-gray-400">
+			沒有符合條件的演出，試試調整篩選。
+		</p>
 	{:else}
 		<div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
 			{#each filtered.slice(0, visible) as s, i (s.id)}
@@ -600,9 +602,11 @@
 			{/each}
 		</div>
 		{#if visible < filtered.length}
-			<div bind:this={sentinel} class="py-10 text-center text-sm text-gray-400">載入更多…</div>
+			<div bind:this={sentinel} class="py-10 text-center text-sm text-gray-600 dark:text-gray-400">
+				載入更多…
+			</div>
 		{:else}
-			<p class="py-10 text-center text-xs text-gray-400">
+			<p class="py-10 text-center text-xs text-gray-600 dark:text-gray-400">
 				— 已經到底了 · 共 {filtered.length} 檔 —
 			</p>
 		{/if}
@@ -618,7 +622,7 @@
 {/if}
 
 <footer
-	class="border-curtain-100 border-t py-8 text-center text-xs text-gray-400 dark:border-white/10"
+	class="border-curtain-100 border-t py-8 text-center text-xs text-gray-600 dark:border-white/10 dark:text-gray-400"
 >
 	{#if hubLinks.length}
 		<nav
@@ -628,7 +632,7 @@
 			{#each hubLinks as h (h.kind + h.slug)}
 				<a
 					href={hubPath(h.kind, h.slug)}
-					class="hover:text-curtain-600 text-gray-500 dark:text-gray-300"
+					class="hover:text-curtain-600 text-gray-600 dark:text-gray-300"
 				>
 					{hubTitle(h)}
 				</a>
@@ -640,7 +644,7 @@
 			href={REPO}
 			target="_blank"
 			rel="noopener noreferrer"
-			class="hover:text-curtain-600 inline-flex items-center gap-1 font-medium text-gray-500 dark:text-gray-300"
+			class="hover:text-curtain-600 inline-flex items-center gap-1 font-medium text-gray-600 dark:text-gray-300"
 		>
 			<Icon name="star" size={12} /> 喜歡的話，在 GitHub 給顆 Star
 		</a>
@@ -648,7 +652,7 @@
 			href="https://portaly.cc/TakalaWang"
 			target="_blank"
 			rel="noopener noreferrer"
-			class="hover:text-curtain-600 inline-flex items-center gap-1 font-medium text-gray-500 dark:text-gray-300"
+			class="hover:text-curtain-600 inline-flex items-center gap-1 font-medium text-gray-600 dark:text-gray-300"
 		>
 			<Icon name="heart" size={12} /> 請作者喝杯咖啡
 		</a>
@@ -658,7 +662,7 @@
 		本站不販售門票
 	</p>
 	<p class="mt-2">
-		<a href="/about" class="hover:text-curtain-600 text-gray-500 underline dark:text-gray-300">
+		<a href="/about" class="hover:text-curtain-600 text-gray-600 underline dark:text-gray-300">
 			關於・免責聲明・隱私權政策
 		</a>
 	</p>
