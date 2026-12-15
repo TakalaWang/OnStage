@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.2.0](https://github.com/TakalaWang/OnStage/compare/v1.1.0...v1.2.0) (2026-12-15)
+
+
+### Features
+
+* automate verified releases and production recovery ([#28](https://github.com/TakalaWang/OnStage/issues/28)) ([b414d9a](https://github.com/TakalaWang/OnStage/commit/b414d9a79897d010e4a0b37eef3e852e063af2e4))
+
+
+### Bug Fixes
+
+* run required PR checks on validated automation commits ([#31](https://github.com/TakalaWang/OnStage/issues/31)) ([1f0ab58](https://github.com/TakalaWang/OnStage/commit/1f0ab58db94e266ae01e835fb34851691c0de82d))
+
 ## [1.1.0](https://github.com/TakalaWang/OnStage/compare/v1.0.0...v1.1.0) (2026-12-15)
 
 
