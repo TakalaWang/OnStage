@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:31:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:43:24 GMT</lastBuildDate>
     <item>
       <title>2027國標舞亞巡賽-臺北公開賽</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IGZBD7</link>
@@ -215,14 +215,6 @@
       <description>Date: 2026-12-17 · Source: Accupass 活動通</description>
     </item>
     <item>
-      <title>輔仁大學影像傳播學系第31屆劇場實務公演</title>
-      <link>https://www.accupass.com/event/2612071111452073435095</link>
-      <guid isPermaLink="false">accupass:2612071111452073435095</guid>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-16 · Source: Accupass 活動通</description>
-    </item>
-    <item>
       <title>娛人時代 X 暴羅WALK《人在江湖，不在家》重出江湖</title>
       <link>https://www.opentix.life/event/2116116924302659584</link>
       <guid isPermaLink="false">opentix:2116116924302659584</guid>
@@ -269,14 +261,6 @@
       <pubDate>Fri, 11 Dec 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-03-19 – 2027-03-28 · Venue: 臺灣戲曲中心大表演廳, 臺北市 · On sale: 2026-12-11 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>面白放送</title>
-      <link>https://www.opentix.life/event/2118641415731224576</link>
-      <guid isPermaLink="false">opentix:2118641415731224576</guid>
-      <pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-16 · Venue: 光啟社（光啟社攝影棚）, 臺北市 · On sale: 2026-12-07 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>國立臺南大學戲劇創作與應用學系116級畢業製作展演組《單身租隊友》</title>
@@ -805,6 +789,22 @@
       <pubDate>Sat, 03 Oct 2026 02:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-19 – 2026-12-20 · Venue: 臺藝表演廳, 新北市 · On sale: 2026-10-03 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>《Plaza Suite》好事多磨大飯店</title>
+      <link>https://www.opentix.life/event/2100541819672694784</link>
+      <guid isPermaLink="false">opentix:2100541819672694784</guid>
+      <pubDate>Sat, 26 Sep 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-18 – 2026-12-27 · Venue: PLAYground 南村劇場．青鳥．有.設計, 臺北市 · On sale: 2026-09-26 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>《西門町一番地》2026年末歡樂場</title>
+      <link>https://www.opentix.life/event/2100923426582679553</link>
+      <guid isPermaLink="false">opentix:2100923426582679553</guid>
+      <pubDate>Fri, 25 Sep 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-25 – 2027-01-08 · Venue: 西門紅樓二樓劇場, 臺北市 · On sale: 2026-09-25 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>

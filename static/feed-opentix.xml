@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:31:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:43:24 GMT</lastBuildDate>
     <item>
       <title>《狗血耽美劇的攻略技巧》音樂劇</title>
       <link>https://www.opentix.life/event/2130868172757385216</link>
@@ -165,14 +165,6 @@
       <pubDate>Thu, 10 Dec 2026 04:00:00 GMT</pubDate>
       <category>音樂劇</category>
       <description>Date: 2027-02-20 – 2027-02-21 · Venue: PLAY HUB 玩・劇 創意基地, 臺北市 · On sale: 2026-12-10 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>面白放送</title>
-      <link>https://www.opentix.life/event/2118641415731224576</link>
-      <guid isPermaLink="false">opentix:2118641415731224576</guid>
-      <pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-16 · Venue: 光啟社（光啟社攝影棚）, 臺北市 · On sale: 2026-12-07 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>國立臺南大學戲劇創作與應用學系116級畢業製作展演組《單身租隊友》</title>
@@ -692,7 +684,7 @@
       <guid isPermaLink="false">opentix:2105556026520125441</guid>
       <pubDate>Mon, 12 Oct 2026 04:00:00 GMT</pubDate>
       <category>音樂劇</category>
-      <description>Date: 2026-12-16 – 2026-12-20 · Venue: PLAY HUB 玩・劇 創意基地, 臺北市 · On sale: 2026-10-12 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2026-12-18 – 2026-12-20 · Venue: PLAY HUB 玩・劇 創意基地, 臺北市 · On sale: 2026-10-12 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>【讀劇匯】音樂劇《找死俱樂部》讀劇演出</title>
@@ -805,6 +797,14 @@
       <pubDate>Fri, 25 Sep 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-25 – 2027-01-08 · Venue: 西門紅樓二樓劇場, 臺北市 · On sale: 2026-09-25 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>2026辜公亮文教基金會 精演好老戲《巴山秀才》、南派《龍鳳呈祥》</title>
+      <link>https://www.opentix.life/event/2101951888432340992</link>
+      <guid isPermaLink="false">opentix:2101951888432340992</guid>
+      <pubDate>Fri, 25 Sep 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-26 – 2026-12-27 · Venue: 臺灣戲曲中心大表演廳, 臺北市 · On sale: 2026-09-25 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
