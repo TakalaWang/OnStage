@@ -5,7 +5,15 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:17:57 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:31:06 GMT</lastBuildDate>
+    <item>
+      <title>《狗血耽美劇的攻略技巧》音樂劇</title>
+      <link>https://www.opentix.life/event/2130868172757385216</link>
+      <guid isPermaLink="false">opentix:2130868172757385216</guid>
+      <pubDate>Wed, 16 Dec 2026 04:00:00 GMT</pubDate>
+      <category>音樂劇</category>
+      <description>Date: 2027-03-12 – 2027-03-28 · Venue: PLAYground 南村劇場．青鳥．有.設計, 臺北市 · On sale: 2026-12-16 · Source: OPENTIX 兩廳院</description>
+    </item>
     <item>
       <title>娛人時代 X 暴羅WALK《人在江湖，不在家》重出江湖</title>
       <link>https://www.opentix.life/event/2116116924302659584</link>
@@ -797,14 +805,6 @@
       <pubDate>Fri, 25 Sep 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-25 – 2027-01-08 · Venue: 西門紅樓二樓劇場, 臺北市 · On sale: 2026-09-25 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>2026辜公亮文教基金會 精演好老戲《巴山秀才》、南派《龍鳳呈祥》</title>
-      <link>https://www.opentix.life/event/2101951888432340992</link>
-      <guid isPermaLink="false">opentix:2101951888432340992</guid>
-      <pubDate>Fri, 25 Sep 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-26 – 2026-12-27 · Venue: 臺灣戲曲中心大表演廳, 臺北市 · On sale: 2026-09-25 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
