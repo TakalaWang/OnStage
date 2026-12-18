@@ -5,38 +5,86 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 18 Dec 2026 03:30:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:15:45 GMT</lastBuildDate>
     <item>
-      <title>【1/30(六) 午】《春雨の喜劇力開發研究部》</title>
-      <link>https://comedyclub.kktix.cc/events/harusame20270130</link>
-      <guid isPermaLink="false">kktix:comedyclub/harusame20270130</guid>
-      <pubDate>Sun, 13 Dec 2026 04:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2027-01-30 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-13 · Source: KKTIX</description>
-    </item>
-    <item>
-      <title>【2/13(六) 午】《春雨の喜劇力開發研究部》</title>
-      <link>https://comedyclub.kktix.cc/events/harusame20270213</link>
-      <guid isPermaLink="false">kktix:comedyclub/harusame20270213</guid>
-      <pubDate>Sun, 13 Dec 2026 04:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2027-02-13 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-13 · Source: KKTIX</description>
-    </item>
-    <item>
-      <title>【台中 2/13 晚】相聲失控《原聲變態》加演場</title>
-      <link>https://comedyclub.kktix.cc/events/lostcontrolcrosstalk20270213-1</link>
-      <guid isPermaLink="false">kktix:comedyclub/lostcontrolcrosstalk20270213-1</guid>
-      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
-      <category>相聲</category>
-      <description>Date: 2027-02-13 · Venue: 台中群島藝術園 大劇院, 臺中市 · On sale: 2026-12-06 · Source: KKTIX</description>
-    </item>
-    <item>
-      <title>【2/13 晚】今晚，把煩惱留給我們演--女子限定互動專場・台北場</title>
-      <link>https://comedyclub.kktix.cc/events/20270213</link>
-      <guid isPermaLink="false">kktix:comedyclub/20270213</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <title>【03/06】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20270306</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20270306</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
       <category>戲劇</category>
-      <description>Date: 2027-02-13 · Venue: COMEDY PLUS 小廳, 臺北市 · On sale: 2026-11-29 · Source: KKTIX</description>
+      <description>Date: 2027-03-06 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【04/24】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20270424</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20270424</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-04-24 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【05/14】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20270514</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20270514</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-05-14 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【06/26】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20270626</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20270626</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-06-26 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【07/23】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20270723</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20270723</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-07-23 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【08/14】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20270814</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20270814</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-08-14 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【09/11】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20270911</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20270911</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-09-11 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【10/08】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20271008</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20271008</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-10-08 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【11/19】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20271119</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20271119</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-11-19 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【12/11】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20271211</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20271211</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-12-11 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
     </item>
     <item>
       <title>【12/20 21:00】2026 阮劇團封箱感謝祭「花開的理由」</title>
@@ -135,60 +183,12 @@
       <description>Date: 2026-12-27 · Venue: 嘉義文化創意產業園區 新嘉義座, 嘉義市 · On sale: 2026-11-24 · Source: KKTIX</description>
     </item>
     <item>
-      <title>【台中 2/13 午】相聲失控《原聲變態》加演場</title>
-      <link>https://comedyclub.kktix.cc/events/lostcontrolcrosstalk20270213</link>
-      <guid isPermaLink="false">kktix:comedyclub/lostcontrolcrosstalk20270213</guid>
-      <pubDate>Sat, 31 Oct 2026 16:00:00 GMT</pubDate>
-      <category>相聲</category>
-      <description>Date: 2027-02-13 – 2027-02-20 · Venue: 台中群島藝術園 大劇院, 臺中市 · On sale: 2026-10-31 · Source: KKTIX</description>
-    </item>
-    <item>
-      <title>2027年 相聲失控《原聲變態》加演場</title>
-      <link>https://comedyclub.kktix.cc/events/lostcontrolcrosstalk2027</link>
-      <guid isPermaLink="false">kktix:comedyclub/lostcontrolcrosstalk2027</guid>
-      <pubDate>Sat, 31 Oct 2026 16:00:00 GMT</pubDate>
-      <category>相聲</category>
-      <description>Date: 2027-02-13 – 2027-02-20 · Venue: Comedy Plus + 大廳, 臺北市 · On sale: 2026-10-31 · Source: KKTIX</description>
-    </item>
-    <item>
-      <title>【台北 2/19 晚】相聲失控《原聲變態》加演場</title>
-      <link>https://comedyclub.kktix.cc/events/lostcontrolcrosstalk20270219</link>
-      <guid isPermaLink="false">kktix:comedyclub/lostcontrolcrosstalk20270219</guid>
-      <pubDate>Sat, 31 Oct 2026 16:00:00 GMT</pubDate>
-      <category>相聲</category>
-      <description>Date: 2027-02-19 · Venue: Comedy Plus + 大廳, 臺北市 · On sale: 2026-10-31 · Source: KKTIX</description>
-    </item>
-    <item>
       <title>【台北 2/20 晚】相聲失控《原聲變態》加演場</title>
       <link>https://comedyclub.kktix.cc/events/lostcontrolcrosstalk20270220</link>
       <guid isPermaLink="false">kktix:comedyclub/lostcontrolcrosstalk20270220</guid>
       <pubDate>Sat, 31 Oct 2026 16:00:00 GMT</pubDate>
       <category>相聲</category>
       <description>Date: 2027-02-20 · Venue: Comedy Plus + 大廳, 臺北市 · On sale: 2026-10-31 · Source: KKTIX</description>
-    </item>
-    <item>
-      <title>《春雨の喜劇力開發研究部》</title>
-      <link>https://comedyclub.kktix.cc/events/harusame2027</link>
-      <guid isPermaLink="false">kktix:comedyclub/harusame2027</guid>
-      <pubDate>Mon, 12 Oct 2026 05:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2027-01-30 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-10-12 · Source: KKTIX</description>
-    </item>
-    <item>
-      <title>【2/12】百靈果《給約嗎》全亞洲最真實的矇眼約會 </title>
-      <link>https://comedyclub.kktix.cc/events/tuesdaythemorerizz0212</link>
-      <guid isPermaLink="false">kktix:comedyclub/tuesdaythemorerizz0212</guid>
-      <pubDate>Wed, 28 Jan 2026 16:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-02-12 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-01-28 · Source: KKTIX</description>
-    </item>
-    <item>
-      <title>【3/19】百靈果《給約嗎》全亞洲最真實的矇眼約會 </title>
-      <link>https://comedyclub.kktix.cc/events/tuesdaythemorerizz0319</link>
-      <guid isPermaLink="false">kktix:comedyclub/tuesdaythemorerizz0319</guid>
-      <pubDate>Wed, 28 Jan 2026 16:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-03-19 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-01-28 · Source: KKTIX</description>
     </item>
     <item>
       <title>【小心！匪諜就在你穴裡面】</title>
