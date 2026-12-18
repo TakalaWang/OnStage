@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 18 Dec 2026 03:30:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:15:45 GMT</lastBuildDate>
     <item>
       <title>2027國標舞亞巡賽-臺北公開賽</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IGZBD7</link>
@@ -95,6 +95,14 @@
       <description>Date: 2027-01-03 · Venue: 集合地點：臺北市中山區濱江街5號(集合), 臺北市 · Source: Accupass 活動通</description>
     </item>
     <item>
+      <title>【我配】多情城市 Live Podcast</title>
+      <link>https://www.accupass.com/event/2612180813581310574308</link>
+      <guid isPermaLink="false">accupass:2612180813581310574308</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-29 · Source: Accupass 活動通</description>
+    </item>
+    <item>
       <title>【沈浸式戲劇：愛之語】｜台北場 2026/12/27 (日)</title>
       <link>https://www.accupass.com/event/2612011354519710317850</link>
       <guid isPermaLink="false">accupass:2612011354519710317850</guid>
@@ -167,6 +175,86 @@
       <description>Date: 2026-12-24 – 2026-12-27 · Venue: 華山1914文化創意產業園區  華山劇場＋金八廣場, 臺北市 · Source: Accupass 活動通</description>
     </item>
     <item>
+      <title>【03/06】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20270306</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20270306</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-03-06 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【04/24】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20270424</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20270424</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-04-24 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【05/14】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20270514</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20270514</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-05-14 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【06/26】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20270626</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20270626</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-06-26 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【07/23】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20270723</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20270723</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-07-23 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【08/14】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20270814</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20270814</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-08-14 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【09/11】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20270911</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20270911</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-09-11 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【10/08】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20271008</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20271008</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-10-08 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【11/19】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20271119</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20271119</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-11-19 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【12/11】月刊少爺 Fight-新連載</title>
+      <link>https://comedyclub.kktix.cc/events/fight20271211</link>
+      <guid isPermaLink="false">kktix:comedyclub/fight20271211</guid>
+      <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-12-11 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
+    </item>
+    <item>
       <title>12月高雄市電影館｜長短腳電影院－蘿拉的魔法鋼琴</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IL6U83</link>
       <guid isPermaLink="false">era:P1IL6U83</guid>
@@ -181,22 +269,6 @@
       <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-19 – 2026-12-26 · Venue: 大直美麗華旁；捷運劍南路站, 臺北市 · Source: Accupass 活動通</description>
-    </item>
-    <item>
-      <title>Live Show Session 💥【 AVA Trio｜ 古老的聲音，未知的路 】</title>
-      <link>https://www.accupass.com/event/2611171405131886568279</link>
-      <guid isPermaLink="false">accupass:2611171405131886568279</guid>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-18 · Venue: 捷運忠孝新生站 5 號出口步行約 5 分鐘；19:10 開放入場, 臺北市 · Source: Accupass 活動通</description>
-    </item>
-    <item>
-      <title>笑點酒測值 vol.8</title>
-      <link>https://www.accupass.com/event/2611221126472053858177</link>
-      <guid isPermaLink="false">accupass:2611221126472053858177</guid>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-18 · Venue: 泰伯炸雞店旁, 臺中市 · Source: Accupass 活動通</description>
     </item>
     <item>
       <title>娛人時代 X 暴羅WALK《人在江湖，不在家》重出江湖</title>
@@ -309,14 +381,6 @@
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-01-31 · Venue: 碧湖劇場, 臺北市 · On sale: 2026-11-29 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>【2/13 晚】今晚，把煩惱留給我們演--女子限定互動專場・台北場</title>
-      <link>https://comedyclub.kktix.cc/events/20270213</link>
-      <guid isPermaLink="false">kktix:comedyclub/20270213</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-02-13 · Venue: COMEDY PLUS 小廳, 臺北市 · On sale: 2026-11-29 · Source: KKTIX</description>
     </item>
     <item>
       <title>2027TIFA 五藝中心《漢都亞的碎片》</title>
@@ -660,7 +724,7 @@
       <guid isPermaLink="false">opentix:2110369335028596737</guid>
       <pubDate>Fri, 23 Oct 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
-      <description>Date: 2026-12-18 – 2026-12-20 · Venue: 米倉劇場, 桃園市 · On sale: 2026-10-23 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2026-12-19 – 2026-12-20 · Venue: 米倉劇場, 桃園市 · On sale: 2026-10-23 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>2027社會共製計劃-《甦醒—Newborn, Or Reprise.》《戲人》《房門前的一把手槍》</title>
@@ -708,7 +772,7 @@
       <guid isPermaLink="false">opentix:2107309051821379585</guid>
       <pubDate>Thu, 15 Oct 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
-      <description>Date: 2026-12-18 – 2026-12-20 · Venue: 五維聚所MotiFive, 臺北市 · On sale: 2026-10-15 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2026-12-19 – 2026-12-20 · Venue: 五維聚所MotiFive, 臺北市 · On sale: 2026-10-15 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>我看了什麼</title>
@@ -741,70 +805,6 @@
       <pubDate>Thu, 08 Oct 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-01-09 – 2027-01-10 · Venue: 牯嶺街小劇場二樓藝文空間, 臺北市 · On sale: 2026-10-08 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>斜槓青年創作體《那一天我們跟在雞屁股後面尋路》讀劇會</title>
-      <link>https://www.opentix.life/event/2105913187410526208</link>
-      <guid isPermaLink="false">opentix:2105913187410526208</guid>
-      <pubDate>Wed, 07 Oct 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-18 – 2026-12-20 · Venue: 南美里活動中心 A館大型禮堂, 臺南市 · On sale: 2026-10-07 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>趨勢文學劇場《李商隱．無題。AI也難解》</title>
-      <link>https://www.opentix.life/event/2103016123029098497</link>
-      <guid isPermaLink="false">opentix:2103016123029098497</guid>
-      <pubDate>Wed, 07 Oct 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-01-16 – 2027-01-17 · Venue: 臺中國家歌劇院中劇院, 臺中市 · On sale: 2026-10-07 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>Re:密室遊戲</title>
-      <link>https://www.opentix.life/event/2101959359186153473</link>
-      <guid isPermaLink="false">opentix:2101959359186153473</guid>
-      <pubDate>Tue, 06 Oct 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-01-08 – 2027-01-17 · Venue: D.D.Box 劇場（Date Day Box）, 臺北市 · On sale: 2026-10-06 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>2026大觀國際表演藝術節 -【潮渡人之歌】</title>
-      <link>https://www.opentix.life/event/2099390015667625985</link>
-      <guid isPermaLink="false">opentix:2099390015667625985</guid>
-      <pubDate>Sat, 03 Oct 2026 02:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-19 – 2026-12-20 · Venue: 臺藝表演廳, 新北市 · On sale: 2026-10-03 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>《Plaza Suite》好事多磨大飯店</title>
-      <link>https://www.opentix.life/event/2100541819672694784</link>
-      <guid isPermaLink="false">opentix:2100541819672694784</guid>
-      <pubDate>Sat, 26 Sep 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-18 – 2026-12-27 · Venue: PLAYground 南村劇場．青鳥．有.設計, 臺北市 · On sale: 2026-09-26 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>《西門町一番地》2026年末歡樂場</title>
-      <link>https://www.opentix.life/event/2100923426582679553</link>
-      <guid isPermaLink="false">opentix:2100923426582679553</guid>
-      <pubDate>Fri, 25 Sep 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-25 – 2027-01-08 · Venue: 西門紅樓二樓劇場, 臺北市 · On sale: 2026-09-25 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>2026辜公亮文教基金會 精演好老戲《巴山秀才》、南派《龍鳳呈祥》</title>
-      <link>https://www.opentix.life/event/2101951888432340992</link>
-      <guid isPermaLink="false">opentix:2101951888432340992</guid>
-      <pubDate>Fri, 25 Sep 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-26 – 2026-12-27 · Venue: 臺灣戲曲中心大表演廳, 臺北市 · On sale: 2026-09-25 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>【醫聲．白袍金嗓】施宗賢醫師 廣音域 跨界演唱會</title>
-      <link>https://www.opentix.life/event/2100752451028361216</link>
-      <guid isPermaLink="false">opentix:2100752451028361216</guid>
-      <pubDate>Sun, 20 Sep 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-20 · Venue: 大東文化藝術中心, 高雄市 · On sale: 2026-09-20 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>

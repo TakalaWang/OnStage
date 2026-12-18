@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 18 Dec 2026 03:30:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:15:45 GMT</lastBuildDate>
     <item>
       <title>台新銀行 百老匯音樂劇－芝加哥</title>
       <link>https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JABKFH</link>
@@ -127,20 +127,20 @@
       <description>Date: 2027-01-30 – 2027-01-31 · Venue: 屏東藝術館, 屏東縣 · On sale: 2026-10-16 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
-      <title>【讀劇匯】音樂劇《刻在你心底的名字》讀劇演出</title>
-      <link>https://www.opentix.life/event/2105556026520125441</link>
-      <guid isPermaLink="false">opentix:2105556026520125441</guid>
-      <pubDate>Mon, 12 Oct 2026 04:00:00 GMT</pubDate>
-      <category>音樂劇</category>
-      <description>Date: 2026-12-18 – 2026-12-20 · Venue: PLAY HUB 玩・劇 創意基地, 臺北市 · On sale: 2026-10-12 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
       <title>【讀劇匯】音樂劇《找死俱樂部》讀劇演出</title>
       <link>https://www.opentix.life/event/2105853083317858305</link>
       <guid isPermaLink="false">opentix:2105853083317858305</guid>
       <pubDate>Mon, 12 Oct 2026 04:00:00 GMT</pubDate>
       <category>音樂劇</category>
       <description>Date: 2026-12-19 – 2026-12-21 · Venue: PLAY HUB 玩・劇 創意基地, 臺北市 · On sale: 2026-10-12 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>【讀劇匯】音樂劇《刻在你心底的名字》讀劇演出</title>
+      <link>https://www.opentix.life/event/2105556026520125441</link>
+      <guid isPermaLink="false">opentix:2105556026520125441</guid>
+      <pubDate>Mon, 12 Oct 2026 04:00:00 GMT</pubDate>
+      <category>音樂劇</category>
+      <description>Date: 2026-12-20 · Venue: PLAY HUB 玩・劇 創意基地, 臺北市 · On sale: 2026-10-12 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>【讀劇匯】音樂劇《反攻！反攻！下一位偉人請就位》</title>
@@ -196,7 +196,7 @@
       <guid isPermaLink="false">opentix:1881618375330443264</guid>
       <pubDate>Fri, 10 Apr 2026 04:00:00 GMT</pubDate>
       <category>音樂劇</category>
-      <description>Date: 2026-12-18 – 2027-01-10 · Venue: 臺北表演藝術中心 藍盒子, 臺北市 · On sale: 2026-04-10 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2026-12-19 – 2027-01-10 · Venue: 臺北表演藝術中心 藍盒子, 臺北市 · On sale: 2026-04-10 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
