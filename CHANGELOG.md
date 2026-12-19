@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.1](https://github.com/TakalaWang/OnStage/compare/v1.2.0...v1.2.1) (2026-12-19)
+
+
+### Bug Fixes
+
+* require Node 26.15.1 or later on the 26.x line ([#41](https://github.com/TakalaWang/OnStage/issues/41)) ([d381ed4](https://github.com/TakalaWang/OnStage/commit/d381ed4b08cfad9ab5db1a7e8b1acdf7a7c0768a))
+
 ## [1.2.0](https://github.com/TakalaWang/OnStage/compare/v1.1.0...v1.2.0) (2026-12-15)
 
 
