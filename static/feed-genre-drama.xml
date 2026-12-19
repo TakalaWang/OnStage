@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Sat, 19 Dec 2026 03:23:35 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:23:56 GMT</lastBuildDate>
     <item>
       <title>2027國標舞亞巡賽-臺北公開賽</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IGZBD7</link>
@@ -253,14 +253,6 @@
       <pubDate>Sat, 19 Dec 2026 04:30:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-12-11 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-12-19 · Source: KKTIX</description>
-    </item>
-    <item>
-      <title>12月高雄市電影館｜長短腳電影院－蘿拉的魔法鋼琴</title>
-      <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IL6U83</link>
-      <guid isPermaLink="false">era:P1IL6U83</guid>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-19 · Venue: 高雄市電影館3樓, 高雄市 · Source: 年代售票</description>
     </item>
     <item>
       <title>夏凱納-青年聖誕歡慶派對🎉</title>
@@ -572,7 +564,7 @@
       <guid isPermaLink="false">opentix:2123323963466645505</guid>
       <pubDate>Fri, 20 Nov 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
-      <description>Date: 2026-12-19 – 2026-12-20 · Venue: 田和越．茶劇場, 高雄市 · On sale: 2026-11-20 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2026-12-20 · Venue: 田和越．茶劇場, 高雄市 · On sale: 2026-11-20 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>【TCO】櫻蓮小姊妹—有阿姊的地方，就是家</title>
@@ -692,7 +684,7 @@
       <guid isPermaLink="false">opentix:2115664349903020033</guid>
       <pubDate>Fri, 06 Nov 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
-      <description>Date: 2026-12-19 – 2026-12-20 · Venue: D.D.Box 劇場（Date Day Box）, 臺北市 · On sale: 2026-11-06 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2026-12-20 · Venue: D.D.Box 劇場（Date Day Box）, 臺北市 · On sale: 2026-11-06 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>福狸男孩《劉向跟你》高雄場</title>
@@ -724,7 +716,7 @@
       <guid isPermaLink="false">opentix:2110369335028596737</guid>
       <pubDate>Fri, 23 Oct 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
-      <description>Date: 2026-12-19 – 2026-12-20 · Venue: 米倉劇場, 桃園市 · On sale: 2026-10-23 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2026-12-20 · Venue: 米倉劇場, 桃園市 · On sale: 2026-10-23 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>2027社會共製計劃-《甦醒—Newborn, Or Reprise.》《戲人》《房門前的一把手槍》</title>
@@ -756,7 +748,7 @@
       <guid isPermaLink="false">opentix:2105624453117001729</guid>
       <pubDate>Fri, 16 Oct 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
-      <description>Date: 2026-12-19 – 2026-12-20 · Venue: 衛武營國家藝術文化中心歌劇院, 高雄市 · On sale: 2026-10-16 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2026-12-20 · Venue: 衛武營國家藝術文化中心歌劇院, 高雄市 · On sale: 2026-10-16 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>00：00特殊行動：盜走巴別塔</title>
@@ -772,7 +764,7 @@
       <guid isPermaLink="false">opentix:2107309051821379585</guid>
       <pubDate>Thu, 15 Oct 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
-      <description>Date: 2026-12-19 – 2026-12-20 · Venue: 五維聚所MotiFive, 臺北市 · On sale: 2026-10-15 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2026-12-20 · Venue: 五維聚所MotiFive, 臺北市 · On sale: 2026-10-15 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>我看了什麼</title>
@@ -805,6 +797,14 @@
       <pubDate>Thu, 08 Oct 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-01-09 – 2027-01-10 · Venue: 牯嶺街小劇場二樓藝文空間, 臺北市 · On sale: 2026-10-08 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>斜槓青年創作體《那一天我們跟在雞屁股後面尋路》讀劇會</title>
+      <link>https://www.opentix.life/event/2105913187410526208</link>
+      <guid isPermaLink="false">opentix:2105913187410526208</guid>
+      <pubDate>Wed, 07 Oct 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-20 · Venue: 諸羅設計塾, 嘉義市 · On sale: 2026-10-07 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>

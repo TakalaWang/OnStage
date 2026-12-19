@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Sat, 19 Dec 2026 03:23:35 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:23:56 GMT</lastBuildDate>
     <item>
       <title>【相聲愛NG】實驗相聲開放麥｜02/27（六）20:00｜飛客劇樂部｜李沐陽 /陳韋捷 /李柏陞 /胡庭瑞 /李芳芳 / 小南 </title>
       <link>https://www.accupass.com/event/2607191149131156127616</link>
@@ -39,14 +39,6 @@
       <description>Date: 2027-01-06 · Venue: 衛武營國家藝術文化中心表演廳, 高雄市 · On sale: 2026-11-17 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
-      <title>【台北 2/20 晚】相聲失控《原聲變態》加演場</title>
-      <link>https://comedyclub.kktix.cc/events/lostcontrolcrosstalk20270220</link>
-      <guid isPermaLink="false">kktix:comedyclub/lostcontrolcrosstalk20270220</guid>
-      <pubDate>Sat, 31 Oct 2026 16:00:00 GMT</pubDate>
-      <category>相聲</category>
-      <description>Date: 2027-02-20 · Venue: Comedy Plus + 大廳, 臺北市 · On sale: 2026-10-31 · Source: KKTIX</description>
-    </item>
-    <item>
       <title>【表演工作坊】《躲在角落說相聲》</title>
       <link>https://www.opentix.life/event/2115259153358184449</link>
       <guid isPermaLink="false">opentix:2115259153358184449</guid>
@@ -60,15 +52,7 @@
       <guid isPermaLink="false">opentix:2072123837435228160</guid>
       <pubDate>Mon, 06 Jul 2026 04:00:00 GMT</pubDate>
       <category>相聲</category>
-      <description>Date: 2026-12-19 – 2027-05-02 · Venue: 臺中市港區藝術中心演藝廳, 臺中市 · On sale: 2026-07-06 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>2026臺北相聲大會</title>
-      <link>https://www.opentix.life/event/2009206308355796993</link>
-      <guid isPermaLink="false">opentix:2009206308355796993</guid>
-      <pubDate>Mon, 19 Jan 2026 04:00:00 GMT</pubDate>
-      <category>相聲</category>
-      <description>Date: 2026-12-19 · Venue: 大東文化藝術中心, 高雄市 · On sale: 2026-01-19 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2027-01-16 – 2027-05-02 · Venue: 澎湖縣演藝廳, 澎湖縣 · On sale: 2026-07-06 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
