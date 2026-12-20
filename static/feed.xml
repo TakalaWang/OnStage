@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Sun, 20 Dec 2026 03:05:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:39:20 GMT</lastBuildDate>
     <item>
       <title>台新銀行 百老匯音樂劇－芝加哥</title>
       <link>https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JABKFH</link>
@@ -295,20 +295,12 @@
       <description>Date: 2026-12-21 · Venue: 上海銀行大樓, 臺北市 · Source: Accupass 活動通</description>
     </item>
     <item>
-      <title>《一村喜事：光陰的故事》沉浸式辦桌舞台劇</title>
-      <link>https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1EBDFK7</link>
-      <guid isPermaLink="false">udn:P1EBDFK7</guid>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <category>舞台劇</category>
-      <description>Date: 2026-12-20 · Venue: 空軍三重一村時藝廣場, 新北市 · Source: udn 售票網</description>
-    </item>
-    <item>
-      <title>屏東12月喜劇之夜 | 喜劇開港 · 肆我開笑</title>
-      <link>https://www.accupass.com/event/2611170955401504502587</link>
-      <guid isPermaLink="false">accupass:2611170955401504502587</guid>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2026-12-20 · Venue: 勝利星村創意生活園區・得勝區遺構公園, 屏東縣 · Source: Accupass 活動通</description>
+      <title>小城小故事劇場《回家好嗎》</title>
+      <link>https://www.opentix.life/event/2128663059736145921</link>
+      <guid isPermaLink="false">opentix:2128663059736145921</guid>
+      <pubDate>Sun, 20 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-03-26 – 2027-03-28 · Venue: 牯嶺街小劇場一樓實驗劇場, 臺北市 · On sale: 2026-12-20 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>【03/06】月刊少爺 Fight-新連載</title>
@@ -541,14 +533,6 @@
       <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-13 – 2026-12-27 · Venue: 亞東藝文中心一九一劇場, 桃園市 · Source: Accupass 活動通</description>
-    </item>
-    <item>
-      <title>✦中壢OPEN小力玩✦【ㄅㄧㄤˋ演出】電子花車音樂派對．Loop 中壢、布袋戲《中壢小英雄》</title>
-      <link>https://www.accupass.com/event/2611170949491142408265</link>
-      <guid isPermaLink="false">accupass:2611170949491142408265</guid>
-      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
-      <category>偶戲</category>
-      <description>Date: 2026-12-13 – 2026-12-20 · Venue: 美豐福德祠, 桃園市 · Source: Accupass 活動通</description>
     </item>
     <item>
       <title>2026｜十二月 漫才 Open Mic｜眾多漫才組合｜聯合出擊</title>
@@ -805,6 +789,22 @@
       <pubDate>Tue, 24 Nov 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-22 · Venue: 嘉義文化創意產業園區 新嘉義座, 嘉義市 · On sale: 2026-11-24 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【12/23 19:30】2026 阮劇團封箱感謝祭「花開的理由」</title>
+      <link>https://ourtheatrenet.kktix.cc/events/m1dfe9eb</link>
+      <guid isPermaLink="false">kktix:ourtheatrenet/m1dfe9eb</guid>
+      <pubDate>Tue, 24 Nov 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-23 · Venue: 嘉義文化創意產業園區 新嘉義座, 嘉義市 · On sale: 2026-11-24 · Source: KKTIX</description>
+    </item>
+    <item>
+      <title>【12/24 19:30】2026 阮劇團封箱感謝祭「花開的理由」</title>
+      <link>https://ourtheatrenet.kktix.cc/events/n661a4a1</link>
+      <guid isPermaLink="false">kktix:ourtheatrenet/n661a4a1</guid>
+      <pubDate>Tue, 24 Nov 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-24 · Venue: 嘉義文化創意產業園區 新嘉義座, 嘉義市 · On sale: 2026-11-24 · Source: KKTIX</description>
     </item>
   </channel>
 </rss>
