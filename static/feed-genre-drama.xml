@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Sun, 20 Dec 2026 16:39:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:25:32 GMT</lastBuildDate>
     <item>
       <title>2027國標舞亞巡賽-臺北公開賽</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IGZBD7</link>
@@ -439,22 +439,6 @@
       <description>Date: 2027-01-23 – 2027-01-24 · Venue: 大稻埕戲苑, 臺北市 · On sale: 2026-11-25 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
-      <title>【12/20 21:00】2026 阮劇團封箱感謝祭「花開的理由」</title>
-      <link>https://ourtheatrenet.kktix.cc/events/j9kiwyre</link>
-      <guid isPermaLink="false">kktix:ourtheatrenet/j9kiwyre</guid>
-      <pubDate>Tue, 24 Nov 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-20 · Venue: 嘉義文化創意產業園區 新嘉義座, 嘉義市 · On sale: 2026-11-24 · Source: KKTIX</description>
-    </item>
-    <item>
-      <title>【12/20 18:30】2026 阮劇團封箱感謝祭「花開的理由」</title>
-      <link>https://ourtheatrenet.kktix.cc/events/i7kikijn</link>
-      <guid isPermaLink="false">kktix:ourtheatrenet/i7kikijn</guid>
-      <pubDate>Tue, 24 Nov 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-20 · Venue: 嘉義文化創意產業園區 新嘉義座, 嘉義市 · On sale: 2026-11-24 · Source: KKTIX</description>
-    </item>
-    <item>
       <title>【12/21 19:30】2026 阮劇團封箱感謝祭「花開的理由」</title>
       <link>https://ourtheatrenet.kktix.cc/events/k30db483</link>
       <guid isPermaLink="false">kktix:ourtheatrenet/k30db483</guid>
@@ -805,6 +789,22 @@
       <pubDate>Fri, 25 Sep 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-26 – 2026-12-27 · Venue: 臺灣戲曲中心大表演廳, 臺北市 · On sale: 2026-09-25 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>盜火劇團 權力首部曲《椅仔》</title>
+      <link>https://www.opentix.life/event/2099314057961340929</link>
+      <guid isPermaLink="false">opentix:2099314057961340929</guid>
+      <pubDate>Wed, 16 Sep 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-11-26 – 2027-11-28 · Venue: 牯嶺街小劇場一樓實驗劇場, 臺北市 · On sale: 2026-09-16 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>《地球人遇見小王子》</title>
+      <link>https://www.opentix.life/event/2097251126499532800</link>
+      <guid isPermaLink="false">opentix:2097251126499532800</guid>
+      <pubDate>Thu, 10 Sep 2026 07:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-01-09 – 2027-01-10 · Venue: 劉戀藝文空間, 新北市 · On sale: 2026-09-10 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
