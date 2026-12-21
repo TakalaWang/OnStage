@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Mon, 21 Dec 2026 03:25:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:43:14 GMT</lastBuildDate>
     <item>
       <title>2027國標舞亞巡賽-臺北公開賽</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IGZBD7</link>
@@ -103,6 +103,14 @@
       <description>Date: 2026-12-29 · Source: Accupass 活動通</description>
     </item>
     <item>
+      <title>《選後流言》公益一人一故事劇場</title>
+      <link>https://www.accupass.com/event/2612211248545063959800</link>
+      <guid isPermaLink="false">accupass:2612211248545063959800</guid>
+      <pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-28 · Venue: 五維聚所, 臺北市 · Source: Accupass 活動通</description>
+    </item>
+    <item>
       <title>【沈浸式戲劇：愛之語】｜台北場 2026/12/27 (日)</title>
       <link>https://www.accupass.com/event/2612011354519710317850</link>
       <guid isPermaLink="false">accupass:2612011354519710317850</guid>
@@ -173,6 +181,22 @@
       <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-24 – 2026-12-27 · Venue: 華山1914文化創意產業園區  華山劇場＋金八廣場, 臺北市 · Source: Accupass 活動通</description>
+    </item>
+    <item>
+      <title>2027國光劇團「微劇場」</title>
+      <link>https://www.opentix.life/event/2127300688057118721</link>
+      <guid isPermaLink="false">opentix:2127300688057118721</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-01-06 · Venue: 臺灣戲曲中心小舞台, 臺北市 · On sale: 2026-12-21 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>娛人時代 X 暴羅WALK《人在江湖，不在家》重出江湖</title>
+      <link>https://www.opentix.life/event/2132380959905521665</link>
+      <guid isPermaLink="false">opentix:2132380959905521665</guid>
+      <pubDate>Mon, 21 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-02-20 · Venue: 桃園展演中心展演廳, 桃園市 · On sale: 2026-12-21 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>小城小故事劇場《回家好嗎》</title>
@@ -781,30 +805,6 @@
       <pubDate>Fri, 25 Sep 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-25 – 2027-01-08 · Venue: 西門紅樓二樓劇場, 臺北市 · On sale: 2026-09-25 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>2026辜公亮文教基金會 精演好老戲《巴山秀才》、南派《龍鳳呈祥》</title>
-      <link>https://www.opentix.life/event/2101951888432340992</link>
-      <guid isPermaLink="false">opentix:2101951888432340992</guid>
-      <pubDate>Fri, 25 Sep 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-26 – 2026-12-27 · Venue: 臺灣戲曲中心大表演廳, 臺北市 · On sale: 2026-09-25 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>盜火劇團 權力首部曲《椅仔》</title>
-      <link>https://www.opentix.life/event/2099314057961340929</link>
-      <guid isPermaLink="false">opentix:2099314057961340929</guid>
-      <pubDate>Wed, 16 Sep 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-11-26 – 2027-11-28 · Venue: 牯嶺街小劇場一樓實驗劇場, 臺北市 · On sale: 2026-09-16 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>《地球人遇見小王子》</title>
-      <link>https://www.opentix.life/event/2097251126499532800</link>
-      <guid isPermaLink="false">opentix:2097251126499532800</guid>
-      <pubDate>Thu, 10 Sep 2026 07:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-01-09 – 2027-01-10 · Venue: 劉戀藝文空間, 新北市 · On sale: 2026-09-10 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
