@@ -5,7 +5,31 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Mon, 21 Dec 2026 03:25:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:43:14 GMT</lastBuildDate>
+    <item>
+      <title>2027國光劇團「微劇場」</title>
+      <link>https://www.opentix.life/event/2127300688057118721</link>
+      <guid isPermaLink="false">opentix:2127300688057118721</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-01-06 · Venue: 臺灣戲曲中心小舞台, 臺北市 · On sale: 2026-12-21 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>娛人時代 X 暴羅WALK《人在江湖，不在家》重出江湖</title>
+      <link>https://www.opentix.life/event/2132380959905521665</link>
+      <guid isPermaLink="false">opentix:2132380959905521665</guid>
+      <pubDate>Mon, 21 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-02-20 · Venue: 桃園展演中心展演廳, 桃園市 · On sale: 2026-12-21 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>臺日志怪偶戲《蓬萊歸舟》</title>
+      <link>https://www.opentix.life/event/2132750743720079361</link>
+      <guid isPermaLink="false">opentix:2132750743720079361</guid>
+      <pubDate>Mon, 21 Dec 2026 04:00:00 GMT</pubDate>
+      <category>偶戲</category>
+      <description>Date: 2027-03-12 – 2027-03-13 · Venue: 牯嶺街小劇場一樓實驗劇場, 臺北市 · On sale: 2026-12-21 · Source: OPENTIX 兩廳院</description>
+    </item>
     <item>
       <title>小城小故事劇場《回家好嗎》</title>
       <link>https://www.opentix.life/event/2128663059736145921</link>
@@ -647,14 +671,6 @@
       <description>Date: 2026-12-25 – 2026-12-27 · Venue: 臺北市客家音樂戲劇中心二樓劇場, 臺北市 · On sale: 2026-10-16 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
-      <title>【讀劇匯】音樂劇《找死俱樂部》讀劇演出</title>
-      <link>https://www.opentix.life/event/2105853083317858305</link>
-      <guid isPermaLink="false">opentix:2105853083317858305</guid>
-      <pubDate>Mon, 12 Oct 2026 04:00:00 GMT</pubDate>
-      <category>音樂劇</category>
-      <description>Date: 2026-12-21 · Venue: PLAY HUB 玩・劇 創意基地, 臺北市 · On sale: 2026-10-12 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
       <title>【讀劇匯】音樂劇《反攻！反攻！下一位偉人請就位》</title>
       <link>https://www.opentix.life/event/2105961360965922817</link>
       <guid isPermaLink="false">opentix:2105961360965922817</guid>
@@ -789,22 +805,6 @@
       <pubDate>Wed, 02 Sep 2026 04:00:00 GMT</pubDate>
       <category>戲曲</category>
       <description>Date: 2027-01-16 – 2027-01-17 · Venue: 高雄中山堂劇場, 高雄市 · On sale: 2026-09-02 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>在戰場與神殿之間(12/23 19:30 10/24 10:30  16:00  19:30場次取消)</title>
-      <link>https://www.opentix.life/event/2079761930235998209</link>
-      <guid isPermaLink="false">opentix:2079761930235998209</guid>
-      <pubDate>Fri, 28 Aug 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Venue: 臺中國家歌劇院小劇場, 臺中市 · On sale: 2026-08-28 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>【TCO】三韻流芳</title>
-      <link>https://www.opentix.life/event/2085553373130006529</link>
-      <guid isPermaLink="false">opentix:2085553373130006529</guid>
-      <pubDate>Wed, 19 Aug 2026 03:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-01-10 · Venue: 臺北市中山堂光復廳, 臺北市 · On sale: 2026-08-19 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
