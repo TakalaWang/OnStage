@@ -5,7 +5,15 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:43:14 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:03:06 GMT</lastBuildDate>
+    <item>
+      <title>娜麓灣樂舞劇團《paqeneqenetju aken 記得我》</title>
+      <link>https://www.opentix.life/event/2130480989465182209</link>
+      <guid isPermaLink="false">opentix:2130480989465182209</guid>
+      <pubDate>Tue, 22 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-03-06 · Venue: 臺灣戲曲中心大表演廳, 臺北市 · On sale: 2026-12-22 · Source: OPENTIX 兩廳院</description>
+    </item>
     <item>
       <title>2027國光劇團「微劇場」</title>
       <link>https://www.opentix.life/event/2127300688057118721</link>
@@ -797,14 +805,6 @@
       <pubDate>Thu, 10 Sep 2026 07:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-01-09 – 2027-01-10 · Venue: 劉戀藝文空間, 新北市 · On sale: 2026-09-10 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>臺灣豫劇團2027賀歲公演《王月英棒打程咬金》、《天門陣》</title>
-      <link>https://www.opentix.life/event/2089962838785384449</link>
-      <guid isPermaLink="false">opentix:2089962838785384449</guid>
-      <pubDate>Wed, 02 Sep 2026 04:00:00 GMT</pubDate>
-      <category>戲曲</category>
-      <description>Date: 2027-01-16 – 2027-01-17 · Venue: 高雄中山堂劇場, 高雄市 · On sale: 2026-09-02 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
