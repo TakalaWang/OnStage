@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 23 Dec 2026 04:17:57 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:33:28 GMT</lastBuildDate>
     <item>
       <title>台新銀行 百老匯音樂劇－芝加哥</title>
       <link>https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JABKFH</link>
@@ -109,6 +109,14 @@
       <pubDate>Thu, 14 Jan 2027 16:00:00 GMT</pubDate>
       <category>戲曲</category>
       <description>Date: 2027-01-15 · Venue: 高雄流行音樂中心音浪塔 低音塔七樓 - 有序音樂, 高雄市 · Source: Accupass 活動通</description>
+    </item>
+    <item>
+      <title>大稻埕 Funny Fridays 歡樂星期五 - 單口喜劇 Stand-Up Comedy (2027年1-3月節目表)</title>
+      <link>https://www.accupass.com/event/2612230826291953511371</link>
+      <guid isPermaLink="false">accupass:2612230826291953511371</guid>
+      <pubDate>Thu, 14 Jan 2027 16:00:00 GMT</pubDate>
+      <category>喜劇</category>
+      <description>Date: 2027-01-15 – 2027-12-24 · Venue: The Library Bar, 臺北市 · Source: Accupass 活動通</description>
     </item>
     <item>
       <title>2027年春季巧虎大型舞臺劇「尋找蒙娜麗莎的微笑」</title>
@@ -511,20 +519,20 @@
       <description>Date: 2027-05-22 – 2027-05-23 · Venue: 臺灣戲曲中心小表演廳, 臺北市 · On sale: 2026-12-15 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
-      <title>2027臺灣戲曲藝術節：真快樂掌中劇團《入戲：1935》</title>
-      <link>https://www.opentix.life/event/2130574457984147456</link>
-      <guid isPermaLink="false">opentix:2130574457984147456</guid>
-      <pubDate>Tue, 15 Dec 2026 04:00:00 GMT</pubDate>
-      <category>戲曲</category>
-      <description>Date: 2027-05-28 – 2027-05-30 · Venue: 臺灣戲曲中心小表演廳, 臺北市 · On sale: 2026-12-15 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
       <title>2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》</title>
       <link>https://www.opentix.life/event/2130847188285046784</link>
       <guid isPermaLink="false">opentix:2130847188285046784</guid>
       <pubDate>Tue, 15 Dec 2026 04:00:00 GMT</pubDate>
       <category>戲曲</category>
       <description>Date: 2027-05-28 – 2027-05-30 · Venue: 臺灣戲曲中心大表演廳, 臺北市 · On sale: 2026-12-15 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>2027臺灣戲曲藝術節：真快樂掌中劇團《入戲：1935》</title>
+      <link>https://www.opentix.life/event/2130574457984147456</link>
+      <guid isPermaLink="false">opentix:2130574457984147456</guid>
+      <pubDate>Tue, 15 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲曲</category>
+      <description>Date: 2027-05-28 – 2027-05-30 · Venue: 臺灣戲曲中心小表演廳, 臺北市 · On sale: 2026-12-15 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>2027臺灣戲曲藝術節：明華園天字戲劇團《重返：愛河戀夢》</title>
@@ -797,14 +805,6 @@
       <pubDate>Thu, 26 Nov 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-05-07 – 2027-05-08 · Venue: 國家戲劇院, 臺北市 · On sale: 2026-11-26 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>2027TIFA 提亞戈．羅提吉斯《銘記在心》</title>
-      <link>https://www.opentix.life/event/2105217659840393216</link>
-      <guid isPermaLink="false">opentix:2105217659840393216</guid>
-      <pubDate>Thu, 26 Nov 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-05-08 – 2027-05-09 · Venue: 國家戲劇院, 臺北市 · On sale: 2026-11-26 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
