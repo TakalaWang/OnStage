@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:33:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:24:26 GMT</lastBuildDate>
     <item>
       <title>2027國標舞亞巡賽-臺北公開賽</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IGZBD7</link>
@@ -77,6 +77,14 @@
       <pubDate>Thu, 07 Jan 2027 16:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-01-08 – 2027-01-24 · Venue: 苗北藝文中心演藝廳, 苗栗縣 · Source: 年代售票</description>
+    </item>
+    <item>
+      <title>來福OPEN MIC 1月</title>
+      <link>https://www.accupass.com/event/2612230629282060633903</link>
+      <guid isPermaLink="false">accupass:2612230629282060633903</guid>
+      <pubDate>Thu, 07 Jan 2027 16:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-01-08 – 2027-01-29 · Venue: 群島藝術園區 小劇院, 臺中市 · Source: Accupass 活動通</description>
     </item>
     <item>
       <title>驫舞劇場2027《混沌身響11+雙重享受》第一番～第四番</title>
@@ -485,14 +493,6 @@
       <pubDate>Wed, 25 Nov 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-01-23 – 2027-01-24 · Venue: 大稻埕戲苑, 臺北市 · On sale: 2026-11-25 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>【12/23 19:30】2026 阮劇團封箱感謝祭「花開的理由」</title>
-      <link>https://ourtheatrenet.kktix.cc/events/m1dfe9eb</link>
-      <guid isPermaLink="false">kktix:ourtheatrenet/m1dfe9eb</guid>
-      <pubDate>Tue, 24 Nov 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-23 · Venue: 嘉義文化創意產業園區 新嘉義座, 嘉義市 · On sale: 2026-11-24 · Source: KKTIX</description>
     </item>
     <item>
       <title>【12/24 19:30】2026 阮劇團封箱感謝祭「花開的理由」</title>
