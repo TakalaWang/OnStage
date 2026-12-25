@@ -5,7 +5,39 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 25 Dec 2026 04:05:01 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:13:29 GMT</lastBuildDate>
+    <item>
+      <title>2027北藝嚴選：窮劇場《死亡紀事》(大叔版)</title>
+      <link>https://www.opentix.life/event/2127319771244560385</link>
+      <guid isPermaLink="false">opentix:2127319771244560385</guid>
+      <pubDate>Fri, 25 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-04-16 – 2027-04-18 · Venue: 臺北表演藝術中心 藍盒子, 臺北市 · On sale: 2026-12-25 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>2027北藝嚴選：莎士比亞的妹妹們的劇團&amp;十指幫《談談：香蕉與紅龜粿》</title>
+      <link>https://www.opentix.life/event/2127663325221154817</link>
+      <guid isPermaLink="false">opentix:2127663325221154817</guid>
+      <pubDate>Fri, 25 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-05-28 – 2027-05-30 · Venue: 臺北表演藝術中心 藍盒子, 臺北市 · On sale: 2026-12-25 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>2027北藝嚴選：艾瑪・萊斯《崔斯坦與伊索德》舞臺劇</title>
+      <link>https://www.opentix.life/event/2128045781837385729</link>
+      <guid isPermaLink="false">opentix:2128045781837385729</guid>
+      <pubDate>Fri, 25 Dec 2026 04:00:00 GMT</pubDate>
+      <category>舞台劇</category>
+      <description>Date: 2027-06-05 – 2027-06-06 · Venue: 臺北表演藝術中心 大劇院, 臺北市 · On sale: 2026-12-25 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>2027北藝嚴選：艾瑪・丹堤《奇雞國王》</title>
+      <link>https://www.opentix.life/event/2128335411450089473</link>
+      <guid isPermaLink="false">opentix:2128335411450089473</guid>
+      <pubDate>Fri, 25 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-06-19 – 2027-06-20 · Venue: 臺北表演藝術中心 球劇場, 臺北市 · On sale: 2026-12-25 · Source: OPENTIX 兩廳院</description>
+    </item>
     <item>
       <title>【掌中戲】臺北木偶劇團 《彭公案–大破龍虎山》</title>
       <link>https://www.opentix.life/event/2133461426070020096</link>
@@ -596,7 +628,7 @@
       <guid isPermaLink="false">opentix:2115633300596482049</guid>
       <pubDate>Thu, 19 Nov 2026 01:00:00 GMT</pubDate>
       <category>戲劇</category>
-      <description>Date: 2026-12-25 – 2026-12-27 · Venue: 國立臺灣藝術大學實驗劇場（八角廳）, 新北市 · On sale: 2026-11-19 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2026-12-26 – 2026-12-27 · Venue: 國立臺灣藝術大學實驗劇場（八角廳）, 新北市 · On sale: 2026-11-19 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>【2027衛武營小時光】相聲失控《原「聲」ㄅㄧㄢˋ態》</title>
@@ -773,38 +805,6 @@
       <pubDate>Sun, 01 Nov 2026 04:00:00 GMT</pubDate>
       <category>音樂劇</category>
       <description>Date: 2027-01-02 – 2027-01-03 · Venue: 臺中國家歌劇院中劇院, 臺中市 · On sale: 2026-11-01 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>春雨漫才《新歌加精選》</title>
-      <link>https://www.opentix.life/event/2112139483827052544</link>
-      <guid isPermaLink="false">opentix:2112139483827052544</guid>
-      <pubDate>Sun, 01 Nov 2026 04:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2027-01-10 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-11-01 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>【表演工作坊】《躲在角落說相聲》</title>
-      <link>https://www.opentix.life/event/2115259153358184449</link>
-      <guid isPermaLink="false">opentix:2115259153358184449</guid>
-      <pubDate>Sat, 31 Oct 2026 04:00:00 GMT</pubDate>
-      <category>相聲</category>
-      <description>Date: 2027-02-26 – 2027-03-13 · Venue: CORNER MAX大角落多功能展演館, 臺北市 · On sale: 2026-10-31 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>《N°E°W°S°》新意象特技劇場－大學班畢業製作</title>
-      <link>https://www.opentix.life/event/2110287455468273664</link>
-      <guid isPermaLink="false">opentix:2110287455468273664</guid>
-      <pubDate>Mon, 26 Oct 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-01-15 – 2027-01-16 · Venue: 國立臺灣戲曲學院木柵校區表藝館, 臺北市 · On sale: 2026-10-26 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>大可創藝《富都青年》音樂劇讀劇版</title>
-      <link>https://www.opentix.life/event/2112120461844869121</link>
-      <guid isPermaLink="false">opentix:2112120461844869121</guid>
-      <pubDate>Fri, 23 Oct 2026 04:00:00 GMT</pubDate>
-      <category>音樂劇</category>
-      <description>Date: 2027-01-08 – 2027-01-10 · Venue: 臺灣戲曲中心小舞台, 臺北市 · On sale: 2026-10-23 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
