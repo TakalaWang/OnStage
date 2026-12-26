@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Sat, 26 Dec 2026 04:03:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:15:37 GMT</lastBuildDate>
     <item>
       <title>2027北藝嚴選：窮劇場《死亡紀事》(大叔版)</title>
       <link>https://www.opentix.life/event/2127319771244560385</link>
@@ -319,20 +319,20 @@
       <description>Date: 2027-05-22 – 2027-05-23 · Venue: 臺灣戲曲中心小表演廳, 臺北市 · On sale: 2026-12-15 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
-      <title>2027臺灣戲曲藝術節：真快樂掌中劇團《入戲：1935》</title>
-      <link>https://www.opentix.life/event/2130574457984147456</link>
-      <guid isPermaLink="false">opentix:2130574457984147456</guid>
-      <pubDate>Tue, 15 Dec 2026 04:00:00 GMT</pubDate>
-      <category>戲曲</category>
-      <description>Date: 2027-05-28 – 2027-05-30 · Venue: 臺灣戲曲中心小表演廳, 臺北市 · On sale: 2026-12-15 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
       <title>2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》</title>
       <link>https://www.opentix.life/event/2130847188285046784</link>
       <guid isPermaLink="false">opentix:2130847188285046784</guid>
       <pubDate>Tue, 15 Dec 2026 04:00:00 GMT</pubDate>
       <category>戲曲</category>
       <description>Date: 2027-05-28 – 2027-05-30 · Venue: 臺灣戲曲中心大表演廳, 臺北市 · On sale: 2026-12-15 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>2027臺灣戲曲藝術節：真快樂掌中劇團《入戲：1935》</title>
+      <link>https://www.opentix.life/event/2130574457984147456</link>
+      <guid isPermaLink="false">opentix:2130574457984147456</guid>
+      <pubDate>Tue, 15 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲曲</category>
+      <description>Date: 2027-05-28 – 2027-05-30 · Venue: 臺灣戲曲中心小表演廳, 臺北市 · On sale: 2026-12-15 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>2027臺灣戲曲藝術節：明華園天字戲劇團《重返：愛河戀夢》</title>
@@ -628,7 +628,7 @@
       <guid isPermaLink="false">opentix:2115633300596482049</guid>
       <pubDate>Thu, 19 Nov 2026 01:00:00 GMT</pubDate>
       <category>戲劇</category>
-      <description>Date: 2026-12-26 – 2026-12-27 · Venue: 國立臺灣藝術大學實驗劇場（八角廳）, 新北市 · On sale: 2026-11-19 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2026-12-27 · Venue: 國立臺灣藝術大學實驗劇場（八角廳）, 新北市 · On sale: 2026-11-19 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>【2027衛武營小時光】相聲失控《原「聲」ㄅㄧㄢˋ態》</title>
@@ -735,14 +735,6 @@
       <description>Date: 2027-01-02 · Venue: 屏東演藝廳實驗劇場, 屏東縣 · On sale: 2026-11-13 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
-      <title>第五屆搞笑對抗賽-投打對決</title>
-      <link>https://www.opentix.life/event/2117574341575020545</link>
-      <guid isPermaLink="false">opentix:2117574341575020545</guid>
-      <pubDate>Thu, 12 Nov 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-26 · Venue: Legacy TERA, 臺北市 · On sale: 2026-11-12 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
       <title>職男人生3-達成激笑</title>
       <link>https://www.opentix.life/event/2115367404998193153</link>
       <guid isPermaLink="false">opentix:2115367404998193153</guid>
@@ -772,7 +764,7 @@
       <guid isPermaLink="false">opentix:2112852375396478976</guid>
       <pubDate>Sat, 07 Nov 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
-      <description>Date: 2026-12-26 – 2027-01-03 · Venue: 屏東縣民公園大草原區, 屏東縣 · On sale: 2026-11-07 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2026-12-27 – 2027-01-03 · Venue: 屏東縣民公園大草原區, 屏東縣 · On sale: 2026-11-07 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>臺灣豫劇團2027兒少戲曲《聽說，年獸來了！》</title>
@@ -805,6 +797,14 @@
       <pubDate>Sun, 01 Nov 2026 04:00:00 GMT</pubDate>
       <category>音樂劇</category>
       <description>Date: 2027-01-02 – 2027-01-03 · Venue: 臺中國家歌劇院中劇院, 臺中市 · On sale: 2026-11-01 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>春雨漫才《新歌加精選》</title>
+      <link>https://www.opentix.life/event/2112139483827052544</link>
+      <guid isPermaLink="false">opentix:2112139483827052544</guid>
+      <pubDate>Sun, 01 Nov 2026 04:00:00 GMT</pubDate>
+      <category>喜劇</category>
+      <description>Date: 2027-01-10 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-11-01 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
