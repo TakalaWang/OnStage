@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:13:29 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 04:03:37 GMT</lastBuildDate>
     <item>
       <title>2027國標舞亞巡賽-臺北公開賽</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IGZBD7</link>
@@ -511,22 +511,6 @@
       <description>Date: 2027-01-23 – 2027-01-24 · Venue: 大稻埕戲苑, 臺北市 · On sale: 2026-11-25 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
-      <title>【12/25 21:00】2026 阮劇團封箱感謝祭「花開的理由」</title>
-      <link>https://ourtheatrenet.kktix.cc/events/p97eb7c6</link>
-      <guid isPermaLink="false">kktix:ourtheatrenet/p97eb7c6</guid>
-      <pubDate>Tue, 24 Nov 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-25 · Venue: 嘉義文化創意產業園區 新嘉義座, 嘉義市 · On sale: 2026-11-24 · Source: KKTIX</description>
-    </item>
-    <item>
-      <title>【12/25 18:30】2026 阮劇團封箱感謝祭「花開的理由」</title>
-      <link>https://ourtheatrenet.kktix.cc/events/o253174c</link>
-      <guid isPermaLink="false">kktix:ourtheatrenet/o253174c</guid>
-      <pubDate>Tue, 24 Nov 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-25 · Venue: 嘉義文化創意產業園區 新嘉義座, 嘉義市 · On sale: 2026-11-24 · Source: KKTIX</description>
-    </item>
-    <item>
       <title>【12/26 19:30】2026 阮劇團封箱感謝祭「花開的理由」</title>
       <link>https://ourtheatrenet.kktix.cc/events/sdabe1d6</link>
       <guid isPermaLink="false">kktix:ourtheatrenet/sdabe1d6</guid>
@@ -805,6 +789,22 @@
       <pubDate>Tue, 06 Oct 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-01-08 – 2027-01-17 · Venue: D.D.Box 劇場（Date Day Box）, 臺北市 · On sale: 2026-10-06 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>《Plaza Suite》好事多磨大飯店</title>
+      <link>https://www.opentix.life/event/2100541819672694784</link>
+      <guid isPermaLink="false">opentix:2100541819672694784</guid>
+      <pubDate>Sat, 26 Sep 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-26 – 2026-12-27 · Venue: PLAYground 南村劇場．青鳥．有.設計, 臺北市 · On sale: 2026-09-26 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>2026辜公亮文教基金會 精演好老戲《巴山秀才》、南派《龍鳳呈祥》</title>
+      <link>https://www.opentix.life/event/2101951888432340992</link>
+      <guid isPermaLink="false">opentix:2101951888432340992</guid>
+      <pubDate>Fri, 25 Sep 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2026-12-26 – 2026-12-27 · Venue: 臺灣戲曲中心大表演廳, 臺北市 · On sale: 2026-09-25 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
