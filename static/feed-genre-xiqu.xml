@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Sat, 26 Dec 2026 04:03:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:15:37 GMT</lastBuildDate>
     <item>
       <title>歌仔戲創新專輯《野臺語言》創作分享會</title>
       <link>https://www.accupass.com/event/2612091505312895915430</link>
@@ -71,20 +71,20 @@
       <description>Date: 2027-05-22 – 2027-05-23 · Venue: 臺灣戲曲中心小表演廳, 臺北市 · On sale: 2026-12-15 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
-      <title>2027臺灣戲曲藝術節：真快樂掌中劇團《入戲：1935》</title>
-      <link>https://www.opentix.life/event/2130574457984147456</link>
-      <guid isPermaLink="false">opentix:2130574457984147456</guid>
-      <pubDate>Tue, 15 Dec 2026 04:00:00 GMT</pubDate>
-      <category>戲曲</category>
-      <description>Date: 2027-05-28 – 2027-05-30 · Venue: 臺灣戲曲中心小表演廳, 臺北市 · On sale: 2026-12-15 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
       <title>2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》</title>
       <link>https://www.opentix.life/event/2130847188285046784</link>
       <guid isPermaLink="false">opentix:2130847188285046784</guid>
       <pubDate>Tue, 15 Dec 2026 04:00:00 GMT</pubDate>
       <category>戲曲</category>
       <description>Date: 2027-05-28 – 2027-05-30 · Venue: 臺灣戲曲中心大表演廳, 臺北市 · On sale: 2026-12-15 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>2027臺灣戲曲藝術節：真快樂掌中劇團《入戲：1935》</title>
+      <link>https://www.opentix.life/event/2130574457984147456</link>
+      <guid isPermaLink="false">opentix:2130574457984147456</guid>
+      <pubDate>Tue, 15 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲曲</category>
+      <description>Date: 2027-05-28 – 2027-05-30 · Venue: 臺灣戲曲中心小表演廳, 臺北市 · On sale: 2026-12-15 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>2027臺灣戲曲藝術節：明華園天字戲劇團《重返：愛河戀夢》</title>
@@ -196,7 +196,7 @@
       <guid isPermaLink="false">opentix:2081542988953264129</guid>
       <pubDate>Tue, 28 Jul 2026 04:00:00 GMT</pubDate>
       <category>戲曲</category>
-      <description>Date: 2026-12-26 – 2026-12-27 · Venue: 臺中國家歌劇院大劇院, 臺中市 · On sale: 2026-07-28 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2026-12-27 · Venue: 臺中國家歌劇院大劇院, 臺中市 · On sale: 2026-07-28 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
