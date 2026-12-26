@@ -17,4 +17,4 @@ minimumReleaseAgeExclude:
   - typescript-eslint@8.76.0
 
 overrides:
-  '@tailwindcss/typography>postcss-selector-parser': ^6.1.6
+  '@tailwindcss/typography>postcss-selector-parser': ^7.0.0
