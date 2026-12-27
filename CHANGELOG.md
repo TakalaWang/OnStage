@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.3](https://github.com/TakalaWang/OnStage/compare/v1.2.2...v1.2.3) (2026-12-27)
+
+
+### Bug Fixes
+
+* **deps:** update compatible updates ([#62](https://github.com/TakalaWang/OnStage/issues/62)) ([f1e9d59](https://github.com/TakalaWang/OnStage/commit/f1e9d59604e41164c45c92bed9d174fec2555afa))
+
 ## [1.2.2](https://github.com/TakalaWang/OnStage/compare/v1.2.1...v1.2.2) (2026-12-20)
 
 
