@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:47:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:44:48 GMT</lastBuildDate>
     <item>
       <title>2027北藝嚴選：窮劇場《死亡紀事》(大叔版)</title>
       <link>https://www.opentix.life/event/2127319771244560385</link>
@@ -623,14 +623,6 @@
       <description>Date: 2027-01-16 · Venue: 大稻埕戲苑曲藝場, 臺北市 · On sale: 2026-11-19 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
-      <title>國立臺灣藝術大學日間部戲劇學系百拾参級班級展演《城堡裡的公主》</title>
-      <link>https://www.opentix.life/event/2115633300596482049</link>
-      <guid isPermaLink="false">opentix:2115633300596482049</guid>
-      <pubDate>Thu, 19 Nov 2026 01:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-27 · Venue: 國立臺灣藝術大學實驗劇場（八角廳）, 新北市 · On sale: 2026-11-19 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
       <title>【2027衛武營小時光】相聲失控《原「聲」ㄅㄧㄢˋ態》</title>
       <link>https://www.opentix.life/event/2117232676192620545</link>
       <guid isPermaLink="false">opentix:2117232676192620545</guid>
@@ -764,7 +756,7 @@
       <guid isPermaLink="false">opentix:2112852375396478976</guid>
       <pubDate>Sat, 07 Nov 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
-      <description>Date: 2026-12-27 – 2027-01-03 · Venue: 屏東縣民公園大草原區, 屏東縣 · On sale: 2026-11-07 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2026-12-30 – 2027-01-03 · Venue: 屏東縣民公園大草原區, 屏東縣 · On sale: 2026-11-07 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>臺灣豫劇團2027兒少戲曲《聽說，年獸來了！》</title>
@@ -805,6 +797,14 @@
       <pubDate>Sun, 01 Nov 2026 04:00:00 GMT</pubDate>
       <category>喜劇</category>
       <description>Date: 2027-01-10 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-11-01 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>【表演工作坊】《躲在角落說相聲》</title>
+      <link>https://www.opentix.life/event/2115259153358184449</link>
+      <guid isPermaLink="false">opentix:2115259153358184449</guid>
+      <pubDate>Sat, 31 Oct 2026 04:00:00 GMT</pubDate>
+      <category>相聲</category>
+      <description>Date: 2027-02-26 – 2027-03-13 · Venue: CORNER MAX大角落多功能展演館, 臺北市 · On sale: 2026-10-31 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
