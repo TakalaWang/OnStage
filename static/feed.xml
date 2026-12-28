@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Mon, 28 Dec 2026 04:06:53 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:55:24 GMT</lastBuildDate>
     <item>
       <title>台新銀行 百老匯音樂劇－芝加哥</title>
       <link>https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JABKFH</link>
@@ -85,6 +85,14 @@
       <pubDate>Thu, 28 Jan 2027 16:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-01-29 · Venue: 威秀影城獨家上映(上映場次請查詢各戲院公告) · Source: 年代售票</description>
+    </item>
+    <item>
+      <title>Vocal x Light：牛山海灣之歌</title>
+      <link>https://www.accupass.com/event/2612140301313007175590</link>
+      <guid isPermaLink="false">accupass:2612140301313007175590</guid>
+      <pubDate>Thu, 21 Jan 2027 16:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-01-22 · Venue: 王道銀行音樂廳, 臺北市 · Source: Accupass 活動通</description>
     </item>
     <item>
       <title>《舞‧國界》</title>
@@ -237,22 +245,6 @@
       <pubDate>Mon, 28 Dec 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-03-05 – 2027-03-14 · Venue: 臺北表演藝術中心 藍盒子, 臺北市 · On sale: 2026-12-28 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>聲紋喜劇Open Mic</title>
-      <link>https://www.accupass.com/event/2612140628486271797510</link>
-      <guid isPermaLink="false">accupass:2612140628486271797510</guid>
-      <pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2026-12-28 · Venue: 關東橋郵局旁地下室, 新竹市 · Source: Accupass 活動通</description>
-    </item>
-    <item>
-      <title>《選後流言》公益一人一故事劇場</title>
-      <link>https://www.accupass.com/event/2612211248545063959800</link>
-      <guid isPermaLink="false">accupass:2612211248545063959800</guid>
-      <pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-28 · Venue: 五維聚所, 臺北市 · Source: Accupass 活動通</description>
     </item>
     <item>
       <title>【4/17】《菜冠居酒屋》2027年</title>
@@ -805,6 +797,14 @@
       <pubDate>Sun, 06 Dec 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-01-16 · Venue: 恆春文化中心劇場館表演廳, 屏東縣 · On sale: 2026-12-06 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>武俠新篇章《俠虎征途》</title>
+      <link>https://www.opentix.life/event/2127365738163011585</link>
+      <guid isPermaLink="false">opentix:2127365738163011585</guid>
+      <pubDate>Sun, 06 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-01-23 · Venue: 恆春文化中心劇場館表演廳, 屏東縣 · On sale: 2026-12-06 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
