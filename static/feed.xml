@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:44:48 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:06:53 GMT</lastBuildDate>
     <item>
       <title>台新銀行 百老匯音樂劇－芝加哥</title>
       <link>https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JABKFH</link>
@@ -87,14 +87,6 @@
       <description>Date: 2027-01-29 · Venue: 威秀影城獨家上映(上映場次請查詢各戲院公告) · Source: 年代售票</description>
     </item>
     <item>
-      <title>傻豆騎士系列-「遙遠的美好時光」</title>
-      <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IZW53R</link>
-      <guid isPermaLink="false">era:P1IZW53R</guid>
-      <pubDate>Fri, 22 Jan 2027 16:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-01-23 · Venue: 臺中市屯區藝文中心演藝廳, 臺中市 · Source: 年代售票</description>
-    </item>
-    <item>
       <title>《舞‧國界》</title>
       <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGR9XE</link>
       <guid isPermaLink="false">era:P1JGR9XE</guid>
@@ -109,6 +101,14 @@
       <pubDate>Sat, 16 Jan 2027 16:00:00 GMT</pubDate>
       <category>喜劇</category>
       <description>Date: 2027-01-17 · Source: Accupass 活動通</description>
+    </item>
+    <item>
+      <title>屏東喜劇之夜 | 1月號・肆我開笑 x 喜劇開港 in 老屋</title>
+      <link>https://www.accupass.com/event/2612211718131052208383</link>
+      <guid isPermaLink="false">accupass:2612211718131052208383</guid>
+      <pubDate>Sat, 16 Jan 2027 16:00:00 GMT</pubDate>
+      <category>喜劇</category>
+      <description>Date: 2027-01-17 · Venue: 勝利星村創意生活園區・得勝區遺構公園・進駐店家 , 屏東縣 · Source: Accupass 活動通</description>
     </item>
     <item>
       <title>【即興主題日】那間老鼠開的動畫公司｜加碼版！</title>
@@ -221,6 +221,22 @@
       <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-29 · Source: Accupass 活動通</description>
+    </item>
+    <item>
+      <title>在花廳，度曲臨風Ⅶ~送情郎迎新郎</title>
+      <link>https://www.opentix.life/event/2133501478774956033</link>
+      <guid isPermaLink="false">opentix:2133501478774956033</guid>
+      <pubDate>Mon, 28 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-02-27 · Venue: 霧峰林家宮保第園區大花廳, 臺中市 · On sale: 2026-12-28 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>沉浸式劇場《士林YES！》2027熱鬧加演</title>
+      <link>https://www.opentix.life/event/2130959363943415809</link>
+      <guid isPermaLink="false">opentix:2130959363943415809</guid>
+      <pubDate>Mon, 28 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-03-05 – 2027-03-14 · Venue: 臺北表演藝術中心 藍盒子, 臺北市 · On sale: 2026-12-28 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>聲紋喜劇Open Mic</title>
@@ -492,7 +508,7 @@
       <guid isPermaLink="false">opentix:2127300688057118721</guid>
       <pubDate>Mon, 21 Dec 2026 09:00:00 GMT</pubDate>
       <category>戲劇</category>
-      <description>Date: 2027-01-06 · Venue: 臺灣戲曲中心小舞台, 臺北市 · On sale: 2026-12-21 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2027-01-06 – 2027-01-13 · Venue: 臺灣戲曲中心小舞台, 臺北市 · On sale: 2026-12-21 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>娛人時代 X 暴羅WALK《人在江湖，不在家》重出江湖</title>
@@ -789,22 +805,6 @@
       <pubDate>Sun, 06 Dec 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-01-16 · Venue: 恆春文化中心劇場館表演廳, 屏東縣 · On sale: 2026-12-06 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>武俠新篇章《俠虎征途》</title>
-      <link>https://www.opentix.life/event/2127365738163011585</link>
-      <guid isPermaLink="false">opentix:2127365738163011585</guid>
-      <pubDate>Sun, 06 Dec 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-01-23 · Venue: 恆春文化中心劇場館表演廳, 屏東縣 · On sale: 2026-12-06 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>【表演工作坊】《彈琴說愛》</title>
-      <link>https://www.opentix.life/event/2126169492416450561</link>
-      <guid isPermaLink="false">opentix:2126169492416450561</guid>
-      <pubDate>Fri, 04 Dec 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-01-23 · Venue: 基隆表演藝術中心演藝廳, 基隆市 · On sale: 2026-12-04 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
