@@ -5,7 +5,23 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:44:48 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:06:53 GMT</lastBuildDate>
+    <item>
+      <title>在花廳，度曲臨風Ⅶ~送情郎迎新郎</title>
+      <link>https://www.opentix.life/event/2133501478774956033</link>
+      <guid isPermaLink="false">opentix:2133501478774956033</guid>
+      <pubDate>Mon, 28 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-02-27 · Venue: 霧峰林家宮保第園區大花廳, 臺中市 · On sale: 2026-12-28 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>沉浸式劇場《士林YES！》2027熱鬧加演</title>
+      <link>https://www.opentix.life/event/2130959363943415809</link>
+      <guid isPermaLink="false">opentix:2130959363943415809</guid>
+      <pubDate>Mon, 28 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-03-05 – 2027-03-14 · Venue: 臺北表演藝術中心 藍盒子, 臺北市 · On sale: 2026-12-28 · Source: OPENTIX 兩廳院</description>
+    </item>
     <item>
       <title>2027北藝嚴選：窮劇場《死亡紀事》(大叔版)</title>
       <link>https://www.opentix.life/event/2127319771244560385</link>
@@ -228,7 +244,7 @@
       <guid isPermaLink="false">opentix:2127300688057118721</guid>
       <pubDate>Mon, 21 Dec 2026 09:00:00 GMT</pubDate>
       <category>戲劇</category>
-      <description>Date: 2027-01-06 · Venue: 臺灣戲曲中心小舞台, 臺北市 · On sale: 2026-12-21 · Source: OPENTIX 兩廳院</description>
+      <description>Date: 2027-01-06 – 2027-01-13 · Venue: 臺灣戲曲中心小舞台, 臺北市 · On sale: 2026-12-21 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>娛人時代 X 暴羅WALK《人在江湖，不在家》重出江湖</title>
@@ -789,22 +805,6 @@
       <pubDate>Sun, 01 Nov 2026 04:00:00 GMT</pubDate>
       <category>音樂劇</category>
       <description>Date: 2027-01-02 – 2027-01-03 · Venue: 臺中國家歌劇院中劇院, 臺中市 · On sale: 2026-11-01 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>春雨漫才《新歌加精選》</title>
-      <link>https://www.opentix.life/event/2112139483827052544</link>
-      <guid isPermaLink="false">opentix:2112139483827052544</guid>
-      <pubDate>Sun, 01 Nov 2026 04:00:00 GMT</pubDate>
-      <category>喜劇</category>
-      <description>Date: 2027-01-10 · Venue: Comedy Plus 卡米地＋, 臺北市 · On sale: 2026-11-01 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>【表演工作坊】《躲在角落說相聲》</title>
-      <link>https://www.opentix.life/event/2115259153358184449</link>
-      <guid isPermaLink="false">opentix:2115259153358184449</guid>
-      <pubDate>Sat, 31 Oct 2026 04:00:00 GMT</pubDate>
-      <category>相聲</category>
-      <description>Date: 2027-02-26 – 2027-03-13 · Venue: CORNER MAX大角落多功能展演館, 臺北市 · On sale: 2026-10-31 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
