@@ -5,7 +5,15 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:55:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:30:53 GMT</lastBuildDate>
+    <item>
+      <title>國立中山大學劇場藝術學系116級畢業製作《鯽魚》</title>
+      <link>https://www.opentix.life/event/2135624097130651648</link>
+      <guid isPermaLink="false">opentix:2135624097130651648</guid>
+      <pubDate>Tue, 29 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-03-05 – 2027-03-07 · Venue: 駁二正港小劇場, 高雄市 · On sale: 2026-12-29 · Source: OPENTIX 兩廳院</description>
+    </item>
     <item>
       <title>在花廳，度曲臨風Ⅶ~送情郎迎新郎</title>
       <link>https://www.opentix.life/event/2133501478774956033</link>
@@ -797,14 +805,6 @@
       <pubDate>Mon, 02 Nov 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Venue: 國家音樂廳排練室二, 臺北市 · On sale: 2026-11-02 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>親子公益音樂劇《部落英雄 大冒險2.0》</title>
-      <link>https://www.opentix.life/event/2099712528911405057</link>
-      <guid isPermaLink="false">opentix:2099712528911405057</guid>
-      <pubDate>Sun, 01 Nov 2026 04:00:00 GMT</pubDate>
-      <category>音樂劇</category>
-      <description>Date: 2027-01-02 – 2027-01-03 · Venue: 臺中國家歌劇院中劇院, 臺中市 · On sale: 2026-11-01 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
