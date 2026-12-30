@@ -5,7 +5,23 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Tue, 29 Dec 2026 19:33:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:26:39 GMT</lastBuildDate>
+    <item>
+      <title>峸劇場2027台日共製計劃《放下吧！我的家》</title>
+      <link>https://www.opentix.life/event/2135206261808967681</link>
+      <guid isPermaLink="false">opentix:2135206261808967681</guid>
+      <pubDate>Wed, 30 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-03-18 – 2027-03-21 · Venue: 牯嶺街小劇場一樓實驗劇場, 臺北市 · On sale: 2026-12-30 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>Sing a Solo—《酒精，精神病的精》</title>
+      <link>https://www.opentix.life/event/2128302988364857344</link>
+      <guid isPermaLink="false">opentix:2128302988364857344</guid>
+      <pubDate>Wed, 30 Dec 2026 03:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-03-05 – 2027-03-07 · Venue: 水源劇場, 臺北市 · On sale: 2026-12-30 · Source: OPENTIX 兩廳院</description>
+    </item>
     <item>
       <title>國立中山大學劇場藝術學系116級畢業製作《鯽魚》</title>
       <link>https://www.opentix.life/event/2135624097130651648</link>
@@ -789,22 +805,6 @@
       <pubDate>Wed, 04 Nov 2026 04:00:00 GMT</pubDate>
       <category>戲曲</category>
       <description>Date: 2027-01-21 – 2027-01-24 · Venue: 臺灣豫劇團大排練場, 高雄市 · On sale: 2026-11-04 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>福狸男孩《劉向跟你》高雄場</title>
-      <link>https://www.opentix.life/event/2116075068406972417</link>
-      <guid isPermaLink="false">opentix:2116075068406972417</guid>
-      <pubDate>Wed, 04 Nov 2026 02:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-01-16 · Venue: Loi了咖啡, 高雄市 · On sale: 2026-11-04 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>【2026駐館藝術家開放工作室】當我們走進一道裂縫｜現形以前</title>
-      <link>https://www.opentix.life/event/2112453118184157184</link>
-      <guid isPermaLink="false">opentix:2112453118184157184</guid>
-      <pubDate>Mon, 02 Nov 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Venue: 國家音樂廳排練室二, 臺北市 · On sale: 2026-11-02 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
