@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 31 Dec 2026 04:37:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:22:16 GMT</lastBuildDate>
     <item>
       <title>明華園戲劇總團《開漳聖王》</title>
       <link>https://www.opentix.life/event/2135336826914418688</link>
@@ -13,6 +13,14 @@
       <pubDate>Thu, 31 Dec 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-03-19 – 2027-03-20 · Venue: 衛武營國家藝術文化中心戲劇院, 高雄市 · On sale: 2026-12-31 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>《有你的所在》人間條件音樂劇</title>
+      <link>https://www.opentix.life/event/2133494625814052865</link>
+      <guid isPermaLink="false">opentix:2133494625814052865</guid>
+      <pubDate>Thu, 31 Dec 2026 04:00:00 GMT</pubDate>
+      <category>音樂劇</category>
+      <description>Date: 2027-05-29 – 2027-07-04 · Venue: 國家戲劇院, 臺北市 · On sale: 2026-12-31 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>峸劇場2027台日共製計劃《放下吧！我的家》</title>
@@ -797,14 +805,6 @@
       <pubDate>Mon, 09 Nov 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-03-19 – 2027-03-28 · Venue: 臺北表演藝術中心 藍盒子, 臺北市 · On sale: 2026-11-09 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>2026屏東野馬戲 - FOCASA馬戲團《魔幻森林》</title>
-      <link>https://www.opentix.life/event/2112852375396478976</link>
-      <guid isPermaLink="false">opentix:2112852375396478976</guid>
-      <pubDate>Sat, 07 Nov 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2026-12-31 – 2027-01-03 · Venue: 屏東縣民公園大草原區, 屏東縣 · On sale: 2026-11-07 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
