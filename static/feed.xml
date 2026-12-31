@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 31 Dec 2026 04:37:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:22:16 GMT</lastBuildDate>
     <item>
       <title>戲30年度公演《鳥國痛了怎麼說?》</title>
       <link>https://www.accupass.com/event/2612290624026822495800</link>
@@ -77,6 +77,14 @@
       <pubDate>Mon, 15 Feb 2027 16:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-02-16 – 2027-05-25 · Venue: 嘟嘟房停車場旁邊, 臺北市 · Source: Accupass 活動通</description>
+    </item>
+    <item>
+      <title>2月高雄市電影館│長短腳電影院－哇！星空好美味</title>
+      <link>https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1KHCLLI</link>
+      <guid isPermaLink="false">era:P1KHCLLI</guid>
+      <pubDate>Fri, 12 Feb 2027 16:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-02-13 – 2027-02-27 · Venue: 內惟藝術中心 Reel one 1廳, 高雄市 · Source: 年代售票</description>
     </item>
     <item>
       <title>春福迎客｜沉浸式劇場遊戲【與神同行】</title>
@@ -333,6 +341,14 @@
       <pubDate>Thu, 31 Dec 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-03-19 – 2027-03-20 · Venue: 衛武營國家藝術文化中心戲劇院, 高雄市 · On sale: 2026-12-31 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>《有你的所在》人間條件音樂劇</title>
+      <link>https://www.opentix.life/event/2133494625814052865</link>
+      <guid isPermaLink="false">opentix:2133494625814052865</guid>
+      <pubDate>Thu, 31 Dec 2026 04:00:00 GMT</pubDate>
+      <category>音樂劇</category>
+      <description>Date: 2027-05-29 – 2027-07-04 · Venue: 國家戲劇院, 臺北市 · On sale: 2026-12-31 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
       <title>峸劇場2027台日共製計劃《放下吧！我的家》</title>
@@ -789,22 +805,6 @@
       <pubDate>Tue, 15 Dec 2026 04:00:00 GMT</pubDate>
       <category>戲曲</category>
       <description>Date: 2027-05-22 – 2027-05-23 · Venue: 臺灣戲曲中心小表演廳, 臺北市 · On sale: 2026-12-15 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>2027臺灣戲曲藝術節：真快樂掌中劇團《入戲：1935》</title>
-      <link>https://www.opentix.life/event/2130574457984147456</link>
-      <guid isPermaLink="false">opentix:2130574457984147456</guid>
-      <pubDate>Tue, 15 Dec 2026 04:00:00 GMT</pubDate>
-      <category>戲曲</category>
-      <description>Date: 2027-05-28 – 2027-05-30 · Venue: 臺灣戲曲中心小表演廳, 臺北市 · On sale: 2026-12-15 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》</title>
-      <link>https://www.opentix.life/event/2130847188285046784</link>
-      <guid isPermaLink="false">opentix:2130847188285046784</guid>
-      <pubDate>Tue, 15 Dec 2026 04:00:00 GMT</pubDate>
-      <category>戲曲</category>
-      <description>Date: 2027-05-28 – 2027-05-30 · Venue: 臺灣戲曲中心大表演廳, 臺北市 · On sale: 2026-12-15 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
