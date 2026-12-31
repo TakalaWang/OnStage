@@ -5,7 +5,15 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:58:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:37:34 GMT</lastBuildDate>
+    <item>
+      <title>明華園戲劇總團《開漳聖王》</title>
+      <link>https://www.opentix.life/event/2135336826914418688</link>
+      <guid isPermaLink="false">opentix:2135336826914418688</guid>
+      <pubDate>Thu, 31 Dec 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-03-19 – 2027-03-20 · Venue: 衛武營國家藝術文化中心戲劇院, 高雄市 · On sale: 2026-12-31 · Source: OPENTIX 兩廳院</description>
+    </item>
     <item>
       <title>峸劇場2027台日共製計劃《放下吧！我的家》</title>
       <link>https://www.opentix.life/event/2135206261808967681</link>
@@ -797,14 +805,6 @@
       <pubDate>Sat, 07 Nov 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2026-12-31 – 2027-01-03 · Venue: 屏東縣民公園大草原區, 屏東縣 · On sale: 2026-11-07 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
-      <title>臺灣豫劇團2027兒少戲曲《聽說，年獸來了！》</title>
-      <link>https://www.opentix.life/event/2109942929061113857</link>
-      <guid isPermaLink="false">opentix:2109942929061113857</guid>
-      <pubDate>Wed, 04 Nov 2026 04:00:00 GMT</pubDate>
-      <category>戲曲</category>
-      <description>Date: 2027-01-21 – 2027-01-24 · Venue: 臺灣豫劇團大排練場, 高雄市 · On sale: 2026-11-04 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
