@@ -5,7 +5,7 @@
     <link>https://onstage.takalawang.dev</link>
     <description>Aggregated theatre performances from OPENTIX, udn, KHAM, ERA and KKTIX.</description>
     <language>zh-TW</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:20:51 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 17:48:48 GMT</lastBuildDate>
     <item>
       <title>明華園戲劇總團《開漳聖王》</title>
       <link>https://www.opentix.life/event/2135336826914418688</link>
@@ -775,14 +775,6 @@
       <description>Date: 2027-04-24 – 2027-04-25 · Venue: 高雄中山堂劇場, 高雄市 · On sale: 2026-11-16 · Source: OPENTIX 兩廳院</description>
     </item>
     <item>
-      <title>《鋒劍．吞六國》</title>
-      <link>https://www.opentix.life/event/2118632825987301377</link>
-      <guid isPermaLink="false">opentix:2118632825987301377</guid>
-      <pubDate>Fri, 13 Nov 2026 04:00:00 GMT</pubDate>
-      <category>戲劇</category>
-      <description>Date: 2027-01-02 · Venue: 屏東演藝廳實驗劇場, 屏東縣 · On sale: 2026-11-13 · Source: OPENTIX 兩廳院</description>
-    </item>
-    <item>
       <title>職男人生3-達成激笑</title>
       <link>https://www.opentix.life/event/2115367404998193153</link>
       <guid isPermaLink="false">opentix:2115367404998193153</guid>
@@ -805,6 +797,14 @@
       <pubDate>Mon, 09 Nov 2026 04:00:00 GMT</pubDate>
       <category>戲劇</category>
       <description>Date: 2027-03-19 – 2027-03-28 · Venue: 臺北表演藝術中心 藍盒子, 臺北市 · On sale: 2026-11-09 · Source: OPENTIX 兩廳院</description>
+    </item>
+    <item>
+      <title>2026屏東野馬戲 - FOCASA馬戲團《魔幻森林》</title>
+      <link>https://www.opentix.life/event/2112852375396478976</link>
+      <guid isPermaLink="false">opentix:2112852375396478976</guid>
+      <pubDate>Sat, 07 Nov 2026 04:00:00 GMT</pubDate>
+      <category>戲劇</category>
+      <description>Date: 2027-01-03 · Venue: 屏東縣民公園大草原區, 屏東縣 · On sale: 2026-11-07 · Source: OPENTIX 兩廳院</description>
     </item>
   </channel>
 </rss>
